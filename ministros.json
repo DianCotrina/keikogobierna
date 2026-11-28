@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T13:56:22+00:00",
+ "generated": "2026-11-28T22:40:56+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -10,6 +10,13 @@
  ],
  "ministers": {
   "alfonso-carlos-espa-y-garces-alvear": [
+   {
+    "title": "Gobierno designa a Martín Santiváñez como nuevo embajador del Perú en la Santa Sede",
+    "url": "https://elcomercio.pe/politica/gobierno/gobierno-designa-a-martin-santivanez-como-nuevo-embajador-del-peru-en-la-santa-sede-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-11-28T14:14:29+00:00",
+    "matched_in": "summary"
+   },
    {
     "title": "Carlos Espá presentará informe técnico ante el Senado y Diputados por fallas en misa del papa",
     "url": "https://larepublica.pe/politica/2026/11/26/carlos-espa-presentara-informe-tecnico-ante-el-senado-y-diputados-por-fallas-en-misa-del-papa-hnews-2522546",
@@ -23,30 +30,44 @@
     "source": "La República",
     "published": "2026-11-26T23:28:23+00:00",
     "matched_in": "title"
-   },
-   {
-    "title": "Canciller deberá acudir al Pleno de la Cámara de Diputados el próximo martes para explicar fallas técnicas en misa en Las Palmas",
-    "url": "https://elcomercio.pe/politica/congreso/camara-de-diputados-aprueba-invitar-a-canciller-carlos-espa-para-que-informe-ante-el-pleno-sobre-fallas-en-misa-de-las-palmas-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-11-26T20:58:41+00:00",
-    "matched_in": "title"
    }
   ],
-  "guillermo-shinno-huamani": [
+  "rafael-rey-rey": [
    {
-    "title": "Ministro Shinno reitera pedido a la Cámara de Diputados para que se pronuncien “con urgencia” sobre proyecto de Ley MAPE",
-    "url": "https://elcomercio.pe/politica/ministro-shinno-reitera-pedido-a-la-camara-de-diputados-para-que-se-pronuncien-con-urgencia-sobre-proyecto-de-ley-mape-noticia/",
-    "source": "El Comercio",
-    "published": "2026-11-26T16:28:43+00:00",
+    "title": "Rafael Rey, exministro del MTC de Fujimori, es designado embajador del Perú en España",
+    "url": "https://larepublica.pe/politica/2026/11/28/rafael-rey-exministro-del-mtc-de-fujimori-es-designado-embajador-del-peru-en-espana-hnews-2688588",
+    "source": "La República",
+    "published": "2026-11-28T22:32:46+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Exministro Rafael Rey fue nombrado embajador en España",
+    "url": "https://gestion.pe/peru/politica/exministro-rafael-rey-fue-nombrado-embajador-en-el-reino-de-espana-noticia/",
+    "source": "Gestión",
+    "published": "2026-11-28T15:03:34+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Gobierno nombra a Rafael Rey y Madeleine Osterling como embajadores en España y Reino Unido",
+    "url": "https://www.infobae.com/peru/2026/11/28/gobierno-nombra-a-rafael-rey-y-madeleine-osterling-como-embajadores-en-espana-y-reino-unido/",
+    "source": "Infobae",
+    "published": "2026-11-28T13:55:18+00:00",
     "matched_in": "title"
    }
   ],
   "luis-williams-dyer-fernandez": [
    {
+    "title": "Minsa aumentará 200 camas UCI en Lima mientras ocupación nacional supera el 87%: “Estamos trabajando en una ampliación”",
+    "url": "https://www.infobae.com/peru/2026/11/28/minsa-aumentara-200-camas-uci-en-lima-mientras-ocupacion-nacional-supera-el-87-estamos-trabajando-en-una-ampliacion/",
+    "source": "Infobae",
+    "published": "2026-11-28T21:24:59+00:00",
+    "matched_in": "title"
+   },
+   {
     "title": "Ministro de Salud ofrece teleconsulta las 24 horas en Piura pese a que región tiene cortes de luz por las lluvias",
     "url": "https://larepublica.pe/politica/2026/11/28/ministro-de-salud-ofrece-teleconsulta-las-24-horas-en-piura-pese-a-que-region-tiene-cortes-de-luz-por-las-lluvias-hnews-1153089",
     "source": "La República",
-    "published": "2026-11-28T13:28:57+00:00",
+    "published": "2026-11-28T21:04:51+00:00",
     "matched_in": "title"
    }
   ],
@@ -59,32 +80,7 @@
     "matched_in": "summary"
    }
   ],
-  "cesar-augusto-astudillo-salcedo": [
-   {
-    "title": "Gobierno destruye 64 toneladas de drogas en 2026, pero Perú produce 772 t de cocaína anual",
-    "url": "https://larepublica.pe/politica/2026/11/26/gobierno-destruye-64-toneladas-de-drogas-en-2026-pero-peru-produce-772-t-de-cocaina-anual-narcotrafico-hnews-2139722",
-    "source": "La República",
-    "published": "2026-11-26T17:20:47+00:00",
-    "matched_in": "summary"
-   }
-  ],
-  "marco-antonio-vinelli-ruiz": [
-   {
-    "title": "Keiko Fujimori llegó a Piura para supervisar las labores de emergencia por las fuertes luvias en la región [VIDEO]",
-    "url": "https://rpp.pe/peru/piura/keiko-fujimori-llego-a-piura-para-supervisar-las-labores-de-emergencia-por-las-fuertes-luvias-en-la-region-video-noticia-1720213",
-    "source": "RPP",
-    "published": "2026-11-27T21:30:13-05:00",
-    "matched_in": "summary"
-   }
-  ],
   "elmer-rafael-cuba-bustinza": [
-   {
-    "title": "Keiko Fujimori anuncia bonos para familias damnificadas por lluvias en Piura: \"Espero que sea lo más pronto posible\"",
-    "url": "https://rpp.pe/politica/gobierno/keiko-fujimori-anuncia-bonos-para-familias-damnificadas-por-lluvias-en-piura-noticia-1720216",
-    "source": "RPP",
-    "published": "2026-11-27T21:50:24-05:00",
-    "matched_in": "summary"
-   },
    {
     "title": "Sunat, Sunafil e Indecopi: los siguientes pasos, según el MEF",
     "url": "https://gestion.pe/economia/sunat-sunafil-e-indecopi-los-siguientes-pasos-segun-el-mef-noticia/",
