@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T03:30:52+00:00",
+ "generated": "2026-11-29T13:58:35+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -11,19 +11,17 @@
  "ministers": {
   "alfonso-carlos-espa-y-garces-alvear": [
    {
+    "title": "Espá, ¿lo salvan las lluvias?, una crónica de Fernando Vivas sobre el canciller",
+    "url": "https://elcomercio.pe/politica/gobierno/espa-lo-salvan-las-lluvias-una-cronica-de-fernando-vivas-sobre-el-canciller-noticia/",
+    "source": "El Comercio",
+    "published": "2026-11-29T11:00:01+00:00",
+    "matched_in": "title"
+   },
+   {
     "title": "Gobierno designa a Martín Santiváñez como nuevo embajador del Perú en la Santa Sede",
     "url": "https://elcomercio.pe/politica/gobierno/gobierno-designa-a-martin-santivanez-como-nuevo-embajador-del-peru-en-la-santa-sede-ultimas-noticia/",
     "source": "El Comercio",
     "published": "2026-11-28T14:14:29+00:00",
-    "matched_in": "summary"
-   }
-  ],
-  "rafael-jorge-belaunde-llosa": [
-   {
-    "title": "Emergencia en Piura: B.A.P. Tacna transporta 18 mil litros de agua para afectados por El Niño",
-    "url": "https://elcomercio.pe/peru/piura/peru-desplaza-el-segundo-buque-a-piura-bap-tacna-transporta-18-mil-litros-de-agua-para-afectados-por-el-nino-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-11-29T01:56:53+00:00",
     "matched_in": "summary"
    }
   ],
@@ -49,13 +47,6 @@
     "url": "https://gestion.pe/peru/politica/exministro-rafael-rey-fue-nombrado-embajador-en-el-reino-de-espana-noticia/",
     "source": "Gestión",
     "published": "2026-11-28T15:03:34+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Gobierno nombra a Rafael Rey y Madeleine Osterling como embajadores en España y Reino Unido",
-    "url": "https://www.infobae.com/peru/2026/11/28/gobierno-nombra-a-rafael-rey-y-madeleine-osterling-como-embajadores-en-espana-y-reino-unido/",
-    "source": "Infobae",
-    "published": "2026-11-28T13:55:18+00:00",
     "matched_in": "title"
    }
   ],
@@ -84,6 +75,15 @@
     "matched_in": "summary"
    }
   ],
+  "marco-antonio-vinelli-ruiz": [
+   {
+    "title": "Más de 400 personas fueron rescatadas y evacuadas tras lluvias en Piura, señaló Comando FEN",
+    "url": "https://rpp.pe/peru/actualidad/mas-de-400-personas-fueron-rescatadas-y-evacuadas-tras-lluvias-en-piura-senalo-comando-fen-noticia-1720357",
+    "source": "RPP",
+    "published": "2026-11-28T22:57:03-05:00",
+    "matched_in": "summary"
+   }
+  ],
   "jose-antonio-chang-escobedo": [
    {
     "title": "Minedu apunta a “tener 3 o 4 universidades públicas” entre las 100 mejores del mundo",
@@ -101,6 +101,13 @@
    }
   ],
   "elmer-rafael-cuba-bustinza": [
+   {
+    "title": "Gobierno alista un nuevo crédito suplementario: lo que incorporará según el MEF",
+    "url": "https://gestion.pe/economia/gobierno-de-peru-alista-un-nuevo-credito-suplementario-lo-que-incorporara-segun-el-mef-noticia/",
+    "source": "Gestión",
+    "published": "2026-11-29T09:58:00+00:00",
+    "matched_in": "title"
+   },
    {
     "title": "Sunat, Sunafil e Indecopi: los siguientes pasos, según el MEF",
     "url": "https://gestion.pe/economia/sunat-sunafil-e-indecopi-los-siguientes-pasos-segun-el-mef-noticia/",
