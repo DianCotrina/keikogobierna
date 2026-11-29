@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T22:40:56+00:00",
+ "generated": "2026-11-29T03:30:52+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -16,19 +16,23 @@
     "source": "El Comercio",
     "published": "2026-11-28T14:14:29+00:00",
     "matched_in": "summary"
-   },
+   }
+  ],
+  "rafael-jorge-belaunde-llosa": [
    {
-    "title": "Carlos Espá presentará informe técnico ante el Senado y Diputados por fallas en misa del papa",
-    "url": "https://larepublica.pe/politica/2026/11/26/carlos-espa-presentara-informe-tecnico-ante-el-senado-y-diputados-por-fallas-en-misa-del-papa-hnews-2522546",
-    "source": "La República",
-    "published": "2026-11-27T00:03:37+00:00",
-    "matched_in": "title"
-   },
+    "title": "Emergencia en Piura: B.A.P. Tacna transporta 18 mil litros de agua para afectados por El Niño",
+    "url": "https://elcomercio.pe/peru/piura/peru-desplaza-el-segundo-buque-a-piura-bap-tacna-transporta-18-mil-litros-de-agua-para-afectados-por-el-nino-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-11-29T01:56:53+00:00",
+    "matched_in": "summary"
+   }
+  ],
+  "mauricio-fernando-arnillas-gonzalez": [
    {
-    "title": "Congreso aprueba invitar al canciller Carlos Espá para que explique fallas durante la visita del papa León XIV",
-    "url": "https://larepublica.pe/politica/2026/11/26/congreso-aprueba-invitar-a-canciller-carlos-espa-para-que-explique-problemas-sucedidos-por-la-visita-del-papa-leon-xiv-hnews-1339442",
+    "title": "Ciudadano increpa a ministro de Vivienda y este lo manda a callar: “Te estoy solucionando las cosas”",
+    "url": "https://larepublica.pe/politica/2026/11/28/ciudadano-increpa-a-ministro-de-vivienda-y-este-lo-manda-a-callar-te-estoy-solucionando-las-cosas-883820",
     "source": "La República",
-    "published": "2026-11-26T23:28:23+00:00",
+    "published": "2026-11-28T23:24:45+00:00",
     "matched_in": "title"
    }
   ],
@@ -78,6 +82,22 @@
     "source": "La República",
     "published": "2026-11-27T20:45:38+00:00",
     "matched_in": "summary"
+   }
+  ],
+  "jose-antonio-chang-escobedo": [
+   {
+    "title": "Minedu apunta a “tener 3 o 4 universidades públicas” entre las 100 mejores del mundo",
+    "url": "https://www.infobae.com/peru/2026/11/29/minedu-apunta-a-tener-3-o-4-universidades-publicas-entre-las-100-mejores-del-mundo/",
+    "source": "Infobae",
+    "published": "2026-11-29T00:40:09+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Ministerio de Educación fija meta para que hasta cuatro universidades públicas ingresen al 'top 100' mundial",
+    "url": "https://rpp.pe/peru/actualidad/ministerio-de-educacion-fija-meta-para-que-hasta-cuatro-universidades-publicas-ingresen-al-top-100-mundial-noticia-1720337",
+    "source": "RPP",
+    "published": "2026-11-28T18:39:39-05:00",
+    "matched_in": "title"
    }
   ],
   "elmer-rafael-cuba-bustinza": [
