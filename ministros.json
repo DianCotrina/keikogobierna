@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T13:58:35+00:00",
+ "generated": "2026-11-29T22:59:43+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -14,7 +14,7 @@
     "title": "Espá, ¿lo salvan las lluvias?, una crónica de Fernando Vivas sobre el canciller",
     "url": "https://elcomercio.pe/politica/gobierno/espa-lo-salvan-las-lluvias-una-cronica-de-fernando-vivas-sobre-el-canciller-noticia/",
     "source": "El Comercio",
-    "published": "2026-11-29T11:00:01+00:00",
+    "published": "2026-11-29T19:10:00+00:00",
     "matched_in": "title"
    },
    {
@@ -26,6 +26,13 @@
    }
   ],
   "mauricio-fernando-arnillas-gonzalez": [
+   {
+    "title": "Ministro de Vivienda recomienda a afectados por las lluvias que “suban sus pertenencias de valor al segundo piso” para enfrentar el “Mega Niño”",
+    "url": "https://www.infobae.com/peru/2026/11/29/ministro-de-vivienda-recomienda-suban-sus-pertenencias-de-valor-al-segundo-piso-para-enfrentar-el-mega-nino/",
+    "source": "Infobae",
+    "published": "2026-11-29T15:50:18+00:00",
+    "matched_in": "title"
+   },
    {
     "title": "Ciudadano increpa a ministro de Vivienda y este lo manda a callar: “Te estoy solucionando las cosas”",
     "url": "https://larepublica.pe/politica/2026/11/28/ciudadano-increpa-a-ministro-de-vivienda-y-este-lo-manda-a-callar-te-estoy-solucionando-las-cosas-883820",
@@ -52,13 +59,6 @@
   ],
   "luis-williams-dyer-fernandez": [
    {
-    "title": "Minsa aumentará 200 camas UCI en Lima mientras ocupación nacional supera el 87%: “Estamos trabajando en una ampliación”",
-    "url": "https://www.infobae.com/peru/2026/11/28/minsa-aumentara-200-camas-uci-en-lima-mientras-ocupacion-nacional-supera-el-87-estamos-trabajando-en-una-ampliacion/",
-    "source": "Infobae",
-    "published": "2026-11-28T21:24:59+00:00",
-    "matched_in": "title"
-   },
-   {
     "title": "Ministro de Salud ofrece teleconsulta las 24 horas en Piura pese a que región tiene cortes de luz por las lluvias",
     "url": "https://larepublica.pe/politica/2026/11/28/ministro-de-salud-ofrece-teleconsulta-las-24-horas-en-piura-pese-a-que-region-tiene-cortes-de-luz-por-las-lluvias-hnews-1153089",
     "source": "La República",
@@ -66,37 +66,12 @@
     "matched_in": "title"
    }
   ],
-  "luis-fernando-galarreta-velarde": [
-   {
-    "title": "Keiko Fujimori ya no viajará a Colombia: mandataria posterga viaje ante emergencia por FEN",
-    "url": "https://larepublica.pe/politica/2026/11/27/keiko-fujimori-ya-no-viajara-a-colombia-mandataria-posterga-viaje-ante-emergencia-por-fen-hnews-371709",
-    "source": "La República",
-    "published": "2026-11-27T20:45:38+00:00",
-    "matched_in": "summary"
-   }
-  ],
   "marco-antonio-vinelli-ruiz": [
    {
-    "title": "Más de 400 personas fueron rescatadas y evacuadas tras lluvias en Piura, señaló Comando FEN",
-    "url": "https://rpp.pe/peru/actualidad/mas-de-400-personas-fueron-rescatadas-y-evacuadas-tras-lluvias-en-piura-senalo-comando-fen-noticia-1720357",
-    "source": "RPP",
-    "published": "2026-11-28T22:57:03-05:00",
-    "matched_in": "summary"
-   }
-  ],
-  "jose-antonio-chang-escobedo": [
-   {
-    "title": "Minedu apunta a “tener 3 o 4 universidades públicas” entre las 100 mejores del mundo",
-    "url": "https://www.infobae.com/peru/2026/11/29/minedu-apunta-a-tener-3-o-4-universidades-publicas-entre-las-100-mejores-del-mundo/",
-    "source": "Infobae",
-    "published": "2026-11-29T00:40:09+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Ministerio de Educación fija meta para que hasta cuatro universidades públicas ingresen al 'top 100' mundial",
-    "url": "https://rpp.pe/peru/actualidad/ministerio-de-educacion-fija-meta-para-que-hasta-cuatro-universidades-publicas-ingresen-al-top-100-mundial-noticia-1720337",
-    "source": "RPP",
-    "published": "2026-11-28T18:39:39-05:00",
+    "title": "Ministro Vinelli pide a la población a no dañar las mangueras de evacuación de aguas en Piura",
+    "url": "https://gestion.pe/peru/politica/ministro-vinelli-pide-a-la-poblacion-a-no-danar-las-mangueras-de-evacuacion-de-aguas-en-piura-noticia/",
+    "source": "Gestión",
+    "published": "2026-11-29T22:23:45+00:00",
     "matched_in": "title"
    }
   ],
@@ -106,13 +81,6 @@
     "url": "https://gestion.pe/economia/gobierno-de-peru-alista-un-nuevo-credito-suplementario-lo-que-incorporara-segun-el-mef-noticia/",
     "source": "Gestión",
     "published": "2026-11-29T09:58:00+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Sunat, Sunafil e Indecopi: los siguientes pasos, según el MEF",
-    "url": "https://gestion.pe/economia/sunat-sunafil-e-indecopi-los-siguientes-pasos-segun-el-mef-noticia/",
-    "source": "Gestión",
-    "published": "2026-11-27T23:05:35+00:00",
     "matched_in": "title"
    }
   ]
