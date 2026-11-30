@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T04:06:18+00:00",
+ "generated": "2026-11-30T16:38:00+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -16,30 +16,9 @@
     "source": "El Comercio",
     "published": "2026-11-30T01:55:17+00:00",
     "matched_in": "title"
-   },
-   {
-    "title": "Gobierno designa a Martín Santiváñez como nuevo embajador del Perú en la Santa Sede",
-    "url": "https://elcomercio.pe/politica/gobierno/gobierno-designa-a-martin-santivanez-como-nuevo-embajador-del-peru-en-la-santa-sede-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-11-28T14:14:29+00:00",
-    "matched_in": "summary"
    }
   ],
   "mauricio-fernando-arnillas-gonzalez": [
-   {
-    "title": "Piura: Ministro de Vivienda saluda emisión de decreto para gestión de los SARE ante lluvias intensas",
-    "url": "https://elcomercio.pe/peru/piura/piura-ministro-de-vivienda-saluda-emision-de-decreto-para-gestion-de-los-sare-ante-lluvias-intensas-mauricio-arnillas-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-11-30T01:17:44+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Ministro de Vivienda recomienda a afectados por las lluvias que “suban sus pertenencias de valor al segundo piso” para enfrentar el “Mega Niño”",
-    "url": "https://www.infobae.com/peru/2026/11/29/ministro-de-vivienda-recomienda-suban-sus-pertenencias-de-valor-al-segundo-piso-para-enfrentar-el-mega-nino/",
-    "source": "Infobae",
-    "published": "2026-11-29T15:50:18+00:00",
-    "matched_in": "title"
-   },
    {
     "title": "Ciudadano increpa a ministro de Vivienda y este lo manda a callar: “Te estoy solucionando las cosas”",
     "url": "https://larepublica.pe/politica/2026/11/28/ciudadano-increpa-a-ministro-de-vivienda-y-este-lo-manda-a-callar-te-estoy-solucionando-las-cosas-883820",
@@ -50,17 +29,17 @@
   ],
   "rafael-rey-rey": [
    {
+    "title": "Rafael Rey fue nombrado embajador en España y Madeleine Osterling en Reino Unido",
+    "url": "https://gestion.pe/peru/politica/exministro-rafael-rey-fue-nombrado-embajador-en-el-reino-de-espana-noticia/",
+    "source": "Gestión",
+    "published": "2026-11-30T13:11:19+00:00",
+    "matched_in": "title"
+   },
+   {
     "title": "Rafael Rey, exministro del MTC de Fujimori, es designado embajador del Perú en España",
     "url": "https://larepublica.pe/politica/2026/11/28/rafael-rey-exministro-del-mtc-de-fujimori-es-designado-embajador-del-peru-en-espana-hnews-2688588",
     "source": "La República",
     "published": "2026-11-28T22:32:46+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Exministro Rafael Rey fue nombrado embajador en España",
-    "url": "https://gestion.pe/peru/politica/exministro-rafael-rey-fue-nombrado-embajador-en-el-reino-de-espana-noticia/",
-    "source": "Gestión",
-    "published": "2026-11-28T15:03:34+00:00",
     "matched_in": "title"
    }
   ],
@@ -95,15 +74,6 @@
     "url": "https://gestion.pe/peru/politica/ministro-vinelli-pide-a-la-poblacion-a-no-danar-las-mangueras-de-evacuacion-de-aguas-en-piura-noticia/",
     "source": "Gestión",
     "published": "2026-11-30T01:15:00+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "elmer-rafael-cuba-bustinza": [
-   {
-    "title": "Gobierno alista un nuevo crédito suplementario: lo que incorporará según el MEF",
-    "url": "https://gestion.pe/economia/gobierno-de-peru-alista-un-nuevo-credito-suplementario-lo-que-incorporara-segun-el-mef-noticia/",
-    "source": "Gestión",
-    "published": "2026-11-29T09:58:00+00:00",
     "matched_in": "title"
    }
   ]
