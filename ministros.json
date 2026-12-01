@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T16:38:00+00:00",
+ "generated": "2026-12-01T07:31:36+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -9,7 +9,37 @@
   "Infobae"
  ],
  "ministers": {
+  "guillermo-shinno-huamani": [
+   {
+    "title": "Ministro Guillermo Shinno: “Una cosa es lo que piensen en la Cámara de Diputados, pero nosotros sostenemos que el Reinfo ya no debe ser ampliado”",
+    "url": "https://elcomercio.pe/politica/gobierno/ministro-guillermo-shinno-una-cosa-es-lo-que-piensen-en-la-camara-de-diputados-pero-nosotros-sostenemos-que-el-reinfo-ya-no-debe-ser-ampliado-ley-mape-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-01T00:19:44+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Ministro de Energía: Propuesta de Yenifer Paredes de extender Reinfo hasta 2028 “da protección legal a la minería ilegal”",
+    "url": "https://www.infobae.com/peru/2026/11/30/ministro-de-energia-propuesta-de-yenifer-paredes-de-extender-reinfo-hasta-2028-da-proteccion-legal-a-la-mineria-ilegal/",
+    "source": "Infobae",
+    "published": "2026-11-30T21:48:01+00:00",
+    "matched_in": "title"
+   }
+  ],
   "alfonso-carlos-espa-y-garces-alvear": [
+   {
+    "title": "Canciller Espá llega mañana al Congreso: responderá en Senado y Diputados por fallas en misa del papa",
+    "url": "https://larepublica.pe/politica/2026/11/30/canciller-espa-llega-manana-al-congreso-respondera-en-senado-y-diputados-por-fallas-en-misa-del-papa-hnews-1290150",
+    "source": "La República",
+    "published": "2026-12-01T01:00:00+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Canciller Carlos Espá debe explicar este martes ante pleno de Diputados fallas en organización de misa en Las Palmas",
+    "url": "https://elcomercio.pe/politica/canciller-carlos-espa-responde-ante-pleno-de-camara-de-diputados-por-fallas-en-organizacion-de-misa-del-papa-leon-xiv-en-las-palmas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-11-30T21:00:45+00:00",
+    "matched_in": "title"
+   },
    {
     "title": "Espá, ¿lo salvan las lluvias?, una crónica de Fernando Vivas sobre el canciller",
     "url": "https://elcomercio.pe/politica/gobierno/espa-lo-salvan-las-lluvias-una-cronica-de-fernando-vivas-sobre-el-canciller-noticia/",
@@ -18,12 +48,60 @@
     "matched_in": "title"
    }
   ],
+  "marco-antonio-vinelli-ruiz": [
+   {
+    "title": "Chavimochic y Palo Redondo: contrato para culminar represa se firmaría en próximas semanas",
+    "url": "https://gestion.pe/economia/represa-palo-redondo-contrato-para-culminarla-se-firmaria-en-las-proximas-semanas-segun-midagri-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-01T03:33:35+00:00",
+    "matched_in": "summary"
+   },
+   {
+    "title": "Chavimochic III: En 15 días se firmaría contrato para culminar la represa Palo Redondo, según Midagri",
+    "url": "https://elcomercio.pe/economia/chavimochic-iii-en-15-dias-se-firmaria-contrato-para-culminar-la-represa-palo-redondo-segun-midagri-noticia/",
+    "source": "El Comercio",
+    "published": "2026-11-30T23:35:12+00:00",
+    "matched_in": "title"
+   }
+  ],
   "mauricio-fernando-arnillas-gonzalez": [
    {
-    "title": "Ciudadano increpa a ministro de Vivienda y este lo manda a callar: “Te estoy solucionando las cosas”",
-    "url": "https://larepublica.pe/politica/2026/11/28/ciudadano-increpa-a-ministro-de-vivienda-y-este-lo-manda-a-callar-te-estoy-solucionando-las-cosas-883820",
+    "title": "Ministro de Vivienda pierde los papeles ante pregunta por falta de prevención en Piura: “No somos adivinos”",
+    "url": "https://larepublica.pe/politica/2026/11/30/ministro-de-vivienda-pierde-los-papeles-ante-pregunta-por-falta-de-prevencion-en-piura-no-somos-adivinos-hnews-2903820",
     "source": "La República",
-    "published": "2026-11-28T23:24:45+00:00",
+    "published": "2026-12-01T03:43:00+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Ministro de Vivienda niega haber faltado el respeto a vecino de Piura al pedirle que baje la voz: “Estamos para solucionar”",
+    "url": "https://www.infobae.com/peru/2026/11/30/ministro-de-vivienda-niega-haber-faltado-el-respeto-a-vecino-de-piura-al-pedirle-que-baje-la-voz-estamos-para-solucionar/",
+    "source": "Infobae",
+    "published": "2026-11-30T22:20:53+00:00",
+    "matched_in": "title"
+   }
+  ],
+  "alberto-ismael-beingolea-delgado": [
+   {
+    "title": "El Niño amenaza al menos 60 sitios arqueológicos altamente vulnerables en nueve regiones del Perú",
+    "url": "https://rpp.pe/peru/actualidad/el-nino-amenaza-al-menos-60-sitios-arqueologicos-altamente-vulnerables-en-nueve-regiones-del-peru-noticia-1720554",
+    "source": "RPP",
+    "published": "2026-11-30T18:53:45-05:00",
+    "matched_in": "summary"
+   }
+  ],
+  "rafael-jorge-belaunde-llosa": [
+   {
+    "title": "Persisten lluvias en el norte del país: Río Piura superaría el umbral de peligro",
+    "url": "https://gestion.pe/peru/persisten-lluvias-en-el-norte-del-pais-provoco-inundacion-en-las-calles-de-pucallpa-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-01T03:03:03+00:00",
+    "matched_in": "summary"
+   },
+   {
+    "title": "“No somos adivinos”: ministro de Vivienda responde sobre inundaciones en Piura y Rafael Belaúnde le quita micrófono",
+    "url": "https://www.infobae.com/peru/2026/12/01/no-somos-adivinos-ministro-de-vivienda-queda-en-aprietos-por-inundaciones-en-piura-y-rafael-belaunde-le-quita-microfono/",
+    "source": "Infobae",
+    "published": "2026-12-01T01:14:50+00:00",
     "matched_in": "title"
    }
   ],
@@ -34,46 +112,14 @@
     "source": "Gestión",
     "published": "2026-11-30T13:11:19+00:00",
     "matched_in": "title"
-   },
-   {
-    "title": "Rafael Rey, exministro del MTC de Fujimori, es designado embajador del Perú en España",
-    "url": "https://larepublica.pe/politica/2026/11/28/rafael-rey-exministro-del-mtc-de-fujimori-es-designado-embajador-del-peru-en-espana-hnews-2688588",
-    "source": "La República",
-    "published": "2026-11-28T22:32:46+00:00",
-    "matched_in": "title"
    }
   ],
-  "luis-williams-dyer-fernandez": [
+  "jose-antonio-chang-escobedo": [
    {
-    "title": "Ministro de Salud ofrece teleconsulta las 24 horas en Piura pese a que región tiene cortes de luz por las lluvias",
-    "url": "https://larepublica.pe/politica/2026/11/28/ministro-de-salud-ofrece-teleconsulta-las-24-horas-en-piura-pese-a-que-region-tiene-cortes-de-luz-por-las-lluvias-hnews-1153089",
-    "source": "La República",
-    "published": "2026-11-28T21:04:51+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "rafael-jorge-belaunde-llosa": [
-   {
-    "title": "Ministro de Defensa estima que drenaje en zonas críticas de Piura concluirá para el mediodía de este lunes",
-    "url": "https://rpp.pe/peru/piura/ministro-de-defensa-estima-que-drenaje-en-zonas-criticas-de-piura-concluira-para-el-mediodia-de-este-lunes-noticia-1720446",
-    "source": "RPP",
-    "published": "2026-11-29T22:17:54-05:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "MINDEF vincula robo en la Costa Verde con la minería ilegal: “La inteligencia no sucederá de la noche a la mañana”",
-    "url": "https://www.infobae.com/peru/2026/11/30/mindef-vincula-robo-en-la-costa-verde-con-la-mineria-ilegal-la-inteligencia-no-sucedera-de-la-noche-a-la-manana/",
+    "title": "Minedu rechaza fallo judicial que levanta medidas de protección a alumno del Liceo Naval que denunció presunta agresión sexual",
+    "url": "https://www.infobae.com/peru/2026/12/01/minedu-rechaza-fallo-judicial-que-levanta-medidas-de-proteccion-a-alumno-del-liceo-naval-que-denuncio-presunta-agresion-sexual/",
     "source": "Infobae",
-    "published": "2026-11-30T01:52:53+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "marco-antonio-vinelli-ruiz": [
-   {
-    "title": "Ministro Vinelli pide a la población a no dañar las mangueras de evacuación de aguas en Piura",
-    "url": "https://gestion.pe/peru/politica/ministro-vinelli-pide-a-la-poblacion-a-no-danar-las-mangueras-de-evacuacion-de-aguas-en-piura-noticia/",
-    "source": "Gestión",
-    "published": "2026-11-30T01:15:00+00:00",
+    "published": "2026-12-01T00:02:46+00:00",
     "matched_in": "title"
    }
   ]
