@@ -1,55 +1,28 @@
 {
- "generated": "2026-12-01T07:31:36+00:00",
+ "generated": "2026-12-02T08:31:34+00:00",
  "sources": [
   "El Comercio",
   "La República"
  ],
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "articles": [
   {
-   "title": "Keiko Fujimori se reunió con empresarios de Iberoamérica para impulsar inversiones en el país",
-   "url": "https://elcomercio.pe/economia/peru/keiko-fujimori-se-reunio-en-con-empresarios-de-iberoamerica-para-impulsar-inversiones-en-el-pais-ultimas-noticia/",
-   "summary": "La presidenta Keiko Fujimori se reunió con 60 empresarios del CEAPI para promover inversiones en energía, agua, infraestructura y logística en el Perú.",
-   "author": "Redacción EC",
-   "published": "2026-12-01T02:27:36+00:00",
+   "title": "Yenifer Paredes cuestiona a Fuerza Popular y Jaime Abensur busca intimidarla: “Usted no me conoce”",
+   "url": "https://larepublica.pe/politica/2026/12/01/yenifer-paredes-cuestiona-a-fuerza-popular-y-jaime-abensur-busca-intimidarla-usted-no-me-conoce-hnews-34104",
+   "summary": "El intercambio de palabras se dio cuando la Comisión de Energía y Minas discutió la ampliación del Reinfo. Tras su intervención, Abensur se retiró de la sala Miguel Grau Seminario.",
+   "author": "Mauricio Muñoz",
+   "published": "2026-12-01T20:06:56+00:00",
+   "source": "La República",
+   "captured": "2026-12-02T08:31:34+00:00"
+  },
+  {
+   "title": "La brújula táctica de Keiko Fujimori",
+   "url": "https://elcomercio.pe/opinion/columnistas/la-brujula-tactica-de-keiko-fujimori-por-juan-paredes-castro-noticia/",
+   "summary": "",
+   "author": "Juan Paredes Castro",
+   "published": "2026-12-01T11:00:01+00:00",
    "source": "El Comercio",
-   "captured": "2026-12-01T07:31:36+00:00"
-  },
-  {
-   "title": "Más de 10 millones de peruanos en riesgo por metales tóxicos: plan estatal vence en diciembre sin garantía de ampliación",
-   "url": "https://larepublica.pe/politica/2026/11/30/mas-de-10-millones-de-peruanos-en-riesgo-por-metales-toxicos-plan-estatal-vence-en-diciembre-sin-garantia-de-ampliacion-hnews-2030880",
-   "summary": "Organizaciones de afectados exigieron al Gobierno de Keiko Fujimori extender por cinco años el Plan Especial Multisectorial (PEM) y garantizar un presupuesto para atender a la población expuesta. Advirtieron que, pese al compromiso asumido por la PCM en abril de 2026, todavía no existe una norma que asegure su continuidad.",
-   "author": "Ariadna Yaya",
-   "published": "2026-11-30T22:51:03+00:00",
-   "source": "La República",
-   "captured": "2026-12-01T07:31:36+00:00"
-  },
-  {
-   "title": "Diputados se tiran la pelota sobre ampliación del Reinfo hasta el 2028: cuestionan y respaldan la propuesta",
-   "url": "https://larepublica.pe/politica/2026/11/30/diputados-se-tiran-la-pelota-sobre-ampliacion-del-reinfo-hasta-el-2028-cuestionan-y-respaldan-la-propuesta-hnews-1533300",
-   "summary": "Desde Fuerza Popular rechazan una ampliación, pese a que en el periodo congresal anterior votaron a favor. Desde Juntos por el Perú aseguran que evaluarán la propuesta de la Comisión de Energía y Minas. En Cívico Obras indican que, si no se aprueba la ley Mape, se deberá extender el Reinfo.",
-   "author": "Josué Chávez Cardoza",
-   "published": "2026-11-30T21:41:35+00:00",
-   "source": "La República",
-   "captured": "2026-12-01T07:31:36+00:00"
-  },
-  {
-   "title": "Jorge Gavidia niega intercambio de favores con Fuerza Popular tras ingresar a la Comisión de Justicia",
-   "url": "https://larepublica.pe/politica/2026/11/30/jorge-gavidia-niega-intercambio-de-favores-con-fuerza-popular-tras-ingresar-a-la-comision-de-justicia-hnews-2929170",
-   "summary": "El senador explicó que aceptó el puesto luego de conversar con Katherine Ampuero, quien preside el grupo de trabajo. También reconoció que su voto a favor de las facultades legislativas generó coincidencias con el oficialismo.",
-   "author": "Ariadna Yaya",
-   "published": "2026-11-30T18:01:43+00:00",
-   "source": "La República",
-   "captured": "2026-12-01T07:31:36+00:00"
-  },
-  {
-   "title": "Diputado César Revilla cuestiona predictamen que plantea ampliar el Reinfo hasta el 2028: “Es irresponsable. Lo que hace es seguir fomentando la minería ilegal”",
-   "url": "https://elcomercio.pe/politica/congreso/diputado-cesar-revilla-cuestiona-predictamen-que-plantea-ampliar-el-reinfo-hasta-el-2028-es-irresponsable-lo-que-hace-es-seguir-fomentando-la-mineria-ilegal-ultimas-noticia/",
-   "summary": "El diputado de Fuerza Popular, César Revilla, cuestionó el predictamen de la Comisión de Energía y Minas de la Cámara de Diputados que propone ampliar la vigencia del Registro Integral de Formalización Minera (Reinfo) hasta el 2028, con la posibilidad de una extensión adicional de seis meses.",
-   "author": "Redacción EC",
-   "published": "2026-11-30T17:41:12+00:00",
-   "source": "El Comercio",
-   "captured": "2026-12-01T07:31:36+00:00"
+   "captured": "2026-12-02T08:31:34+00:00"
   }
  ]
 }
