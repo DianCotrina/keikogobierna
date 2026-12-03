@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T08:31:34+00:00",
+ "generated": "2026-12-03T13:08:17+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -11,17 +11,59 @@
  "ministers": {
   "alfonso-carlos-espa-y-garces-alvear": [
    {
-    "title": "Canciller pide disculpas por fallas en misa del papa León XIV en Las Palmas y resuelve contratos: todo lo que dijo ante el Congreso",
-    "url": "https://elcomercio.pe/politica/canciller-pide-disculpas-por-fallas-en-misa-del-papa-leon-xiv-en-las-palmas-y-resuelve-contratos-todo-lo-que-dijo-noticia/",
+    "title": "Censura ronda a canciller Carlos Espá: La ruta que seguiría la moción y quiénes la respaldan",
+    "url": "https://elcomercio.pe/politica/congreso/censura-ronda-a-canciller-carlos-espa-la-ruta-que-seguiria-la-mocion-y-quienes-la-respaldan-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-02T05:01:00+00:00",
+    "published": "2026-12-03T12:20:25+00:00",
     "matched_in": "title"
    },
    {
-    "title": "Anuncian moción de censura contra el canciller Espá por fallas en la misa del Papa León XIV",
-    "url": "https://gestion.pe/peru/politica/anuncian-mocion-de-censura-contra-el-canciller-espa-por-fallas-en-la-misa-del-papa-leon-xiv-noticia/",
+    "title": "Diputados presentan moción de censura contra canciller Carlos Espá: las razones por las que cuatro bancadas piden su salida",
+    "url": "https://www.infobae.com/peru/2026/12/02/diputados-presentan-mocion-de-censura-contra-canciller-carlos-espa-las-razones-por-las-que-cuatro-bancadas-piden-su-salida/",
+    "source": "Infobae",
+    "published": "2026-12-02T22:44:51+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Canciller Carlos Espá evita declarar sobre moción de censura en su contra: “Yo no especulo”",
+    "url": "https://larepublica.pe/politica/2026/12/02/canciller-carlos-espa-evita-declarar-sobre-mocion-de-censura-en-su-contra-yo-no-especulo-hnews-74374",
+    "source": "La República",
+    "published": "2026-12-02T22:39:18+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Diputados presentan moción de censura contra el canciller Carlos Espá",
+    "url": "https://gestion.pe/peru/politica/congreso-diputados-reunen-firmas-para-censurar-al-canciller-carlos-espa-por-fallas-en-la-misa-de-despedida-al-papa-leon-xiv-noticia/",
     "source": "Gestión",
-    "published": "2026-12-02T03:39:58+00:00",
+    "published": "2026-12-02T22:05:23+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Canciller Carlos Espá evita responder si merece ser censurado por fallas en misa del papa León XIV: “No voy a especular”",
+    "url": "https://www.infobae.com/peru/2026/12/02/canciller-carlos-espa-evita-responder-si-merece-ser-censurado-por-fallas-en-misa-del-papa-leon-xiv-no-voy-a-especular/",
+    "source": "Infobae",
+    "published": "2026-12-02T22:01:54+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Carlos Espá: presentan moción de censura por fallas en misa de León XIV y adhesión del Perú al Escudo de las Américas",
+    "url": "https://larepublica.pe/politica/2026/12/02/carlos-espa-presentan-mocion-de-censura-por-fallas-en-misa-de-leon-xiv-y-adhesion-del-peru-al-escudo-de-las-americas-hnews-40418",
+    "source": "La República",
+    "published": "2026-12-02T21:55:42+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Canciller pide disculpas por fallas en misa del papa León XIV en Las Palmas y resuelve contratos: todo lo que dijo ante el Congreso",
+    "url": "https://elcomercio.pe/politica/canciller-pide-disculpas-por-fallas-en-misa-del-papa-leon-xiv-en-las-palmas-y-resuelve-contratos-todo-lo-que-dijo-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-02T20:00:00+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Carlos Espá: Cuatro bancadas presentan moción de censura contra canciller",
+    "url": "https://elcomercio.pe/politica/congreso/carlos-espa-bancadas-de-oposicion-impulsan-mocion-de-censura-contra-canciller-en-la-camara-de-diputados-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-02T14:54:07+00:00",
     "matched_in": "title"
    },
    {
@@ -32,38 +74,10 @@
     "matched_in": "title"
    },
    {
-    "title": "Cancillería resuelve contratos por fallas en la misa del Papa León XIV en Las Palmas",
-    "url": "https://gestion.pe/peru/politica/cancilleria-resuelve-contratos-por-fallas-en-la-misa-del-papa-leon-xiv-en-las-palmas-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-02T00:41:42+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Canciller Carlos Espá pide perdón ante el Congreso por fallas técnicas en misa del papa León XIV",
-    "url": "https://rpp.pe/politica/gobierno/canciller-carlos-espa-pide-perdon-ante-el-congreso-por-fallas-tecnicas-en-misa-del-papa-leon-xiv-noticia-1720800",
-    "source": "RPP",
-    "published": "2026-12-01T18:17:57-05:00",
-    "matched_in": "title"
-   },
-   {
     "title": "Canciller anuncia resolución total de contratos por fallas técnicas en misa del papa León XIV en base aérea Las Palmas",
     "url": "https://elcomercio.pe/politica/gobierno/papa-leon-xiv-canciller-carlos-espa-anuncia-resolucion-total-de-contratos-por-las-fallas-tecnicas-en-misa-en-la-base-aerea-las-palmas-ultimas-noticia/",
     "source": "El Comercio",
     "published": "2026-12-01T22:59:23+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Cancillería rompe contratos con empresas por fallas en misa del papa León XIV en Lima y no les pagará",
-    "url": "https://www.infobae.com/peru/2026/12/01/cancilleria-rompe-contratos-con-empresas-por-fallas-en-la-misa-del-papa-leon-xiv-en-lima-y-anuncia-que-no-les-pagara/",
-    "source": "Infobae",
-    "published": "2026-12-01T22:11:05+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Carlos Espá sería el primer ministro de Keiko Fujimori censurado por el Congreso, advierte Juntos por el Perú",
-    "url": "https://www.infobae.com/peru/2026/12/01/carlos-espa-seria-el-primer-ministro-de-keiko-fujimori-censurado-por-el-congreso-advierte-juntos-por-el-peru/",
-    "source": "Infobae",
-    "published": "2026-12-01T21:34:15+00:00",
     "matched_in": "title"
    },
    {
@@ -72,28 +86,35 @@
     "source": "El Comercio",
     "published": "2026-12-01T20:28:05+00:00",
     "matched_in": "title"
-   },
-   {
-    "title": "Canciller Espá llega mañana al Congreso: responderá en Senado y Diputados por fallas en misa del papa",
-    "url": "https://larepublica.pe/politica/2026/11/30/canciller-espa-llega-manana-al-congreso-respondera-en-senado-y-diputados-por-fallas-en-misa-del-papa-hnews-1290150",
-    "source": "La República",
-    "published": "2026-12-01T01:00:00+00:00",
-    "matched_in": "title"
    }
   ],
   "guillermo-shinno-huamani": [
    {
-    "title": "Presentan moción de interpelación contra el ministro Shinno por contrato de gas con Cálidda",
-    "url": "https://gestion.pe/peru/politica/presentan-mocion-de-interpelacion-contra-el-ministro-de-energia-y-minas-por-contrato-de-gas-calidda-noticia/",
+    "title": "Ley MAPE: Cuestión de Confianza sería alternativa si Congreso amplía Reinfo, advierte Shinno",
+    "url": "https://gestion.pe/economia/ley-mape-cuestion-de-confianza-es-una-alternativa-si-congreso-amplia-el-reinfo-advierte-shinno-noticia/",
     "source": "Gestión",
-    "published": "2026-12-02T03:28:11+00:00",
+    "published": "2026-12-02T23:04:30+00:00",
     "matched_in": "title"
    },
    {
-    "title": "\"Está clarísimo que eran barras de oro\": ministro Shinno vincula violento asalto con minería ilegal",
-    "url": "https://www.infobae.com/peru/2026/12/02/esta-clarisimo-que-eran-barras-de-oro-ministro-shinno-vincula-violento-asalto-con-mineria-ilegal/",
-    "source": "Infobae",
-    "published": "2026-12-02T02:53:59+00:00",
+    "title": "Minem no descarta que el Gobierno observe ley del Congreso que ampliaría el Reinfo",
+    "url": "https://gestion.pe/economia/guillermo-shinno-delminem-no-descarta-que-el-gobierno-observe-ley-del-congreso-que-ampliaria-el-reinfo-hasta-2028-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-02T22:45:00+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Ministro Shinno ratifica que eventual ampliación del Reinfo protege a la minería ilegal",
+    "url": "https://elcomercio.pe/politica/gobierno/reinfo-ministro-guillermo-shinno-ratifica-que-eventual-ampliacion-del-reinfo-protege-a-la-mineria-ilegal-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-02T14:53:07+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Juntos por el Perú presenta moción de interpelación contra ministro de Energía y Minas, Guillermo Shinno",
+    "url": "https://elcomercio.pe/politica/congreso/diputada-anali-marquez-presenta-mocion-de-interpelacion-contra-ministro-de-energia-y-minas-guillermo-shinno-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-02T13:11:43+00:00",
     "matched_in": "title"
    },
    {
@@ -109,16 +130,41 @@
     "source": "El Comercio",
     "published": "2026-12-01T14:17:35+00:00",
     "matched_in": "title"
+   }
+  ],
+  "rafael-jorge-belaunde-llosa": [
+   {
+    "title": "El Comercio sobrevoló zonas más golpeadas por las inundaciones en Piura: más de 10.000 afectados",
+    "url": "https://elcomercio.pe/peru/piura/el-comercio-sobrevolo-zonas-mas-golpeadas-por-las-inundaciones-en-piura-mas-de-10000-afectados-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-03T12:22:15+00:00",
+    "matched_in": "summary"
    },
    {
-    "title": "Ministro Guillermo Shinno: “Una cosa es lo que piensen en la Cámara de Diputados, pero nosotros sostenemos que el Reinfo ya no debe ser ampliado”",
-    "url": "https://elcomercio.pe/politica/gobierno/ministro-guillermo-shinno-una-cosa-es-lo-que-piensen-en-la-camara-de-diputados-pero-nosotros-sostenemos-que-el-reinfo-ya-no-debe-ser-ampliado-ley-mape-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-01T00:19:44+00:00",
+    "title": "Mindef garantiza albergues temporales ante riesgo de inundaciones en el norte del Perú",
+    "url": "https://www.infobae.com/peru/2026/12/02/mindef-garantiza-albergues-temporales-ante-riesgo-de-inundaciones-en-el-norte-del-peru/",
+    "source": "Infobae",
+    "published": "2026-12-02T22:42:14+00:00",
+    "matched_in": "title"
+   }
+  ],
+  "luis-fernando-galarreta-velarde": [
+   {
+    "title": "Ruth Luque presenta invitación a premier Galarreta para explicar temas en el Senado: “Tiene que responder por todo el gabinete”",
+    "url": "https://larepublica.pe/politica/2026/12/02/ruth-luque-presenta-invitacion-a-premier-galarreta-para-explicar-temas-en-el-senado-tiene-que-responder-por-todo-el-gabinete-hnews-31394",
+    "source": "La República",
+    "published": "2026-12-02T16:59:32+00:00",
     "matched_in": "title"
    }
   ],
   "mauricio-fernando-arnillas-gonzalez": [
+   {
+    "title": "Oposición en diputados busca citar al ministro de Vivienda para explicar fallas de los SARE que provocaron inundaciones en Piura",
+    "url": "https://larepublica.pe/politica/2026/12/02/oposicion-en-diputados-busca-citar-al-ministro-de-vivienda-para-explicar-fallas-de-los-sare-que-provocaron-inundaciones-en-piura-hnews-125154",
+    "source": "La República",
+    "published": "2026-12-02T14:37:37+00:00",
+    "matched_in": "title"
+   },
    {
     "title": "Ministro de Vivienda pierde los papeles ante pregunta por falta de prevención en Piura: “No somos adivinos”",
     "url": "https://larepublica.pe/politica/2026/11/30/ministro-de-vivienda-pierde-los-papeles-ante-pregunta-por-falta-de-prevencion-en-piura-no-somos-adivinos-hnews-2903820",
@@ -127,37 +173,42 @@
     "matched_in": "title"
    }
   ],
-  "cesar-augusto-astudillo-salcedo": [
+  "luis-williams-dyer-fernandez": [
    {
-    "title": "Ministro del Interior confirma separación de tres policías por presunto cobro indebido a influencer surcoreano",
-    "url": "https://rpp.pe/politica/gobierno/canete-separan-a-tres-policias-acusados-de-pedir-dinero-a-ciudadano-surcoreano-noticia-1720840",
-    "source": "RPP",
-    "published": "2026-12-02T00:24:36-05:00",
-    "matched_in": "title"
-   }
-  ],
-  "rafael-jorge-belaunde-llosa": [
-   {
-    "title": "Ministro de Defensa plantea medidas “casi de guerra” para la emergencia en Piura",
-    "url": "https://gestion.pe/peru/politica/ministro-de-defensa-plantea-medidas-casi-de-guerra-para-la-emergencia-en-piura-noticia/",
+    "title": "Minsa alista emergencia sanitaria por presión en el sistema de salud: Dengue no es el único problema",
+    "url": "https://gestion.pe/peru/politica/minsa-alista-emergencia-sanitaria-por-presion-en-el-sistema-de-salud-dengue-no-es-el-unico-problema-noticia/",
     "source": "Gestión",
-    "published": "2026-12-02T04:56:24+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "elmer-rafael-cuba-bustinza": [
-   {
-    "title": "MEF califica de “robo a la Nación” la explotación ilegal de oro y cuestiona continuidad del Reinfo",
-    "url": "https://gestion.pe/economia/mef-califica-de-robo-a-la-nacion-la-explotacion-ilegal-de-oro-y-cuestiona-continuidad-del-reinfo-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-01T23:59:12+00:00",
+    "published": "2026-12-03T05:00:00+00:00",
     "matched_in": "title"
    },
    {
-    "title": "MEF alista entrega de bono preventivo a familias y pequeños productores ante El Niño",
-    "url": "https://gestion.pe/peru/politica/mef-alista-entrega-de-bono-preventivo-a-familias-y-pequenos-productores-ante-el-fenomeno-el-nino-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-01T22:55:18+00:00",
+    "title": "Ministro de Salud anuncia que vacunación contra el dengue desde los 6 años se oficializa la próxima semana",
+    "url": "https://rpp.pe/politica/gobierno/minsa-anuncia-vacunacion-contra-el-dengue-desde-los-6-anos-desde-la-proxima-semana-noticia-1720999",
+    "source": "RPP",
+    "published": "2026-12-02T20:51:08-05:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Ministro de Salud recibe críticas por señalar que “el dengue se trata con tratamiento” en plena emergencia sanitaria",
+    "url": "https://www.infobae.com/peru/2026/12/02/ministro-de-salud-recibe-criticas-por-senalar-que-el-dengue-se-trata-con-tratamiento-en-plena-emergencia-sanitaria/",
+    "source": "Infobae",
+    "published": "2026-12-02T22:42:59+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Minsa prepara ampliación de la vacunación contra el dengue a la población de 6 a 20 años, anuncia ministro",
+    "url": "https://rpp.pe/peru/actualidad/minsa-prepara-ampliacion-de-la-vacunacion-contra-el-dengue-a-la-poblacion-de-6-a-20-anos-anuncia-ministro-noticia-1720970",
+    "source": "RPP",
+    "published": "2026-12-02T17:39:11-05:00",
+    "matched_in": "title"
+   }
+  ],
+  "ernesto-julio-alvarez-miranda": [
+   {
+    "title": "Ministro de Justicia enfrenta al Vaticano y defiende a Juan Luis Cipriani, sancionado por denuncia de abuso sexual",
+    "url": "https://www.infobae.com/peru/2026/12/02/ministro-de-justicia-enfrenta-al-vaticano-y-defiende-a-juan-luis-cipriani-sancionado-por-denuncia-de-abuso-sexual/",
+    "source": "Infobae",
+    "published": "2026-12-02T20:17:40+00:00",
     "matched_in": "title"
    }
   ]

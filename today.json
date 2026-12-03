@@ -1,28 +1,46 @@
 {
- "generated": "2026-12-02T08:31:34+00:00",
+ "generated": "2026-12-03T13:08:17+00:00",
  "sources": [
   "El Comercio",
   "La República"
  ],
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "articles": [
   {
-   "title": "Yenifer Paredes cuestiona a Fuerza Popular y Jaime Abensur busca intimidarla: “Usted no me conoce”",
-   "url": "https://larepublica.pe/politica/2026/12/01/yenifer-paredes-cuestiona-a-fuerza-popular-y-jaime-abensur-busca-intimidarla-usted-no-me-conoce-hnews-34104",
-   "summary": "El intercambio de palabras se dio cuando la Comisión de Energía y Minas discutió la ampliación del Reinfo. Tras su intervención, Abensur se retiró de la sala Miguel Grau Seminario.",
-   "author": "Mauricio Muñoz",
-   "published": "2026-12-01T20:06:56+00:00",
-   "source": "La República",
-   "captured": "2026-12-02T08:31:34+00:00"
+   "title": "Cuatro bancadas alistan dictamen en minoría para cerrar el Reinfo: ¿Cuáles son los puntos de consenso?",
+   "url": "https://elcomercio.pe/politica/cuatro-bancadas-alistan-dictamen-en-minoria-para-cerrar-el-reinfo-cuales-son-los-puntos-de-consenso-noticia/",
+   "summary": "Las bancadas de Fuerza Popular, Renovación Popular, Buen Gobierno y un sector de Obras están alistando un dictamen en minoría que tiene como objetivo principal ponerle punto final al Registro Integral de Formalización Minera (Reinfo) en el marco de una nueva Ley MAPE. Esto luego de que el martes, en la Comisión de Energía y Minas de la Cámara de Diputados, el predictamen promovido por Yenider Paredes (Juntos por el Perú) no haya obtenido el apoyo requerido.",
+   "author": "Sebastian Ortiz Martínez",
+   "published": "2026-12-03T00:53:49+00:00",
+   "source": "El Comercio",
+   "captured": "2026-12-03T13:08:17+00:00"
   },
   {
-   "title": "La brújula táctica de Keiko Fujimori",
-   "url": "https://elcomercio.pe/opinion/columnistas/la-brujula-tactica-de-keiko-fujimori-por-juan-paredes-castro-noticia/",
-   "summary": "",
-   "author": "Juan Paredes Castro",
-   "published": "2026-12-01T11:00:01+00:00",
-   "source": "El Comercio",
-   "captured": "2026-12-02T08:31:34+00:00"
+   "title": "Indira Huilca cuestiona al fujimorismo por no asumir responsabilidades en Piura: “¿quién gobernó los últimos 20 años?",
+   "url": "https://larepublica.pe/politica/2026/12/02/indira-huilca-cuestiona-al-fujimorismo-por-no-asumir-responsabilidades-en-piura-quien-goberno-los-ultimos-20-anos-hnews-143824",
+   "summary": "Mientras el oficialismo culpa a otras gestiones por los daños de las lluvias, la diputada de Ahora Nación señaló la cercanía de exautoridades locales con el fujimorismo y cuestionó la falta de fiscalización en plena emergencia por las inundaciones.",
+   "author": "Jazmín Bianchi",
+   "published": "2026-12-02T21:58:23+00:00",
+   "source": "La República",
+   "captured": "2026-12-03T13:08:17+00:00"
+  },
+  {
+   "title": "Congreso: publican ley que deroga la creación del  Colegio Profesional de Artistas del Perú",
+   "url": "https://larepublica.pe/politica/2026/12/02/congreso-publican-ley-que-deroga-la-creacion-del-colegio-profesional-de-artistas-del-peru-hnews-82340",
+   "summary": "La derogación lleva las firmas de Miguel Ángel Torres y Alejandro Muñante, además de Keiko Fujimori y Luis Galarreta. La creación del colegio fue criticada por gremios artísticos desde su origen.",
+   "author": "Mauricio Muñoz",
+   "published": "2026-12-02T15:52:53+00:00",
+   "source": "La República",
+   "captured": "2026-12-03T13:08:17+00:00"
+  },
+  {
+   "title": "Gobierno de Keiko Fujimori autoriza suspensión perfecta y otras medidas laborales ante el Fenómeno El Niño",
+   "url": "https://larepublica.pe/politica/2026/12/02/gobierno-de-keiko-fujimori-autoriza-suspension-perfecta-y-otras-medidas-laborales-ante-el-fenomeno-el-nino-hnews-36500",
+   "summary": "El Ejecutivo dispuso que las empresas podrán suspender temporalmente la relación laboral y dejar de pagar las remuneraciones de sus trabajadores cuando no puedan aplicar otras alternativas para mantener las actividades. La medida no requiere autorización previa del Ministerio de Trabajo y estará sujeta a fiscalización posterior.",
+   "author": "Ariadna Yaya",
+   "published": "2026-12-02T13:27:47+00:00",
+   "source": "La República",
+   "captured": "2026-12-03T13:08:17+00:00"
   }
  ]
 }
