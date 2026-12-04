@@ -1,46 +1,64 @@
 {
- "generated": "2026-12-03T13:08:17+00:00",
+ "generated": "2026-12-04T09:07:14+00:00",
  "sources": [
   "El Comercio",
   "La República"
  ],
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "articles": [
   {
-   "title": "Cuatro bancadas alistan dictamen en minoría para cerrar el Reinfo: ¿Cuáles son los puntos de consenso?",
-   "url": "https://elcomercio.pe/politica/cuatro-bancadas-alistan-dictamen-en-minoria-para-cerrar-el-reinfo-cuales-son-los-puntos-de-consenso-noticia/",
-   "summary": "Las bancadas de Fuerza Popular, Renovación Popular, Buen Gobierno y un sector de Obras están alistando un dictamen en minoría que tiene como objetivo principal ponerle punto final al Registro Integral de Formalización Minera (Reinfo) en el marco de una nueva Ley MAPE. Esto luego de que el martes, en la Comisión de Energía y Minas de la Cámara de Diputados, el predictamen promovido por Yenider Paredes (Juntos por el Perú) no haya obtenido el apoyo requerido.",
+   "title": "¿El fin del Reinfo?: Dictamen en minoría plantea cierre de registro y da plazo de seis meses para formalización",
+   "url": "https://elcomercio.pe/politica/reinfo-pleno-de-la-camara-de-diputados-plazos-cierre-dictamenes-en-minoria-y-mayoria-comision-de-energia-y-minas-votos-yenifer-paredes-debate-detalles-noticia/",
+   "summary": "Un día después de que la Comisión de Energía y Minas de la Cámara de Diputados aprobará el dictamen en mayoría que propone ampliar el Registro Integral de Formalización Minera (Reinfo) hasta fines de 2027, en el marco de la nueva Ley MAPE, las bancadas de Fuerza Popular, Renovación Popular y Partido de Buen Gobierno presentaron su dictamen en minaría para cerrar este mecanismo el 31 de diciembre próximo.",
    "author": "Sebastian Ortiz Martínez",
-   "published": "2026-12-03T00:53:49+00:00",
+   "published": "2026-12-04T03:07:37+00:00",
    "source": "El Comercio",
-   "captured": "2026-12-03T13:08:17+00:00"
+   "captured": "2026-12-04T09:07:14+00:00"
   },
   {
-   "title": "Indira Huilca cuestiona al fujimorismo por no asumir responsabilidades en Piura: “¿quién gobernó los últimos 20 años?",
-   "url": "https://larepublica.pe/politica/2026/12/02/indira-huilca-cuestiona-al-fujimorismo-por-no-asumir-responsabilidades-en-piura-quien-goberno-los-ultimos-20-anos-hnews-143824",
-   "summary": "Mientras el oficialismo culpa a otras gestiones por los daños de las lluvias, la diputada de Ahora Nación señaló la cercanía de exautoridades locales con el fujimorismo y cuestionó la falta de fiscalización en plena emergencia por las inundaciones.",
-   "author": "Jazmín Bianchi",
-   "published": "2026-12-02T21:58:23+00:00",
+   "title": "La Ley MAPE de FP, Renovación y Buen Gobierno: ¿Cuáles son los puntos claves del dictamen que busca cerrar el Reinfo?",
+   "url": "https://elcomercio.pe/politica/la-ley-mape-de-fuerza-popular-renovacion-y-buen-gobierno-cuales-son-los-puntos-claves-del-dictamen-que-busca-cerrar-el-reinfo-noticia/",
+   "summary": "Horas después de que la Comisión de Energía y Minas de la Cámara de Diputados aprobara el dictamen en mayoría que pretende ampliar el Registro Integral de Formalización Minera (Reinfo) hasta fines de 2027, en el marco de la nueva Ley MAPE, las bancadas de Fuerza Popular, Renovación Popular y Partido de Buen Gobierno presentaron un texto en minoría para cerrar este mecanismo el 31 de diciembre próximo.",
+   "author": "Sebastian Ortiz Martínez",
+   "published": "2026-12-04T03:07:14+00:00",
+   "source": "El Comercio",
+   "captured": "2026-12-04T09:07:14+00:00"
+  },
+  {
+   "title": "Malestar en el Ejército por eventual designación del general Rabanal",
+   "url": "https://larepublica.pe/politica/2026/12/03/malestar-en-el-ejercito-peruano-por-eventual-designacion-del-general-rabanal-hnews-223644",
+   "summary": "Según el escalafón del instituto castrense, el general Carlos Rabanal Calderón, a quien la presidenta Keiko Fujimori designaría como Comandante General del Ejército, ocupa el octavo lugar. Nombrar a Rabanal podría forzar el pase al retiro de por lo menos tres generales de división con idénticas o mejores cualidades.",
+   "author": "Ángel Páez",
+   "published": "2026-12-04T00:49:53+00:00",
    "source": "La República",
-   "captured": "2026-12-03T13:08:17+00:00"
+   "captured": "2026-12-04T09:07:14+00:00"
   },
   {
-   "title": "Congreso: publican ley que deroga la creación del  Colegio Profesional de Artistas del Perú",
-   "url": "https://larepublica.pe/politica/2026/12/02/congreso-publican-ley-que-deroga-la-creacion-del-colegio-profesional-de-artistas-del-peru-hnews-82340",
-   "summary": "La derogación lleva las firmas de Miguel Ángel Torres y Alejandro Muñante, además de Keiko Fujimori y Luis Galarreta. La creación del colegio fue criticada por gremios artísticos desde su origen.",
-   "author": "Mauricio Muñoz",
-   "published": "2026-12-02T15:52:53+00:00",
-   "source": "La República",
-   "captured": "2026-12-03T13:08:17+00:00"
-  },
-  {
-   "title": "Gobierno de Keiko Fujimori autoriza suspensión perfecta y otras medidas laborales ante el Fenómeno El Niño",
-   "url": "https://larepublica.pe/politica/2026/12/02/gobierno-de-keiko-fujimori-autoriza-suspension-perfecta-y-otras-medidas-laborales-ante-el-fenomeno-el-nino-hnews-36500",
-   "summary": "El Ejecutivo dispuso que las empresas podrán suspender temporalmente la relación laboral y dejar de pagar las remuneraciones de sus trabajadores cuando no puedan aplicar otras alternativas para mantener las actividades. La medida no requiere autorización previa del Ministerio de Trabajo y estará sujeta a fiscalización posterior.",
+   "title": "Comisión de Justicia del Senado aprueba dictamen para derogar ‘Ley Soto’",
+   "url": "https://larepublica.pe/politica/2026/12/03/comision-de-justicia-del-senado-aprueba-dictamen-para-derogar-ley-soto-hnews-64869",
+   "summary": "La iniciativa obtuvo ocho votos a favor, dos en contra y una abstención. Los representantes de Fuerza Popular rechazaron el dictamen.",
    "author": "Ariadna Yaya",
-   "published": "2026-12-02T13:27:47+00:00",
+   "published": "2026-12-03T23:38:19+00:00",
    "source": "La República",
-   "captured": "2026-12-03T13:08:17+00:00"
+   "captured": "2026-12-04T09:07:14+00:00"
+  },
+  {
+   "title": "Keiko Fujimori saluda elección de Carlos Arias Lazarte como nuevo presidente del Poder Judicial",
+   "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-saluda-eleccion-de-carlos-arias-lazarte-como-nuevo-presidente-del-poder-judicial-ultimas-noticia/",
+   "summary": "La presidenta de la república, Keiko Fujimori, saludó la elección de Carlos Arias Lazarte como nuevo presidente del Poder Judicial para el periodo 2027-2028.",
+   "author": "Redacción EC",
+   "published": "2026-12-03T22:35:00+00:00",
+   "source": "El Comercio",
+   "captured": "2026-12-04T09:07:14+00:00"
+  },
+  {
+   "title": "Diethell Columbus denuncia que le impidieron votar en comisión de Energía y Minas que aprobó prorrogar el Reinfo",
+   "url": "https://elcomercio.pe/politica/congreso/diethell-columbus-denuncia-que-le-impidieron-votar-en-comision-de-energia-y-minas-que-aprobo-prorrogar-el-reinfo-ultimas-noticia/",
+   "summary": "El diputado de Fuerza Popular Diethell Columbus expresó su indignación luego de que, según denunció, la Comisión de Energía y Minas le impidiera participar y votar en la sesión en la que se aprobó el dictamen que plantea ampliar la vigencia del Registro Integral de Formalización Minera (Reinfo) hasta diciembre del 2027.",
+   "author": "Redacción EC",
+   "published": "2026-12-03T14:56:46+00:00",
+   "source": "El Comercio",
+   "captured": "2026-12-04T09:07:14+00:00"
   }
  ]
 }
