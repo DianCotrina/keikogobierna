@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:07:14+00:00",
+ "generated": "2026-12-04T19:37:22+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -15,13 +15,6 @@
     "url": "https://elcomercio.pe/politica/congreso/renovacion-popular-no-apoyara-mocion-de-censura-contra-el-canciller-asegura-senador-alejandro-munante-carlos-espa-escudo-de-las-americas-congreso-ultimas-noticia/",
     "source": "El Comercio",
     "published": "2026-12-04T04:45:40+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Cámara de Diputados debatirá moción de censura contra canciller Carlos Espá el próximo miércoles",
-    "url": "https://gestion.pe/peru/politica/camara-de-diputados-debatira-mocion-de-censura-contra-canciller-carlos-espa-este-miercoles-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-03T23:30:00+00:00",
     "matched_in": "title"
    },
    {
@@ -50,13 +43,6 @@
     "url": "https://elcomercio.pe/politica/congreso/censura-ronda-a-canciller-carlos-espa-la-ruta-que-seguiria-la-mocion-y-quienes-la-respaldan-noticia/",
     "source": "El Comercio",
     "published": "2026-12-03T19:35:00+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Autorizan viaje de canciller Espá a México para recibir Presidencia de Alianza del Pacífico",
-    "url": "https://gestion.pe/peru/autorizan-viaje-para-hoy-del-canciller-carlos-espa-a-mexico-para-recibir-presidencia-de-alianza-del-pacifico-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-03T16:12:00+00:00",
     "matched_in": "title"
    },
    {
@@ -111,10 +97,10 @@
   ],
   "guillermo-shinno-huamani": [
    {
-    "title": "Pleno de la cámara de Diputados admitió interpelación contra ministro de Energía y Minas, Guillermo Shinno",
-    "url": "https://rpp.pe/politica/congreso/guillermo-shinno-pleno-de-la-camara-de-diputados-admitio-interpelacion-contra-ministro-de-energia-y-minas-noticia-1721178",
-    "source": "RPP",
-    "published": "2026-12-03T20:21:24-05:00",
+    "title": "Minem pide al TC “cerrar” el Reinfo: tribunal podría prohibir más prórrogas, ¿cómo?",
+    "url": "https://gestion.pe/economia/minem-espera-que-tc-dicte-pronto-fallo-sobre-exencion-de-penas-a-mineria-ilegal-via-reinfo-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-04T19:30:00+00:00",
     "matched_in": "title"
    },
    {
@@ -125,52 +111,10 @@
     "matched_in": "title"
    },
    {
-    "title": "Gas natural: Cálidda eleva de 884 a 5.000 las conexiones domiciliarias previstas para Quillabamba",
-    "url": "https://rpp.pe/economia/economia/gas-natural-calidda-eleva-de-884-a-5000-las-conexiones-domiciliarias-previstas-para-quillabamba-noticia-1721174",
-    "source": "RPP",
-    "published": "2026-12-03T19:33:04-05:00",
-    "matched_in": "summary"
-   },
-   {
-    "title": "Minem prioriza el SITGAS y evalúa la conveniencia de desarrollar el ducto costero de TGP",
-    "url": "https://elcomercio.pe/economia/peru/tgp-el-minem-prioriza-el-sitgas-y-evalua-la-conveniencia-de-desarrollar-el-ducto-costero-de-tgp-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-03T23:05:02+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Ministro de Energía y Minas buscará cambiar dictamen que extiende el Reinfo: “iremos al Senado para ver cómo revertir esa situación”",
-    "url": "https://rpp.pe/economia/economia/ministro-de-energia-y-minas-buscara-cambiar-dictamen-que-extiende-el-reinfo-iremos-al-senado-para-ver-como-revertir-esa-situacion-noticia-1721159",
-    "source": "RPP",
-    "published": "2026-12-03T17:56:43-05:00",
-    "matched_in": "title"
-   },
-   {
     "title": "Guillermo Shinno: “Un año más de Reinfo implica un año más de sicariato y extorsión”",
     "url": "https://elcomercio.pe/politica/gobierno/guillermo-shinno-un-ano-mas-de-reinfo-implica-un-ano-mas-de-sicariato-y-extorsion-ultimas-noticia/",
     "source": "El Comercio",
     "published": "2026-12-03T18:43:48+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Minem tras aprobación de estudio ambiental del Lote Z-62: Se podrá desarrollar proyecto clave",
-    "url": "https://gestion.pe/economia/minem-ministro-shinno-sobre-aprobacion-de-estudio-ambiental-del-lote-z-62-permitira-desarrollar-proyecto-clave-en-el-norte-junto-a-anadarko-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-03T15:28:00+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Ministro Shinno ratifica que eventual ampliación del Reinfo protege a la minería ilegal",
-    "url": "https://elcomercio.pe/politica/gobierno/reinfo-ministro-guillermo-shinno-ratifica-que-eventual-ampliacion-del-reinfo-protege-a-la-mineria-ilegal-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-02T14:53:07+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Juntos por el Perú presenta moción de interpelación contra ministro de Energía y Minas, Guillermo Shinno",
-    "url": "https://elcomercio.pe/politica/congreso/diputada-anali-marquez-presenta-mocion-de-interpelacion-contra-ministro-de-energia-y-minas-guillermo-shinno-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-02T13:11:43+00:00",
     "matched_in": "title"
    }
   ],
@@ -181,39 +125,44 @@
     "source": "El Comercio",
     "published": "2026-12-03T15:54:12+00:00",
     "matched_in": "title"
+   }
+  ],
+  "luis-williams-dyer-fernandez": [
+   {
+    "title": "Diputado de Renovación Popular justifica a Dyer: “En la casa de mi mujer hay gente con dengue. No es culpa del ministro”",
+    "url": "https://larepublica.pe/politica/2026/12/04/diputado-de-renovacion-popular-justifica-a-dyer-en-la-casa-de-mi-mujer-hay-gente-con-dengue-no-es-culpa-del-ministro-hnews-131004",
+    "source": "La República",
+    "published": "2026-12-04T17:30:03+00:00",
+    "matched_in": "title"
    },
    {
-    "title": "Suspensión perfecta por El Niño: Sunafil no podría fiscalizar a mypes en algunas regiones",
-    "url": "https://gestion.pe/economia/management-empleo/suspension-perfecta-por-el-nino-sunafil-no-podria-fiscalizar-a-mypes-en-algunas-regiones-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-03T14:51:11+00:00",
-    "matched_in": "summary"
-   }
-  ],
-  "rafael-jorge-belaunde-llosa": [
-   {
-    "title": "El Comercio sobrevoló zonas más golpeadas por las inundaciones en Piura: más de 10.000 afectados en la región",
-    "url": "https://elcomercio.pe/peru/piura/el-comercio-sobrevolo-zonas-mas-golpeadas-por-las-inundaciones-en-piura-mas-de-10000-afectados-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-04T00:49:55+00:00",
-    "matched_in": "summary"
-   }
-  ],
-  "luis-fernando-galarreta-velarde": [
-   {
-    "title": "Ruth Luque presenta invitación a premier Galarreta para explicar temas en el Senado: “Tiene que responder por todo el gabinete”",
-    "url": "https://larepublica.pe/politica/2026/12/02/ruth-luque-presenta-invitacion-a-premier-galarreta-para-explicar-temas-en-el-senado-tiene-que-responder-por-todo-el-gabinete-hnews-31394",
-    "source": "La República",
-    "published": "2026-12-02T16:59:32+00:00",
+    "title": "“En la casa de mi mujer hay gente con dengue, no es culpa del ministro de Salud”, diputado de Renovación Popular defendió gestión contra El Niño",
+    "url": "https://www.infobae.com/peru/2026/12/04/en-la-casa-de-mi-mujer-hay-gente-con-dengue-no-es-culpa-del-ministro-de-salud-diputado-de-renovacion-popular-defendio-gestion-contra-el-nino/",
+    "source": "Infobae",
+    "published": "2026-12-04T17:01:13+00:00",
     "matched_in": "title"
    }
   ],
   "mauricio-fernando-arnillas-gonzalez": [
    {
-    "title": "Oposición en diputados busca citar al ministro de Vivienda para explicar fallas de los SARE que provocaron inundaciones en Piura",
-    "url": "https://larepublica.pe/politica/2026/12/02/oposicion-en-diputados-busca-citar-al-ministro-de-vivienda-para-explicar-fallas-de-los-sare-que-provocaron-inundaciones-en-piura-hnews-125154",
+    "title": "Fuerza Popular blinda a ministro de Vivienda: rechazan citar a Mauricio Arnillas por las inundaciones en Piura",
+    "url": "https://larepublica.pe/politica/2026/12/04/camara-de-diputados-rechaza-invitar-al-ministro-mauricio-arnillas-para-que-explique-acciones-en-su-sector-hnews-141460",
     "source": "La República",
-    "published": "2026-12-02T14:37:37+00:00",
+    "published": "2026-12-04T17:29:05+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Sesión de la Cámara de Diputados se suspendió tras incidente entre legisladores: esto es lo que pasó",
+    "url": "https://rpp.pe/politica/congreso/sesion-de-la-camara-de-diputados-se-suspendio-tras-incidente-entre-legisladores-esto-es-lo-que-paso-noticia-1721276",
+    "source": "RPP",
+    "published": "2026-12-04T12:15:24-05:00",
+    "matched_in": "summary"
+   },
+   {
+    "title": "Rechazan moción para que el ministro de Vivienda explique sus labores en Piura",
+    "url": "https://gestion.pe/peru/politica/congreso-diputados-rechazan-mocion-para-que-el-ministro-de-vivienda-explique-sus-labores-en-piura-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-04T16:40:58+00:00",
     "matched_in": "title"
    }
   ],
@@ -224,29 +173,6 @@
     "source": "Gestión",
     "published": "2026-12-04T07:00:00+00:00",
     "matched_in": "summary"
-   },
-   {
-    "title": "MEF se opone a nuevo retiro de CTS y AFP: “No hay ningún fundamento macroeconómico; sería destructivo”",
-    "url": "https://www.infobae.com/peru/2026/12/03/mef-se-opone-a-nuevo-retiro-de-cts-y-afp-no-hay-ningun-fundamento-macroeconomico-seria-destructivo/",
-    "source": "Infobae",
-    "published": "2026-12-03T23:48:10+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Elmer Cuba en contra de más retiros de AFP y CTS: \"No hay ningún fundamento\"",
-    "url": "https://rpp.pe/politica/gobierno/elmer-cuba-ministro-de-economia-rechaza-proyectos-de-ley-para-permitir-mas-retiros-de-afp-y-cts-noticia-1721151",
-    "source": "RPP",
-    "published": "2026-12-03T17:33:26-05:00",
-    "matched_in": "title"
-   }
-  ],
-  "marco-antonio-vinelli-ruiz": [
-   {
-    "title": "Lluvias en Piura dejan más de 900 damnificados, señaló Marco Vinelli, titular del Midagri",
-    "url": "https://rpp.pe/politica/gobierno/lluvias-en-piura-dejan-mas-de-900-damnificados-senalo-marco-vinelli-titular-del-midagri-noticia-1721148",
-    "source": "RPP",
-    "published": "2026-12-03T17:08:46-05:00",
-    "matched_in": "title"
    }
   ],
   "maritza-ivonne-canales-martinez": [
@@ -255,22 +181,6 @@
     "url": "https://gestion.pe/economia/midis-beneficiarios-del-bono-de-s200-seran-identificados-sin-tramites-y-podran-consultar-con-dni-noticia/",
     "source": "Gestión",
     "published": "2026-12-04T01:00:00+00:00",
-    "matched_in": "summary"
-   }
-  ],
-  "luis-williams-dyer-fernandez": [
-   {
-    "title": "Minsa rechaza escasez de vacunas contra el dengue y reporta 125 mil altas médicas",
-    "url": "https://www.infobae.com/peru/2026/12/03/minsa-rechaza-escasez-de-vacunas-contra-el-dengue-y-reporta-125-mil-altas-medicas/",
-    "source": "Infobae",
-    "published": "2026-12-03T23:45:58+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Vacunación contra el dengue en Perú ampliará su cobertura: niños desde los 6 años podrán recibir la dosis",
-    "url": "https://www.infobae.com/peru/2026/12/03/vacunacion-contra-el-dengue-en-peru-ampliara-su-cobertura-ninos-desde-los-6-anos-podran-recibir-la-dosis/",
-    "source": "Infobae",
-    "published": "2026-12-03T21:15:49+00:00",
     "matched_in": "summary"
    }
   ]
