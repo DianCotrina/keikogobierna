@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T19:37:22+00:00",
+ "generated": "2026-12-05T04:07:00+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -9,6 +9,43 @@
   "Infobae"
  ],
  "ministers": {
+  "guillermo-shinno-huamani": [
+   {
+    "title": "Ministro Shinno califica como un \"paso muy importante\" la aprobación del dictamen que plantea cerrar Reinfo",
+    "url": "https://www.infobae.com/peru/2026/12/05/ministro-shinno-califica-como-un-paso-muy-importante-la-aprobacion-del-dictamen-que-plantea-cerrar-reinfo/",
+    "source": "Infobae",
+    "published": "2026-12-05T01:25:26+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Ministro Shinno responderá a dos interpelaciones en la Cámara de Diputados",
+    "url": "https://gestion.pe/peru/politica/ministro-shinno-respondera-a-dos-interpelaciones-en-la-camara-de-diputados-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-04T20:50:57+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Ministro de Energía y Minas, Guillermo Shinno, será interpelado el viernes 11 de diciembre",
+    "url": "https://elcomercio.pe/politica/congreso/ministro-de-energia-y-minas-guillermo-shinno-sera-interpelado-el-viernes-11-de-diciembre-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-04T20:35:56+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Minem pide al TC “cerrar” el Reinfo: tribunal podría prohibir más prórrogas, ¿cómo?",
+    "url": "https://gestion.pe/economia/minem-espera-que-tc-dicte-pronto-fallo-sobre-exencion-de-penas-a-mineria-ilegal-via-reinfo-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-04T19:30:00+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Guillermo Shinno: “Un año más de Reinfo implica un año más de sicariato y extorsión”",
+    "url": "https://elcomercio.pe/politica/gobierno/guillermo-shinno-un-ano-mas-de-reinfo-implica-un-ano-mas-de-sicariato-y-extorsion-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-03T18:43:48+00:00",
+    "matched_in": "title"
+   }
+  ],
   "alfonso-carlos-espa-y-garces-alvear": [
    {
     "title": "Renovación Popular no apoyará moción de censura contra el canciller, asegura senador Alejandro Muñante",
@@ -65,57 +102,6 @@
     "source": "El Comercio",
     "published": "2026-12-03T14:08:46+00:00",
     "matched_in": "title"
-   },
-   {
-    "title": "Canciller Carlos Espá evita declarar sobre moción de censura en su contra: “Yo no especulo”",
-    "url": "https://larepublica.pe/politica/2026/12/02/canciller-carlos-espa-evita-declarar-sobre-mocion-de-censura-en-su-contra-yo-no-especulo-hnews-74374",
-    "source": "La República",
-    "published": "2026-12-02T22:39:18+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Carlos Espá: presentan moción de censura por fallas en misa de León XIV y adhesión del Perú al Escudo de las Américas",
-    "url": "https://larepublica.pe/politica/2026/12/02/carlos-espa-presentan-mocion-de-censura-por-fallas-en-misa-de-leon-xiv-y-adhesion-del-peru-al-escudo-de-las-americas-hnews-40418",
-    "source": "La República",
-    "published": "2026-12-02T21:55:42+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Canciller pide disculpas por fallas en misa del papa León XIV en Las Palmas y resuelve contratos: todo lo que dijo ante el Congreso",
-    "url": "https://elcomercio.pe/politica/canciller-pide-disculpas-por-fallas-en-misa-del-papa-leon-xiv-en-las-palmas-y-resuelve-contratos-todo-lo-que-dijo-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-02T20:00:00+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Carlos Espá: Cuatro bancadas presentan moción de censura contra canciller",
-    "url": "https://elcomercio.pe/politica/congreso/carlos-espa-bancadas-de-oposicion-impulsan-mocion-de-censura-contra-canciller-en-la-camara-de-diputados-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-02T14:54:07+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "guillermo-shinno-huamani": [
-   {
-    "title": "Minem pide al TC “cerrar” el Reinfo: tribunal podría prohibir más prórrogas, ¿cómo?",
-    "url": "https://gestion.pe/economia/minem-espera-que-tc-dicte-pronto-fallo-sobre-exencion-de-penas-a-mineria-ilegal-via-reinfo-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-04T19:30:00+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Cámara de Diputados admite interpelar al ministro de Energía y Minas, Guillermo Shinno",
-    "url": "https://gestion.pe/peru/politica/camara-de-diputados-admiten-interpelar-al-ministro-de-energia-y-minas-guillermo-shinno-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-04T00:46:15+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Guillermo Shinno: “Un año más de Reinfo implica un año más de sicariato y extorsión”",
-    "url": "https://elcomercio.pe/politica/gobierno/guillermo-shinno-un-ano-mas-de-reinfo-implica-un-ano-mas-de-sicariato-y-extorsion-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-03T18:43:48+00:00",
-    "matched_in": "title"
    }
   ],
   "juan-manuel-kosme-sheput-moore": [
@@ -127,7 +113,60 @@
     "matched_in": "title"
    }
   ],
+  "rafael-jorge-belaunde-llosa": [
+   {
+    "title": "Mindef: Carlos Rabanal no será Comandante General de Ejército",
+    "url": "https://larepublica.pe/politica/2026/12/04/mindef-carlos-rabanal-no-sera-comandante-general-de-ejercito-ministerio-de-defensa-hnews-251104",
+    "source": "La República",
+    "published": "2026-12-04T23:43:46+00:00",
+    "matched_in": "title"
+   }
+  ],
+  "mauricio-fernando-arnillas-gonzalez": [
+   {
+    "title": "Lluvias en Piura de este viernes superaron la capacidad de los sistemas de drenaje",
+    "url": "https://gestion.pe/peru/lluvias-en-piura-superaron-la-capacidad-de-los-sistemas-de-drenaje-y-evacuacion-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-05T02:53:20+00:00",
+    "matched_in": "summary"
+   },
+   {
+    "title": "Ministro de Vivienda sobre las lluvias en Piura: \"Los cinco SARES están funcionando a su totalidad\"",
+    "url": "https://rpp.pe/peru/piura/lluvias-en-piura-ministro-de-vivienda-afirma-que-los-cinco-sares-estan-funcionando-a-su-totalidad-en-la-ciudad-noticia-1721357",
+    "source": "RPP",
+    "published": "2026-12-04T19:36:11-05:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "“¡Oiga, qué le pasa, siéntese nomás!”, Reto y Abensur protagonizan incidente en Pleno de diputados",
+    "url": "https://larepublica.pe/politica/2026/12/04/oiga-que-le-pasa-sientese-nomas-reto-y-abensur-protagonizan-incidente-en-pleno-de-diputados-hnews-319280",
+    "source": "La República",
+    "published": "2026-12-04T19:42:04+00:00",
+    "matched_in": "summary"
+   },
+   {
+    "title": "Fuerza Popular blinda a ministro de Vivienda: rechazan citar a Mauricio Arnillas por las inundaciones en Piura",
+    "url": "https://larepublica.pe/politica/2026/12/04/camara-de-diputados-rechaza-invitar-al-ministro-mauricio-arnillas-para-que-explique-acciones-en-su-sector-hnews-141460",
+    "source": "La República",
+    "published": "2026-12-04T17:29:05+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Rechazan moción para que el ministro de Vivienda explique sus labores en Piura",
+    "url": "https://gestion.pe/peru/politica/congreso-diputados-rechazan-mocion-para-que-el-ministro-de-vivienda-explique-sus-labores-en-piura-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-04T16:40:58+00:00",
+    "matched_in": "title"
+   }
+  ],
   "luis-williams-dyer-fernandez": [
+   {
+    "title": "Cenares: empresas privadas asumirán el almacenamiento y distribución de medicamentos, anuncia ministro de Salud",
+    "url": "https://rpp.pe/peru/actualidad/cenares-empresas-privadas-se-encargaran-de-los-almacenes-anuncio-ministro-luis-dyer-noticia-1721344",
+    "source": "RPP",
+    "published": "2026-12-04T22:32:18-05:00",
+    "matched_in": "title"
+   },
    {
     "title": "Diputado de Renovación Popular justifica a Dyer: “En la casa de mi mujer hay gente con dengue. No es culpa del ministro”",
     "url": "https://larepublica.pe/politica/2026/12/04/diputado-de-renovacion-popular-justifica-a-dyer-en-la-casa-de-mi-mujer-hay-gente-con-dengue-no-es-culpa-del-ministro-hnews-131004",
@@ -143,30 +182,23 @@
     "matched_in": "title"
    }
   ],
-  "mauricio-fernando-arnillas-gonzalez": [
+  "luis-fernando-galarreta-velarde": [
    {
-    "title": "Fuerza Popular blinda a ministro de Vivienda: rechazan citar a Mauricio Arnillas por las inundaciones en Piura",
-    "url": "https://larepublica.pe/politica/2026/12/04/camara-de-diputados-rechaza-invitar-al-ministro-mauricio-arnillas-para-que-explique-acciones-en-su-sector-hnews-141460",
-    "source": "La República",
-    "published": "2026-12-04T17:29:05+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Sesión de la Cámara de Diputados se suspendió tras incidente entre legisladores: esto es lo que pasó",
-    "url": "https://rpp.pe/politica/congreso/sesion-de-la-camara-de-diputados-se-suspendio-tras-incidente-entre-legisladores-esto-es-lo-que-paso-noticia-1721276",
-    "source": "RPP",
-    "published": "2026-12-04T12:15:24-05:00",
-    "matched_in": "summary"
-   },
-   {
-    "title": "Rechazan moción para que el ministro de Vivienda explique sus labores en Piura",
-    "url": "https://gestion.pe/peru/politica/congreso-diputados-rechazan-mocion-para-que-el-ministro-de-vivienda-explique-sus-labores-en-piura-noticia/",
+    "title": "Premier Galarreta rechaza nuevos retiros de AFP en medio de la emergencia por El Niño",
+    "url": "https://gestion.pe/peru/politica/premier-galarreta-rechaza-nuevos-retiros-de-afp-en-medio-de-la-emergencia-por-el-nino-noticia/",
     "source": "Gestión",
-    "published": "2026-12-04T16:40:58+00:00",
+    "published": "2026-12-05T02:13:26+00:00",
     "matched_in": "title"
    }
   ],
   "elmer-rafael-cuba-bustinza": [
+   {
+    "title": "Premier Galarreta rechaza nuevos retiros de AFP en medio de la emergencia por El Niño",
+    "url": "https://gestion.pe/peru/politica/premier-galarreta-rechaza-nuevos-retiros-de-afp-en-medio-de-la-emergencia-por-el-nino-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-05T02:13:26+00:00",
+    "matched_in": "summary"
+   },
    {
     "title": "Gobierno entregará bonos de S/ 200 y S/ 500 para familias vulnerables ante El Niño",
     "url": "https://gestion.pe/economia/gobierno-entregara-bonos-de-s-200-y-s-500-para-familias-vulnerables-ante-el-fenomeno-el-nino-noticia/",
@@ -175,12 +207,21 @@
     "matched_in": "summary"
    }
   ],
+  "rogers-martin-valencia-espinoza": [
+   {
+    "title": "Perú apunta a elevar en 5% el comercio con países de la Alianza del Pacífico en 2027",
+    "url": "https://gestion.pe/peru/peru-apunta-a-elevar-en-5-el-comercio-con-paises-de-la-alianza-del-pacifico-en-2027-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-04T22:07:20+00:00",
+    "matched_in": "summary"
+   }
+  ],
   "maritza-ivonne-canales-martinez": [
    {
-    "title": "Bono de S/200: así podrás saber si estás en la lista de beneficiarios sin hacer trámites",
+    "title": "Bono de S/ 200: así podrás saber si estás en la lista de beneficiarios sin hacer trámites",
     "url": "https://gestion.pe/economia/midis-beneficiarios-del-bono-de-s200-seran-identificados-sin-tramites-y-podran-consultar-con-dni-noticia/",
     "source": "Gestión",
-    "published": "2026-12-04T01:00:00+00:00",
+    "published": "2026-12-04T20:21:40+00:00",
     "matched_in": "summary"
    }
   ]
