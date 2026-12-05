@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T04:07:00+00:00",
+ "generated": "2026-12-05T14:02:53+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -9,44 +9,14 @@
   "Infobae"
  ],
  "ministers": {
-  "guillermo-shinno-huamani": [
-   {
-    "title": "Ministro Shinno califica como un \"paso muy importante\" la aprobación del dictamen que plantea cerrar Reinfo",
-    "url": "https://www.infobae.com/peru/2026/12/05/ministro-shinno-califica-como-un-paso-muy-importante-la-aprobacion-del-dictamen-que-plantea-cerrar-reinfo/",
-    "source": "Infobae",
-    "published": "2026-12-05T01:25:26+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Ministro Shinno responderá a dos interpelaciones en la Cámara de Diputados",
-    "url": "https://gestion.pe/peru/politica/ministro-shinno-respondera-a-dos-interpelaciones-en-la-camara-de-diputados-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-04T20:50:57+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Ministro de Energía y Minas, Guillermo Shinno, será interpelado el viernes 11 de diciembre",
-    "url": "https://elcomercio.pe/politica/congreso/ministro-de-energia-y-minas-guillermo-shinno-sera-interpelado-el-viernes-11-de-diciembre-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-04T20:35:56+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Minem pide al TC “cerrar” el Reinfo: tribunal podría prohibir más prórrogas, ¿cómo?",
-    "url": "https://gestion.pe/economia/minem-espera-que-tc-dicte-pronto-fallo-sobre-exencion-de-penas-a-mineria-ilegal-via-reinfo-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-04T19:30:00+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Guillermo Shinno: “Un año más de Reinfo implica un año más de sicariato y extorsión”",
-    "url": "https://elcomercio.pe/politica/gobierno/guillermo-shinno-un-ano-mas-de-reinfo-implica-un-ano-mas-de-sicariato-y-extorsion-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-03T18:43:48+00:00",
-    "matched_in": "title"
-   }
-  ],
   "alfonso-carlos-espa-y-garces-alvear": [
+   {
+    "title": "Luis Galarreta ratifica respaldo a canciller Espá y ministro Shinno ante cuestionamientos del Congreso",
+    "url": "https://elcomercio.pe/politica/luis-galarreta-ratifica-respaldo-a-ministros-ante-cuestionamientos-del-congreso-carlos-espa-guillermo-shinno-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-05T12:33:50+00:00",
+    "matched_in": "title"
+   },
    {
     "title": "Renovación Popular no apoyará moción de censura contra el canciller, asegura senador Alejandro Muñante",
     "url": "https://elcomercio.pe/politica/congreso/renovacion-popular-no-apoyara-mocion-de-censura-contra-el-canciller-asegura-senador-alejandro-munante-carlos-espa-escudo-de-las-americas-congreso-ultimas-noticia/",
@@ -101,6 +71,43 @@
     "url": "https://elcomercio.pe/politica/internacional/canciller-carlos-espa-viajara-a-mexico-para-participar-en-reunion-y-ceremonia-de-traspaso-de-la-presidencia-de-la-alianza-del-pacifico-al-peru-ultimas-noticia/",
     "source": "El Comercio",
     "published": "2026-12-03T14:08:46+00:00",
+    "matched_in": "title"
+   }
+  ],
+  "guillermo-shinno-huamani": [
+   {
+    "title": "Ministro Shinno califica como un \"paso muy importante\" la aprobación del dictamen que plantea cerrar Reinfo",
+    "url": "https://www.infobae.com/peru/2026/12/05/ministro-shinno-califica-como-un-paso-muy-importante-la-aprobacion-del-dictamen-que-plantea-cerrar-reinfo/",
+    "source": "Infobae",
+    "published": "2026-12-05T01:25:26+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Ministro Shinno responderá a dos interpelaciones en la Cámara de Diputados",
+    "url": "https://gestion.pe/peru/politica/ministro-shinno-respondera-a-dos-interpelaciones-en-la-camara-de-diputados-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-04T20:50:57+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Ministro de Energía y Minas, Guillermo Shinno, será interpelado el viernes 11 de diciembre",
+    "url": "https://elcomercio.pe/politica/congreso/ministro-de-energia-y-minas-guillermo-shinno-sera-interpelado-el-viernes-11-de-diciembre-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-04T20:35:56+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Minem pide al TC “cerrar” el Reinfo: tribunal podría prohibir más prórrogas, ¿cómo?",
+    "url": "https://gestion.pe/economia/minem-espera-que-tc-dicte-pronto-fallo-sobre-exencion-de-penas-a-mineria-ilegal-via-reinfo-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-04T19:30:00+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Guillermo Shinno: “Un año más de Reinfo implica un año más de sicariato y extorsión”",
+    "url": "https://elcomercio.pe/politica/gobierno/guillermo-shinno-un-ano-mas-de-reinfo-implica-un-ano-mas-de-sicariato-y-extorsion-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-03T18:43:48+00:00",
     "matched_in": "title"
    }
   ],
@@ -173,37 +180,32 @@
     "source": "La República",
     "published": "2026-12-04T17:30:03+00:00",
     "matched_in": "title"
-   },
-   {
-    "title": "“En la casa de mi mujer hay gente con dengue, no es culpa del ministro de Salud”, diputado de Renovación Popular defendió gestión contra El Niño",
-    "url": "https://www.infobae.com/peru/2026/12/04/en-la-casa-de-mi-mujer-hay-gente-con-dengue-no-es-culpa-del-ministro-de-salud-diputado-de-renovacion-popular-defendio-gestion-contra-el-nino/",
-    "source": "Infobae",
-    "published": "2026-12-04T17:01:13+00:00",
-    "matched_in": "title"
    }
   ],
   "luis-fernando-galarreta-velarde": [
    {
-    "title": "Premier Galarreta rechaza nuevos retiros de AFP en medio de la emergencia por El Niño",
+    "title": "Nuevo retiro de AFP por El Niño, ¿qué dijo el premier Galarreta sobre esta propuesta?",
     "url": "https://gestion.pe/peru/politica/premier-galarreta-rechaza-nuevos-retiros-de-afp-en-medio-de-la-emergencia-por-el-nino-noticia/",
     "source": "Gestión",
-    "published": "2026-12-05T02:13:26+00:00",
+    "published": "2026-12-05T13:42:24+00:00",
     "matched_in": "title"
    }
   ],
   "elmer-rafael-cuba-bustinza": [
    {
-    "title": "Premier Galarreta rechaza nuevos retiros de AFP en medio de la emergencia por El Niño",
+    "title": "Nuevo retiro de AFP por El Niño, ¿qué dijo el premier Galarreta sobre esta propuesta?",
     "url": "https://gestion.pe/peru/politica/premier-galarreta-rechaza-nuevos-retiros-de-afp-en-medio-de-la-emergencia-por-el-nino-noticia/",
     "source": "Gestión",
-    "published": "2026-12-05T02:13:26+00:00",
+    "published": "2026-12-05T13:42:24+00:00",
     "matched_in": "summary"
-   },
+   }
+  ],
+  "maritza-ivonne-canales-martinez": [
    {
-    "title": "Gobierno entregará bonos de S/ 200 y S/ 500 para familias vulnerables ante El Niño",
-    "url": "https://gestion.pe/economia/gobierno-entregara-bonos-de-s-200-y-s-500-para-familias-vulnerables-ante-el-fenomeno-el-nino-noticia/",
+    "title": "Bono de S/ 200: así podrás saber si estás en la lista de beneficiarios sin hacer trámites",
+    "url": "https://gestion.pe/economia/midis-beneficiarios-del-bono-de-s200-seran-identificados-sin-tramites-y-podran-consultar-con-dni-noticia/",
     "source": "Gestión",
-    "published": "2026-12-04T07:00:00+00:00",
+    "published": "2026-12-05T13:26:51+00:00",
     "matched_in": "summary"
    }
   ],
@@ -213,15 +215,6 @@
     "url": "https://gestion.pe/peru/peru-apunta-a-elevar-en-5-el-comercio-con-paises-de-la-alianza-del-pacifico-en-2027-noticia/",
     "source": "Gestión",
     "published": "2026-12-04T22:07:20+00:00",
-    "matched_in": "summary"
-   }
-  ],
-  "maritza-ivonne-canales-martinez": [
-   {
-    "title": "Bono de S/ 200: así podrás saber si estás en la lista de beneficiarios sin hacer trámites",
-    "url": "https://gestion.pe/economia/midis-beneficiarios-del-bono-de-s200-seran-identificados-sin-tramites-y-podran-consultar-con-dni-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-04T20:21:40+00:00",
     "matched_in": "summary"
    }
   ]
