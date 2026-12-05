@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T14:02:53+00:00",
+ "generated": "2026-12-05T22:55:49+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -30,58 +30,9 @@
     "source": "La República",
     "published": "2026-12-03T23:13:17+00:00",
     "matched_in": "title"
-   },
-   {
-    "title": "Carlos Espá viajará a México: canciller participará en traspaso de la presidencia de la Alianza del Pacífico al Perú",
-    "url": "https://larepublica.pe/politica/2026/12/03/carlos-espa-viajara-a-mexico-canciller-participara-en-traspaso-de-la-presidencia-de-la-alianza-del-pacifico-al-peru-hnews-90246",
-    "source": "La República",
-    "published": "2026-12-03T22:53:50+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Renovación Popular buscará salvar al canciller Carlos Espá de la censura",
-    "url": "https://larepublica.pe/politica/2026/12/03/renovacion-popular-buscara-salvar-al-canciller-carlos-espa-de-la-censura-81654",
-    "source": "La República",
-    "published": "2026-12-03T19:50:48+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Censura ronda a canciller Carlos Espá: Pleno debate moción el miércoles 9 ¿quiénes la respaldan?",
-    "url": "https://elcomercio.pe/politica/congreso/censura-ronda-a-canciller-carlos-espa-la-ruta-que-seguiria-la-mocion-y-quienes-la-respaldan-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-03T19:35:00+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Juan Sheput rechaza moción de censura contra Carlos Espá y cuestiona a Juntos por el Perú y las bancadas que apoyan pedido",
-    "url": "https://elcomercio.pe/politica/gobierno/juan-sheput-rechaza-mocion-de-censura-contra-carlos-espa-y-cuestiona-a-juntos-por-el-peru-y-las-bancadas-que-apoyan-pedido-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-03T15:54:12+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Los motivos en la moción de censura a Carlos Espá: la misa en Las Palmas y la adhesión al Escudo de las Américas",
-    "url": "https://larepublica.pe/politica/2026/12/03/los-motivos-en-la-mocion-de-censura-a-carlos-espa-la-misa-en-las-palmas-y-la-adhesion-al-escudo-de-las-americas-hnews-165390",
-    "source": "La República",
-    "published": "2026-12-03T14:35:31+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Carlos Espá viajará a México para participar en reunión y ceremonia de traspaso de la presidencia de la Alianza del Pacífico al Perú",
-    "url": "https://elcomercio.pe/politica/internacional/canciller-carlos-espa-viajara-a-mexico-para-participar-en-reunion-y-ceremonia-de-traspaso-de-la-presidencia-de-la-alianza-del-pacifico-al-peru-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-03T14:08:46+00:00",
-    "matched_in": "title"
    }
   ],
   "guillermo-shinno-huamani": [
-   {
-    "title": "Ministro Shinno califica como un \"paso muy importante\" la aprobación del dictamen que plantea cerrar Reinfo",
-    "url": "https://www.infobae.com/peru/2026/12/05/ministro-shinno-califica-como-un-paso-muy-importante-la-aprobacion-del-dictamen-que-plantea-cerrar-reinfo/",
-    "source": "Infobae",
-    "published": "2026-12-05T01:25:26+00:00",
-    "matched_in": "title"
-   },
    {
     "title": "Ministro Shinno responderá a dos interpelaciones en la Cámara de Diputados",
     "url": "https://gestion.pe/peru/politica/ministro-shinno-respondera-a-dos-interpelaciones-en-la-camara-de-diputados-noticia/",
@@ -102,25 +53,16 @@
     "source": "Gestión",
     "published": "2026-12-04T19:30:00+00:00",
     "matched_in": "title"
-   },
-   {
-    "title": "Guillermo Shinno: “Un año más de Reinfo implica un año más de sicariato y extorsión”",
-    "url": "https://elcomercio.pe/politica/gobierno/guillermo-shinno-un-ano-mas-de-reinfo-implica-un-ano-mas-de-sicariato-y-extorsion-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-03T18:43:48+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "juan-manuel-kosme-sheput-moore": [
-   {
-    "title": "Juan Sheput rechaza moción de censura contra Carlos Espá y cuestiona a Juntos por el Perú y las bancadas que apoyan pedido",
-    "url": "https://elcomercio.pe/politica/gobierno/juan-sheput-rechaza-mocion-de-censura-contra-carlos-espa-y-cuestiona-a-juntos-por-el-peru-y-las-bancadas-que-apoyan-pedido-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-03T15:54:12+00:00",
-    "matched_in": "title"
    }
   ],
   "rafael-jorge-belaunde-llosa": [
+   {
+    "title": "Rafael Belaunde minimiza nuevas inundaciones en Piura: “La magnitud ahora es menor que la semana pasada”",
+    "url": "https://larepublica.pe/politica/2026/12/05/rafael-belaunde-minimiza-nuevas-inundaciones-en-piura-la-magnitud-ahora-es-menor-que-la-semana-pasada-hnews-289480",
+    "source": "La República",
+    "published": "2026-12-05T21:24:33+00:00",
+    "matched_in": "title"
+   },
    {
     "title": "Mindef: Carlos Rabanal no será Comandante General de Ejército",
     "url": "https://larepublica.pe/politica/2026/12/04/mindef-carlos-rabanal-no-sera-comandante-general-de-ejercito-ministerio-de-defensa-hnews-251104",
@@ -131,18 +73,32 @@
   ],
   "mauricio-fernando-arnillas-gonzalez": [
    {
+    "title": "“Ica tiene que prepararse para lo peor”: la nueva advertencia del ministra de Vivienda por los efectos del Fenómeno El Niño",
+    "url": "https://www.infobae.com/peru/2026/12/05/ica-tiene-que-prepararse-para-lo-peor-la-nueva-advertencia-del-ministra-de-vivienda-por-los-efectos-del-fenomeno-el-nino/",
+    "source": "Infobae",
+    "published": "2026-12-05T22:05:52+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "\"Pido que nos preparemos para lo peor\": ministro de Vivienda advierte que Ica podría soportar lluvias similares a Piura",
+    "url": "https://rpp.pe/peru/ica/ministro-de-vivienda-mauricio-arnillas-advierte-que-ica-podria-soportar-lluvias-similares-a-piura-noticia-1721459",
+    "source": "RPP",
+    "published": "2026-12-05T15:45:59-05:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Ernesto Zunini cuestiona al Gobierno de Fujimori por blindar al ministro de Vivienda ante nuevas inundaciones en Piura",
+    "url": "https://larepublica.pe/politica/2026/12/05/ernesto-zunini-cuestiona-al-gobierno-de-fujimori-por-blindar-al-ministro-de-vivienda-ante-nuevas-inundaciones-en-piura-hnews-202585",
+    "source": "La República",
+    "published": "2026-12-05T19:48:41+00:00",
+    "matched_in": "title"
+   },
+   {
     "title": "Lluvias en Piura de este viernes superaron la capacidad de los sistemas de drenaje",
     "url": "https://gestion.pe/peru/lluvias-en-piura-superaron-la-capacidad-de-los-sistemas-de-drenaje-y-evacuacion-noticia/",
     "source": "Gestión",
     "published": "2026-12-05T02:53:20+00:00",
     "matched_in": "summary"
-   },
-   {
-    "title": "Ministro de Vivienda sobre las lluvias en Piura: \"Los cinco SARES están funcionando a su totalidad\"",
-    "url": "https://rpp.pe/peru/piura/lluvias-en-piura-ministro-de-vivienda-afirma-que-los-cinco-sares-estan-funcionando-a-su-totalidad-en-la-ciudad-noticia-1721357",
-    "source": "RPP",
-    "published": "2026-12-04T19:36:11-05:00",
-    "matched_in": "title"
    },
    {
     "title": "“¡Oiga, qué le pasa, siéntese nomás!”, Reto y Abensur protagonizan incidente en Pleno de diputados",
@@ -168,18 +124,20 @@
   ],
   "luis-williams-dyer-fernandez": [
    {
-    "title": "Cenares: empresas privadas asumirán el almacenamiento y distribución de medicamentos, anuncia ministro de Salud",
-    "url": "https://rpp.pe/peru/actualidad/cenares-empresas-privadas-se-encargaran-de-los-almacenes-anuncio-ministro-luis-dyer-noticia-1721344",
-    "source": "RPP",
-    "published": "2026-12-04T22:32:18-05:00",
-    "matched_in": "title"
-   },
-   {
     "title": "Diputado de Renovación Popular justifica a Dyer: “En la casa de mi mujer hay gente con dengue. No es culpa del ministro”",
     "url": "https://larepublica.pe/politica/2026/12/04/diputado-de-renovacion-popular-justifica-a-dyer-en-la-casa-de-mi-mujer-hay-gente-con-dengue-no-es-culpa-del-ministro-hnews-131004",
     "source": "La República",
     "published": "2026-12-04T17:30:03+00:00",
     "matched_in": "title"
+   }
+  ],
+  "maritza-ivonne-canales-martinez": [
+   {
+    "title": "Bono de S/ 200: así podrás saber si estás en la lista de beneficiarios sin hacer trámites",
+    "url": "https://gestion.pe/economia/midis-beneficiarios-del-bono-de-s200-seran-identificados-sin-tramites-y-podran-consultar-con-dni-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-05T18:23:25+00:00",
+    "matched_in": "summary"
    }
   ],
   "luis-fernando-galarreta-velarde": [
@@ -197,15 +155,6 @@
     "url": "https://gestion.pe/peru/politica/premier-galarreta-rechaza-nuevos-retiros-de-afp-en-medio-de-la-emergencia-por-el-nino-noticia/",
     "source": "Gestión",
     "published": "2026-12-05T13:42:24+00:00",
-    "matched_in": "summary"
-   }
-  ],
-  "maritza-ivonne-canales-martinez": [
-   {
-    "title": "Bono de S/ 200: así podrás saber si estás en la lista de beneficiarios sin hacer trámites",
-    "url": "https://gestion.pe/economia/midis-beneficiarios-del-bono-de-s200-seran-identificados-sin-tramites-y-podran-consultar-con-dni-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-05T13:26:51+00:00",
     "matched_in": "summary"
    }
   ],
