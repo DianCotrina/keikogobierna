@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T22:55:49+00:00",
+ "generated": "2026-12-06T03:44:14+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -10,6 +10,13 @@
  ],
  "ministers": {
   "alfonso-carlos-espa-y-garces-alvear": [
+   {
+    "title": "Fernando García señala que Carlos Espá ya no cuenta con el respaldo del fujimorismo",
+    "url": "https://larepublica.pe/politica/2026/12/05/fernando-garcia-senala-que-carlos-espa-ya-no-cuenta-con-el-respaldo-del-fujimorismo-hnews-220510",
+    "source": "La República",
+    "published": "2026-12-06T03:24:37+00:00",
+    "matched_in": "title"
+   },
    {
     "title": "Luis Galarreta ratifica respaldo a canciller Espá y ministro Shinno ante cuestionamientos del Congreso",
     "url": "https://elcomercio.pe/politica/luis-galarreta-ratifica-respaldo-a-ministros-ante-cuestionamientos-del-congreso-carlos-espa-guillermo-shinno-ultimas-noticia/",
@@ -22,13 +29,6 @@
     "url": "https://elcomercio.pe/politica/congreso/renovacion-popular-no-apoyara-mocion-de-censura-contra-el-canciller-asegura-senador-alejandro-munante-carlos-espa-escudo-de-las-americas-congreso-ultimas-noticia/",
     "source": "El Comercio",
     "published": "2026-12-04T04:45:40+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Pleno de Diputados debatirá el miércoles 9 de diciembre la moción que busca censurar al canciller Espá",
-    "url": "https://larepublica.pe/politica/2026/12/03/pleno-de-diputados-debatira-el-miercoles-9-de-diciembre-la-mocion-que-busca-censurar-al-canciller-espa-hnews-76413",
-    "source": "La República",
-    "published": "2026-12-03T23:13:17+00:00",
     "matched_in": "title"
    }
   ],
@@ -55,23 +55,14 @@
     "matched_in": "title"
    }
   ],
-  "rafael-jorge-belaunde-llosa": [
+  "mauricio-fernando-arnillas-gonzalez": [
    {
-    "title": "Rafael Belaunde minimiza nuevas inundaciones en Piura: “La magnitud ahora es menor que la semana pasada”",
-    "url": "https://larepublica.pe/politica/2026/12/05/rafael-belaunde-minimiza-nuevas-inundaciones-en-piura-la-magnitud-ahora-es-menor-que-la-semana-pasada-hnews-289480",
-    "source": "La República",
-    "published": "2026-12-05T21:24:33+00:00",
+    "title": "Ministro de Vivienda advierte sobre lluvias en Ica: “Pido que nos preparemos para lo peor”",
+    "url": "https://elcomercio.pe/peru/ica/ministro-de-vivienda-advierte-sobre-lluvias-en-ica-pido-que-nos-preparemos-para-lo-peor-fenomeno-el-nino-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-06T02:40:00+00:00",
     "matched_in": "title"
    },
-   {
-    "title": "Mindef: Carlos Rabanal no será Comandante General de Ejército",
-    "url": "https://larepublica.pe/politica/2026/12/04/mindef-carlos-rabanal-no-sera-comandante-general-de-ejercito-ministerio-de-defensa-hnews-251104",
-    "source": "La República",
-    "published": "2026-12-04T23:43:46+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "mauricio-fernando-arnillas-gonzalez": [
    {
     "title": "“Ica tiene que prepararse para lo peor”: la nueva advertencia del ministra de Vivienda por los efectos del Fenómeno El Niño",
     "url": "https://www.infobae.com/peru/2026/12/05/ica-tiene-que-prepararse-para-lo-peor-la-nueva-advertencia-del-ministra-de-vivienda-por-los-efectos-del-fenomeno-el-nino/",
@@ -122,6 +113,22 @@
     "matched_in": "title"
    }
   ],
+  "rafael-jorge-belaunde-llosa": [
+   {
+    "title": "Rafael Belaunde minimiza nuevas inundaciones en Piura: “La magnitud ahora es menor que la semana pasada”",
+    "url": "https://larepublica.pe/politica/2026/12/05/rafael-belaunde-minimiza-nuevas-inundaciones-en-piura-la-magnitud-ahora-es-menor-que-la-semana-pasada-hnews-289480",
+    "source": "La República",
+    "published": "2026-12-05T21:24:33+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Mindef: Carlos Rabanal no será Comandante General de Ejército",
+    "url": "https://larepublica.pe/politica/2026/12/04/mindef-carlos-rabanal-no-sera-comandante-general-de-ejercito-ministerio-de-defensa-hnews-251104",
+    "source": "La República",
+    "published": "2026-12-04T23:43:46+00:00",
+    "matched_in": "title"
+   }
+  ],
   "luis-williams-dyer-fernandez": [
    {
     "title": "Diputado de Renovación Popular justifica a Dyer: “En la casa de mi mujer hay gente con dengue. No es culpa del ministro”",
@@ -131,21 +138,12 @@
     "matched_in": "title"
    }
   ],
-  "maritza-ivonne-canales-martinez": [
-   {
-    "title": "Bono de S/ 200: así podrás saber si estás en la lista de beneficiarios sin hacer trámites",
-    "url": "https://gestion.pe/economia/midis-beneficiarios-del-bono-de-s200-seran-identificados-sin-tramites-y-podran-consultar-con-dni-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-05T18:23:25+00:00",
-    "matched_in": "summary"
-   }
-  ],
   "luis-fernando-galarreta-velarde": [
    {
     "title": "Nuevo retiro de AFP por El Niño, ¿qué dijo el premier Galarreta sobre esta propuesta?",
     "url": "https://gestion.pe/peru/politica/premier-galarreta-rechaza-nuevos-retiros-de-afp-en-medio-de-la-emergencia-por-el-nino-noticia/",
     "source": "Gestión",
-    "published": "2026-12-05T13:42:24+00:00",
+    "published": "2026-12-06T01:23:00+00:00",
     "matched_in": "title"
    }
   ],
@@ -154,7 +152,16 @@
     "title": "Nuevo retiro de AFP por El Niño, ¿qué dijo el premier Galarreta sobre esta propuesta?",
     "url": "https://gestion.pe/peru/politica/premier-galarreta-rechaza-nuevos-retiros-de-afp-en-medio-de-la-emergencia-por-el-nino-noticia/",
     "source": "Gestión",
-    "published": "2026-12-05T13:42:24+00:00",
+    "published": "2026-12-06T01:23:00+00:00",
+    "matched_in": "summary"
+   }
+  ],
+  "maritza-ivonne-canales-martinez": [
+   {
+    "title": "Bono de S/ 200: así podrás saber si estás en la lista de beneficiarios sin hacer trámites",
+    "url": "https://gestion.pe/economia/midis-beneficiarios-del-bono-de-s200-seran-identificados-sin-tramites-y-podran-consultar-con-dni-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-05T18:23:25+00:00",
     "matched_in": "summary"
    }
   ],
