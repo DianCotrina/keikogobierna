@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T14:12:37+00:00",
+ "generated": "2026-12-06T23:05:14+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -10,6 +10,13 @@
  ],
  "ministers": {
   "alfonso-carlos-espa-y-garces-alvear": [
+   {
+    "title": "Censura ronda a canciller Carlos Espá: Pleno debate moción el miércoles 9 ¿quiénes la respaldan?",
+    "url": "https://elcomercio.pe/politica/congreso/censura-ronda-a-canciller-carlos-espa-la-ruta-que-seguiria-la-mocion-y-quienes-la-respaldan-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-06T20:05:00+00:00",
+    "matched_in": "title"
+   },
    {
     "title": "Fernando García señala que Carlos Espá ya no cuenta con el respaldo del fujimorismo",
     "url": "https://larepublica.pe/politica/2026/12/05/fernando-garcia-senala-que-carlos-espa-ya-no-cuenta-con-el-respaldo-del-fujimorismo-hnews-220510",
@@ -22,29 +29,6 @@
     "url": "https://elcomercio.pe/politica/luis-galarreta-ratifica-respaldo-a-ministros-ante-cuestionamientos-del-congreso-carlos-espa-guillermo-shinno-ultimas-noticia/",
     "source": "El Comercio",
     "published": "2026-12-05T12:33:50+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "guillermo-shinno-huamani": [
-   {
-    "title": "Ministro Shinno responderá a dos interpelaciones en la Cámara de Diputados",
-    "url": "https://gestion.pe/peru/politica/ministro-shinno-respondera-a-dos-interpelaciones-en-la-camara-de-diputados-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-04T20:50:57+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Ministro de Energía y Minas, Guillermo Shinno, será interpelado el viernes 11 de diciembre",
-    "url": "https://elcomercio.pe/politica/congreso/ministro-de-energia-y-minas-guillermo-shinno-sera-interpelado-el-viernes-11-de-diciembre-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-04T20:35:56+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Minem pide al TC “cerrar” el Reinfo: tribunal podría prohibir más prórrogas, ¿cómo?",
-    "url": "https://gestion.pe/economia/minem-espera-que-tc-dicte-pronto-fallo-sobre-exencion-de-penas-a-mineria-ilegal-via-reinfo-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-04T19:30:00+00:00",
     "matched_in": "title"
    }
   ],
@@ -66,20 +50,6 @@
   ],
   "mauricio-fernando-arnillas-gonzalez": [
    {
-    "title": "“Ica tiene que prepararse para lo peor”: la nueva advertencia del ministra de Vivienda por los efectos del Fenómeno El Niño",
-    "url": "https://www.infobae.com/peru/2026/12/05/ica-tiene-que-prepararse-para-lo-peor-la-nueva-advertencia-del-ministra-de-vivienda-por-los-efectos-del-fenomeno-el-nino/",
-    "source": "Infobae",
-    "published": "2026-12-05T22:05:52+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "\"Pido que nos preparemos para lo peor\": ministro de Vivienda advierte que Ica podría soportar lluvias similares a Piura",
-    "url": "https://rpp.pe/peru/ica/ministro-de-vivienda-mauricio-arnillas-advierte-que-ica-podria-soportar-lluvias-similares-a-piura-noticia-1721459",
-    "source": "RPP",
-    "published": "2026-12-05T15:45:59-05:00",
-    "matched_in": "title"
-   },
-   {
     "title": "Ernesto Zunini cuestiona al Gobierno de Fujimori por blindar al ministro de Vivienda ante nuevas inundaciones en Piura",
     "url": "https://larepublica.pe/politica/2026/12/05/ernesto-zunini-cuestiona-al-gobierno-de-fujimori-por-blindar-al-ministro-de-vivienda-ante-nuevas-inundaciones-en-piura-hnews-202585",
     "source": "La República",
@@ -92,29 +62,6 @@
     "source": "Gestión",
     "published": "2026-12-05T02:53:20+00:00",
     "matched_in": "summary"
-   },
-   {
-    "title": "“¡Oiga, qué le pasa, siéntese nomás!”, Reto y Abensur protagonizan incidente en Pleno de diputados",
-    "url": "https://larepublica.pe/politica/2026/12/04/oiga-que-le-pasa-sientese-nomas-reto-y-abensur-protagonizan-incidente-en-pleno-de-diputados-hnews-319280",
-    "source": "La República",
-    "published": "2026-12-04T19:42:04+00:00",
-    "matched_in": "summary"
-   },
-   {
-    "title": "Fuerza Popular blinda a ministro de Vivienda: rechazan citar a Mauricio Arnillas por las inundaciones en Piura",
-    "url": "https://larepublica.pe/politica/2026/12/04/camara-de-diputados-rechaza-invitar-al-ministro-mauricio-arnillas-para-que-explique-acciones-en-su-sector-hnews-141460",
-    "source": "La República",
-    "published": "2026-12-04T17:29:05+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "luis-williams-dyer-fernandez": [
-   {
-    "title": "Diputado de Renovación Popular justifica a Dyer: “En la casa de mi mujer hay gente con dengue. No es culpa del ministro”",
-    "url": "https://larepublica.pe/politica/2026/12/04/diputado-de-renovacion-popular-justifica-a-dyer-en-la-casa-de-mi-mujer-hay-gente-con-dengue-no-es-culpa-del-ministro-hnews-131004",
-    "source": "La República",
-    "published": "2026-12-04T17:30:03+00:00",
-    "matched_in": "title"
    }
   ],
   "luis-fernando-galarreta-velarde": [
@@ -141,15 +88,6 @@
     "url": "https://gestion.pe/economia/midis-beneficiarios-del-bono-de-s200-seran-identificados-sin-tramites-y-podran-consultar-con-dni-noticia/",
     "source": "Gestión",
     "published": "2026-12-05T18:23:25+00:00",
-    "matched_in": "summary"
-   }
-  ],
-  "rogers-martin-valencia-espinoza": [
-   {
-    "title": "Perú apunta a elevar en 5% el comercio con países de la Alianza del Pacífico en 2027",
-    "url": "https://gestion.pe/peru/peru-apunta-a-elevar-en-5-el-comercio-con-paises-de-la-alianza-del-pacifico-en-2027-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-04T22:07:20+00:00",
     "matched_in": "summary"
    }
   ]
