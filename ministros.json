@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T23:05:14+00:00",
+ "generated": "2026-12-07T16:42:30+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -23,13 +23,6 @@
     "source": "La República",
     "published": "2026-12-06T03:24:37+00:00",
     "matched_in": "title"
-   },
-   {
-    "title": "Luis Galarreta ratifica respaldo a canciller Espá y ministro Shinno ante cuestionamientos del Congreso",
-    "url": "https://elcomercio.pe/politica/luis-galarreta-ratifica-respaldo-a-ministros-ante-cuestionamientos-del-congreso-carlos-espa-guillermo-shinno-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-05T12:33:50+00:00",
-    "matched_in": "title"
    }
   ],
   "rafael-jorge-belaunde-llosa": [
@@ -38,13 +31,6 @@
     "url": "https://larepublica.pe/politica/2026/12/05/rafael-belaunde-minimiza-nuevas-inundaciones-en-piura-la-magnitud-ahora-es-menor-que-la-semana-pasada-hnews-289480",
     "source": "La República",
     "published": "2026-12-05T21:24:33+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Mindef: Carlos Rabanal no será Comandante General de Ejército",
-    "url": "https://larepublica.pe/politica/2026/12/04/mindef-carlos-rabanal-no-sera-comandante-general-de-ejercito-ministerio-de-defensa-hnews-251104",
-    "source": "La República",
-    "published": "2026-12-04T23:43:46+00:00",
     "matched_in": "title"
    }
   ],
@@ -55,40 +41,31 @@
     "source": "La República",
     "published": "2026-12-05T19:48:41+00:00",
     "matched_in": "title"
-   },
-   {
-    "title": "Lluvias en Piura de este viernes superaron la capacidad de los sistemas de drenaje",
-    "url": "https://gestion.pe/peru/lluvias-en-piura-superaron-la-capacidad-de-los-sistemas-de-drenaje-y-evacuacion-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-05T02:53:20+00:00",
-    "matched_in": "summary"
    }
   ],
-  "luis-fernando-galarreta-velarde": [
+  "marco-antonio-vinelli-ruiz": [
    {
-    "title": "Nuevo retiro de AFP por El Niño, ¿qué dijo el premier Galarreta sobre esta propuesta?",
-    "url": "https://gestion.pe/peru/politica/premier-galarreta-rechaza-nuevos-retiros-de-afp-en-medio-de-la-emergencia-por-el-nino-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-06T01:23:00+00:00",
+    "title": "Vinelli dice que los SARE en Piura fueron diseñados para lluvias promedio y resultaron insuficientes ante fuertes precipitaciones",
+    "url": "https://rpp.pe/politica/actualidad/vinelli-dice-que-los-sare-en-piura-fueron-disenados-para-lluvias-promedio-y-resultaron-insuficientes-noticia-1721655",
+    "source": "RPP",
+    "published": "2026-12-07T11:12:54-05:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Ministro Marco Vinelli descarta desabastecimiento de alimentos pese a alza de precios por El Niño y el petróleo",
+    "url": "https://rpp.pe/peru/actualidad/ministro-marco-vinelli-descarta-desabastecimiento-de-alimentos-pese-a-alza-de-precios-por-el-nino-y-el-petroleo-noticia-1721636",
+    "source": "RPP",
+    "published": "2026-12-07T10:03:23-05:00",
     "matched_in": "title"
    }
   ],
-  "elmer-rafael-cuba-bustinza": [
+  "guillermo-shinno-huamani": [
    {
-    "title": "Nuevo retiro de AFP por El Niño, ¿qué dijo el premier Galarreta sobre esta propuesta?",
-    "url": "https://gestion.pe/peru/politica/premier-galarreta-rechaza-nuevos-retiros-de-afp-en-medio-de-la-emergencia-por-el-nino-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-06T01:23:00+00:00",
-    "matched_in": "summary"
-   }
-  ],
-  "maritza-ivonne-canales-martinez": [
-   {
-    "title": "Bono de S/ 200: así podrás saber si estás en la lista de beneficiarios sin hacer trámites",
-    "url": "https://gestion.pe/economia/midis-beneficiarios-del-bono-de-s200-seran-identificados-sin-tramites-y-podran-consultar-con-dni-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-05T18:23:25+00:00",
-    "matched_in": "summary"
+    "title": "Guillermo Shinno responde por movilización de mineros por el fin del Reinfo: “Siempre han pedido la salida del ministro”",
+    "url": "https://www.infobae.com/peru/2026/12/07/guillermo-shinno-responde-por-movilizacion-de-mineros-por-el-fin-del-reinfo-siempre-han-pedido-la-salida-del-ministro/",
+    "source": "Infobae",
+    "published": "2026-12-07T16:36:50+00:00",
+    "matched_in": "title"
    }
   ]
  }
