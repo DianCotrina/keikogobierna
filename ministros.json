@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T16:42:30+00:00",
+ "generated": "2026-12-08T05:32:52+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -11,60 +11,91 @@
  "ministers": {
   "alfonso-carlos-espa-y-garces-alvear": [
    {
+    "title": "Moción de censura a Carlos Espá: ¿Qué bancadas respaldan su salida de la Cancillería?",
+    "url": "https://elcomercio.pe/politica/mocion-de-censura-a-carlos-espa-que-bancadas-respaldan-su-salida-de-la-cancilleria-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-08T05:01:00+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Cámara de Diputados debatirá moción de censura contra Carlos Espá este jueves 10 de diciembre",
+    "url": "https://rpp.pe/politica/congreso/camara-de-diputados-debatira-mocion-de-censura-contra-carlos-espa-este-jueves-10-de-diciembre-noticia-1721757",
+    "source": "RPP",
+    "published": "2026-12-07T22:39:49-05:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Buen Gobierno votará en bloque a favor de la censura contra Carlos Espá",
+    "url": "https://larepublica.pe/politica/2026/12/07/buen-gobierno-votara-en-bloque-a-favor-de-la-censura-contra-carlos-espa-hnews-189791",
+    "source": "La República",
+    "published": "2026-12-08T02:02:09+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Diputados posterga para el jueves 10 de diciembre el debate de la censura contra Carlos Espá",
+    "url": "https://larepublica.pe/politica/2026/12/07/diputados-posterga-para-el-jueves-10-de-diciembre-el-debate-de-la-censura-contra-carlos-espa-hnews-546049",
+    "source": "La República",
+    "published": "2026-12-08T01:40:32+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Keiko Fujimori aborda con canciller Carlos Espá prioridades del Perú en la presidencia pro témpore de la Alianza del Pacífico",
+    "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-aborda-con-canciller-carlos-espa-prioridades-del-peru-en-la-presidencia-pro-tempore-de-la-alianza-del-pacifico-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-08T01:18:23+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "“Keiko Fujimori tiene que durar sus cinco años”: López Aliaga respalda a la presidenta y revela que le escribe por WhatsApp",
+    "url": "https://www.infobae.com/peru/2026/12/07/keiko-fujimori-tiene-que-durar-sus-cinco-anos-rafael-lopez-aliaga-respalda-a-la-presidenta-y-revela-que-le-escribe-por-whatsapp/",
+    "source": "Infobae",
+    "published": "2026-12-07T20:33:36+00:00",
+    "matched_in": "summary"
+   },
+   {
+    "title": "César Astudillo considera “excesiva” moción de censura contra canciller Carlos Espá",
+    "url": "https://elcomercio.pe/politica/gobierno/cesar-astudillo-considera-excesiva-mocion-de-censura-contra-canciller-carlos-espa-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-07T19:33:43+00:00",
+    "matched_in": "title"
+   },
+   {
     "title": "Censura ronda a canciller Carlos Espá: Pleno debate moción el miércoles 9 ¿quiénes la respaldan?",
     "url": "https://elcomercio.pe/politica/congreso/censura-ronda-a-canciller-carlos-espa-la-ruta-que-seguiria-la-mocion-y-quienes-la-respaldan-noticia/",
     "source": "El Comercio",
     "published": "2026-12-06T20:05:00+00:00",
     "matched_in": "title"
+   }
+  ],
+  "cesar-augusto-astudillo-salcedo": [
+   {
+    "title": "Mininter anuncia destrabe de tres escuelas de la PNP y compra de 1,600 patrulleros",
+    "url": "https://gestion.pe/peru/mininter-anuncia-destrabe-de-tres-escuelas-de-la-pnp-y-compra-de-1600-patrulleros-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-07T23:18:00+00:00",
+    "matched_in": "title"
    },
    {
-    "title": "Fernando García señala que Carlos Espá ya no cuenta con el respaldo del fujimorismo",
-    "url": "https://larepublica.pe/politica/2026/12/05/fernando-garcia-senala-que-carlos-espa-ya-no-cuenta-con-el-respaldo-del-fujimorismo-hnews-220510",
+    "title": "César Astudillo sobre reforma policial: “No es darle de baja a todo el mundo”",
+    "url": "https://larepublica.pe/politica/2026/12/07/cesar-astudillo-sobre-reforma-policial-no-es-darle-de-baja-a-todo-el-mundo-hnews-589554",
     "source": "La República",
-    "published": "2026-12-06T03:24:37+00:00",
+    "published": "2026-12-07T22:50:21+00:00",
     "matched_in": "title"
-   }
-  ],
-  "rafael-jorge-belaunde-llosa": [
+   },
    {
-    "title": "Rafael Belaunde minimiza nuevas inundaciones en Piura: “La magnitud ahora es menor que la semana pasada”",
-    "url": "https://larepublica.pe/politica/2026/12/05/rafael-belaunde-minimiza-nuevas-inundaciones-en-piura-la-magnitud-ahora-es-menor-que-la-semana-pasada-hnews-289480",
-    "source": "La República",
-    "published": "2026-12-05T21:24:33+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "mauricio-fernando-arnillas-gonzalez": [
-   {
-    "title": "Ernesto Zunini cuestiona al Gobierno de Fujimori por blindar al ministro de Vivienda ante nuevas inundaciones en Piura",
-    "url": "https://larepublica.pe/politica/2026/12/05/ernesto-zunini-cuestiona-al-gobierno-de-fujimori-por-blindar-al-ministro-de-vivienda-ante-nuevas-inundaciones-en-piura-hnews-202585",
-    "source": "La República",
-    "published": "2026-12-05T19:48:41+00:00",
+    "title": "César Astudillo considera “excesiva” moción de censura contra canciller Carlos Espá",
+    "url": "https://elcomercio.pe/politica/gobierno/cesar-astudillo-considera-excesiva-mocion-de-censura-contra-canciller-carlos-espa-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-07T19:33:43+00:00",
     "matched_in": "title"
    }
   ],
   "marco-antonio-vinelli-ruiz": [
    {
-    "title": "Vinelli dice que los SARE en Piura fueron diseñados para lluvias promedio y resultaron insuficientes ante fuertes precipitaciones",
-    "url": "https://rpp.pe/politica/actualidad/vinelli-dice-que-los-sare-en-piura-fueron-disenados-para-lluvias-promedio-y-resultaron-insuficientes-noticia-1721655",
-    "source": "RPP",
-    "published": "2026-12-07T11:12:54-05:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Ministro Marco Vinelli descarta desabastecimiento de alimentos pese a alza de precios por El Niño y el petróleo",
-    "url": "https://rpp.pe/peru/actualidad/ministro-marco-vinelli-descarta-desabastecimiento-de-alimentos-pese-a-alza-de-precios-por-el-nino-y-el-petroleo-noticia-1721636",
-    "source": "RPP",
-    "published": "2026-12-07T10:03:23-05:00",
-    "matched_in": "title"
-   }
-  ],
-  "guillermo-shinno-huamani": [
-   {
-    "title": "Guillermo Shinno responde por movilización de mineros por el fin del Reinfo: “Siempre han pedido la salida del ministro”",
-    "url": "https://www.infobae.com/peru/2026/12/07/guillermo-shinno-responde-por-movilizacion-de-mineros-por-el-fin-del-reinfo-siempre-han-pedido-la-salida-del-ministro/",
-    "source": "Infobae",
-    "published": "2026-12-07T16:36:50+00:00",
+    "title": "Midagri descarta desabastecimiento de alimentos en Lima pese al impacto de El Niño",
+    "url": "https://gestion.pe/peru/midagri-descarta-desabastecimiento-de-alimentos-en-lima-pese-al-impacto-del-fenomeno-el-nino-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-07T18:54:00+00:00",
     "matched_in": "title"
    }
   ]
