@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T05:32:52+00:00",
+ "generated": "2026-12-08T22:14:23+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -11,17 +11,38 @@
  "ministers": {
   "alfonso-carlos-espa-y-garces-alvear": [
    {
-    "title": "Moción de censura a Carlos Espá: ¿Qué bancadas respaldan su salida de la Cancillería?",
+    "title": "Moción de censura a Carlos Espá: ¿Qué bancadas están a favor de la salida del canciller?",
     "url": "https://elcomercio.pe/politica/mocion-de-censura-a-carlos-espa-que-bancadas-respaldan-su-salida-de-la-cancilleria-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-08T05:01:00+00:00",
+    "published": "2026-12-08T20:39:00+00:00",
     "matched_in": "title"
    },
    {
-    "title": "Cámara de Diputados debatirá moción de censura contra Carlos Espá este jueves 10 de diciembre",
-    "url": "https://rpp.pe/politica/congreso/camara-de-diputados-debatira-mocion-de-censura-contra-carlos-espa-este-jueves-10-de-diciembre-noticia-1721757",
-    "source": "RPP",
-    "published": "2026-12-07T22:39:49-05:00",
+    "title": "Censura a Carlos Espá: Cámara de Diputados tendría los votos para removerlo de la Cancillería",
+    "url": "https://larepublica.pe/politica/2026/12/08/censura-a-carlos-espa-camara-de-diputados-tendrian-los-votos-para-removerlo-de-la-cancilleria-hnews-155152",
+    "source": "La República",
+    "published": "2026-12-08T20:32:43+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Ernesto Zunini confirma que Juntos por el Perú votará a favor de censurar a Espá: “Estamos haciendo un papelón internacional”",
+    "url": "https://larepublica.pe/politica/2026/12/08/ernesto-zunini-confirma-que-juntos-por-el-peru-votara-a-favor-de-censurar-a-espa-estamos-haciendo-un-papelon-internacional-hnews-685560",
+    "source": "La República",
+    "published": "2026-12-08T15:20:51+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Rafael Belaúnde rechaza censura contra canciller Espá y respalda su permanencia en Gabinete",
+    "url": "https://gestion.pe/peru/politica/rafael-belaunde-ministro-del-mindef-rechaza-censura-contra-canciller-carlos-espa-y-respalda-su-permanencia-en-el-gabinete-de-luis-galarreta-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-08T14:47:11+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Ministro de Defensa: “Espero que no tengan los votos” para censurar al canciller Carlos Espá",
+    "url": "https://elcomercio.pe/politica/gobierno/ministro-de-defensa-espero-que-no-tengan-los-votos-para-censurar-al-canciller-carlos-espa-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-08T13:17:21+00:00",
     "matched_in": "title"
    },
    {
@@ -46,28 +67,37 @@
     "matched_in": "title"
    },
    {
-    "title": "“Keiko Fujimori tiene que durar sus cinco años”: López Aliaga respalda a la presidenta y revela que le escribe por WhatsApp",
-    "url": "https://www.infobae.com/peru/2026/12/07/keiko-fujimori-tiene-que-durar-sus-cinco-anos-rafael-lopez-aliaga-respalda-a-la-presidenta-y-revela-que-le-escribe-por-whatsapp/",
-    "source": "Infobae",
-    "published": "2026-12-07T20:33:36+00:00",
-    "matched_in": "summary"
-   },
-   {
     "title": "César Astudillo considera “excesiva” moción de censura contra canciller Carlos Espá",
     "url": "https://elcomercio.pe/politica/gobierno/cesar-astudillo-considera-excesiva-mocion-de-censura-contra-canciller-carlos-espa-ultimas-noticia/",
     "source": "El Comercio",
     "published": "2026-12-07T19:33:43+00:00",
     "matched_in": "title"
+   }
+  ],
+  "rafael-jorge-belaunde-llosa": [
+   {
+    "title": "Rafael Belaúnde rechaza censura contra canciller Espá y respalda su permanencia en Gabinete",
+    "url": "https://gestion.pe/peru/politica/rafael-belaunde-ministro-del-mindef-rechaza-censura-contra-canciller-carlos-espa-y-respalda-su-permanencia-en-el-gabinete-de-luis-galarreta-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-08T14:47:11+00:00",
+    "matched_in": "title"
    },
    {
-    "title": "Censura ronda a canciller Carlos Espá: Pleno debate moción el miércoles 9 ¿quiénes la respaldan?",
-    "url": "https://elcomercio.pe/politica/congreso/censura-ronda-a-canciller-carlos-espa-la-ruta-que-seguiria-la-mocion-y-quienes-la-respaldan-noticia/",
+    "title": "Ministro de Defensa: “Espero que no tengan los votos” para censurar al canciller Carlos Espá",
+    "url": "https://elcomercio.pe/politica/gobierno/ministro-de-defensa-espero-que-no-tengan-los-votos-para-censurar-al-canciller-carlos-espa-ultimas-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-06T20:05:00+00:00",
+    "published": "2026-12-08T13:17:21+00:00",
     "matched_in": "title"
    }
   ],
   "cesar-augusto-astudillo-salcedo": [
+   {
+    "title": "Diputado de Renovación Popular solicita protección policial para tres bancadas del Senado ante movilización de mineros",
+    "url": "https://larepublica.pe/politica/2026/12/08/congreso-piden-proteccion-policial-para-senadores-de-fp-rp-y-buen-gobierno-ante-movilizacion-de-mineros-hnews-88832",
+    "source": "La República",
+    "published": "2026-12-08T18:20:30+00:00",
+    "matched_in": "summary"
+   },
    {
     "title": "Mininter anuncia destrabe de tres escuelas de la PNP y compra de 1,600 patrulleros",
     "url": "https://gestion.pe/peru/mininter-anuncia-destrabe-de-tres-escuelas-de-la-pnp-y-compra-de-1600-patrulleros-noticia/",
@@ -90,13 +120,13 @@
     "matched_in": "title"
    }
   ],
-  "marco-antonio-vinelli-ruiz": [
+  "guillermo-shinno-huamani": [
    {
-    "title": "Midagri descarta desabastecimiento de alimentos en Lima pese al impacto de El Niño",
-    "url": "https://gestion.pe/peru/midagri-descarta-desabastecimiento-de-alimentos-en-lima-pese-al-impacto-del-fenomeno-el-nino-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-07T18:54:00+00:00",
-    "matched_in": "title"
+    "title": "Lucanas: pasajeros varados se enfrentan a mineros artesanales que bloquean la vía Interoceánica [VIDEO]",
+    "url": "https://rpp.pe/peru/ayacucho/lucanas-pasajeros-varados-se-enfrentan-a-mineros-artesanales-que-bloquean-la-via-interoceanica-video-noticia-1721854",
+    "source": "RPP",
+    "published": "2026-12-08T14:45:55-05:00",
+    "matched_in": "summary"
    }
   ]
  }
