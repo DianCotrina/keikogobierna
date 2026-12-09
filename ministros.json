@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T22:14:23+00:00",
+ "generated": "2026-12-09T07:29:59+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -11,10 +11,24 @@
  "ministers": {
   "alfonso-carlos-espa-y-garces-alvear": [
    {
+    "title": "Pleno de Diputados debatirá la censura al canciller Espá esta semana",
+    "url": "https://gestion.pe/peru/politica/pleno-de-diputados-debatira-la-censura-al-canciller-espa-e-interpelara-al-ministro-shinno-esta-semana-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-09T02:18:37+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Juntos por el Perú confirma su voto a favor de la censura de Carlos Espá este jueves: “Se tiene que ir”",
+    "url": "https://www.infobae.com/peru/2026/12/08/juntos-por-el-peru-confirma-su-voto-a-favor-de-la-censura-de-carlos-espa-este-jueves-se-tiene-que-ir/",
+    "source": "Infobae",
+    "published": "2026-12-08T23:54:34+00:00",
+    "matched_in": "title"
+   },
+   {
     "title": "Moción de censura a Carlos Espá: ¿Qué bancadas están a favor de la salida del canciller?",
     "url": "https://elcomercio.pe/politica/mocion-de-censura-a-carlos-espa-que-bancadas-respaldan-su-salida-de-la-cancilleria-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-08T20:39:00+00:00",
+    "published": "2026-12-08T23:18:09+00:00",
     "matched_in": "title"
    },
    {
@@ -99,13 +113,6 @@
     "matched_in": "summary"
    },
    {
-    "title": "Mininter anuncia destrabe de tres escuelas de la PNP y compra de 1,600 patrulleros",
-    "url": "https://gestion.pe/peru/mininter-anuncia-destrabe-de-tres-escuelas-de-la-pnp-y-compra-de-1600-patrulleros-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-07T23:18:00+00:00",
-    "matched_in": "title"
-   },
-   {
     "title": "César Astudillo sobre reforma policial: “No es darle de baja a todo el mundo”",
     "url": "https://larepublica.pe/politica/2026/12/07/cesar-astudillo-sobre-reforma-policial-no-es-darle-de-baja-a-todo-el-mundo-hnews-589554",
     "source": "La República",
@@ -118,15 +125,6 @@
     "source": "El Comercio",
     "published": "2026-12-07T19:33:43+00:00",
     "matched_in": "title"
-   }
-  ],
-  "guillermo-shinno-huamani": [
-   {
-    "title": "Lucanas: pasajeros varados se enfrentan a mineros artesanales que bloquean la vía Interoceánica [VIDEO]",
-    "url": "https://rpp.pe/peru/ayacucho/lucanas-pasajeros-varados-se-enfrentan-a-mineros-artesanales-que-bloquean-la-via-interoceanica-video-noticia-1721854",
-    "source": "RPP",
-    "published": "2026-12-08T14:45:55-05:00",
-    "matched_in": "summary"
    }
   ]
  }
