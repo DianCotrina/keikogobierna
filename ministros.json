@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T07:29:59+00:00",
+ "generated": "2026-12-10T01:19:06+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -11,6 +11,55 @@
  "ministers": {
   "alfonso-carlos-espa-y-garces-alvear": [
    {
+    "title": "Roxana Rocha plantea que Carlos Espá evalúe “dar un paso al costado” ante posible censura",
+    "url": "https://gestion.pe/peru/roxana-rocha-plantea-que-carlos-espa-evalue-dar-un-paso-al-costado-ante-posible-censura-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-10T00:15:00+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Arturo Alegría rechaza moción de censura al canciller: “La izquierda trata de desestabilizar para tapar mala gestión en sus comisiones”",
+    "url": "https://elcomercio.pe/politica/congreso/diputado-arturo-alegria-rechaza-mocion-de-censura-al-canciller-carlos-espa-la-izquierda-trata-de-desestabilizar-para-tapar-mala-gestion-en-sus-comisiones-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-10T00:14:47+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Carlos Espá sería el primer ministro censurado del Gobierno de Keiko Fujimori",
+    "url": "https://larepublica.pe/politica/2026/12/09/carlos-espa-seria-el-primer-ministro-censurado-del-gobierno-de-keiko-fujimori-hnews-291330",
+    "source": "La República",
+    "published": "2026-12-09T23:45:37+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Diputada Roxana Rocha sugiere que canciller Carlos Espá renuncie para evitar la censura: \"Es mejor dar un paso al costado\"",
+    "url": "https://www.infobae.com/peru/2026/12/09/diputada-roxana-rocha-sugiere-que-canciller-carlos-espa-renuncie-para-evitar-la-censura-es-mejor-dar-un-paso-al-costado/",
+    "source": "Infobae",
+    "published": "2026-12-09T22:27:48+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Pleno de la Cámara de Diputados debate este jueves moción de censura al canciller Carlos Espá",
+    "url": "https://elcomercio.pe/politica/carlos-espa-en-vivo-camara-de-diputados-define-pedido-de-censura-al-canciller-debate-votacion-detalles-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-09T21:38:40+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Censura a Carlos Espá: Cámara de Diputados tendría los votos para removerlo de la Cancillería",
+    "url": "https://larepublica.pe/politica/2026/12/08/censura-a-carlos-espa-camara-de-diputados-tendrian-los-votos-para-removerlo-de-la-cancilleria-hnews-155152",
+    "source": "La República",
+    "published": "2026-12-09T18:48:49+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Carlos Espá: Diputados debaten este jueves moción de censura al canciller ¿Qué bancadas están a favor de su salida?",
+    "url": "https://elcomercio.pe/politica/mocion-de-censura-a-carlos-espa-que-bancadas-respaldan-su-salida-de-la-cancilleria-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-09T15:30:00+00:00",
+    "matched_in": "title"
+   },
+   {
     "title": "Pleno de Diputados debatirá la censura al canciller Espá esta semana",
     "url": "https://gestion.pe/peru/politica/pleno-de-diputados-debatira-la-censura-al-canciller-espa-e-interpelara-al-ministro-shinno-esta-semana-noticia/",
     "source": "Gestión",
@@ -18,38 +67,10 @@
     "matched_in": "title"
    },
    {
-    "title": "Juntos por el Perú confirma su voto a favor de la censura de Carlos Espá este jueves: “Se tiene que ir”",
-    "url": "https://www.infobae.com/peru/2026/12/08/juntos-por-el-peru-confirma-su-voto-a-favor-de-la-censura-de-carlos-espa-este-jueves-se-tiene-que-ir/",
-    "source": "Infobae",
-    "published": "2026-12-08T23:54:34+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Moción de censura a Carlos Espá: ¿Qué bancadas están a favor de la salida del canciller?",
-    "url": "https://elcomercio.pe/politica/mocion-de-censura-a-carlos-espa-que-bancadas-respaldan-su-salida-de-la-cancilleria-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-08T23:18:09+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Censura a Carlos Espá: Cámara de Diputados tendría los votos para removerlo de la Cancillería",
-    "url": "https://larepublica.pe/politica/2026/12/08/censura-a-carlos-espa-camara-de-diputados-tendrian-los-votos-para-removerlo-de-la-cancilleria-hnews-155152",
-    "source": "La República",
-    "published": "2026-12-08T20:32:43+00:00",
-    "matched_in": "title"
-   },
-   {
     "title": "Ernesto Zunini confirma que Juntos por el Perú votará a favor de censurar a Espá: “Estamos haciendo un papelón internacional”",
     "url": "https://larepublica.pe/politica/2026/12/08/ernesto-zunini-confirma-que-juntos-por-el-peru-votara-a-favor-de-censurar-a-espa-estamos-haciendo-un-papelon-internacional-hnews-685560",
     "source": "La República",
     "published": "2026-12-08T15:20:51+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Rafael Belaúnde rechaza censura contra canciller Espá y respalda su permanencia en Gabinete",
-    "url": "https://gestion.pe/peru/politica/rafael-belaunde-ministro-del-mindef-rechaza-censura-contra-canciller-carlos-espa-y-respalda-su-permanencia-en-el-gabinete-de-luis-galarreta-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-08T14:47:11+00:00",
     "matched_in": "title"
    },
    {
@@ -72,35 +93,23 @@
     "source": "La República",
     "published": "2026-12-08T01:40:32+00:00",
     "matched_in": "title"
-   },
-   {
-    "title": "Keiko Fujimori aborda con canciller Carlos Espá prioridades del Perú en la presidencia pro témpore de la Alianza del Pacífico",
-    "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-aborda-con-canciller-carlos-espa-prioridades-del-peru-en-la-presidencia-pro-tempore-de-la-alianza-del-pacifico-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-08T01:18:23+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "César Astudillo considera “excesiva” moción de censura contra canciller Carlos Espá",
-    "url": "https://elcomercio.pe/politica/gobierno/cesar-astudillo-considera-excesiva-mocion-de-censura-contra-canciller-carlos-espa-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-07T19:33:43+00:00",
-    "matched_in": "title"
    }
   ],
   "rafael-jorge-belaunde-llosa": [
-   {
-    "title": "Rafael Belaúnde rechaza censura contra canciller Espá y respalda su permanencia en Gabinete",
-    "url": "https://gestion.pe/peru/politica/rafael-belaunde-ministro-del-mindef-rechaza-censura-contra-canciller-carlos-espa-y-respalda-su-permanencia-en-el-gabinete-de-luis-galarreta-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-08T14:47:11+00:00",
-    "matched_in": "title"
-   },
    {
     "title": "Ministro de Defensa: “Espero que no tengan los votos” para censurar al canciller Carlos Espá",
     "url": "https://elcomercio.pe/politica/gobierno/ministro-de-defensa-espero-que-no-tengan-los-votos-para-censurar-al-canciller-carlos-espa-ultimas-noticia/",
     "source": "El Comercio",
     "published": "2026-12-08T13:17:21+00:00",
+    "matched_in": "title"
+   }
+  ],
+  "luis-fernando-galarreta-velarde": [
+   {
+    "title": "PCM asegura que respeta la autonomía del INEI tras revelarse presiones por reducir cifras de homicidios",
+    "url": "https://larepublica.pe/politica/2026/12/09/pcm-asegura-que-respeta-la-autonomia-del-inei-tras-revelarse-presiones-por-reducir-cifras-de-homicidios-hnews-890469",
+    "source": "La República",
+    "published": "2026-12-09T20:03:24+00:00",
     "matched_in": "title"
    }
   ],
@@ -111,20 +120,6 @@
     "source": "La República",
     "published": "2026-12-08T18:20:30+00:00",
     "matched_in": "summary"
-   },
-   {
-    "title": "César Astudillo sobre reforma policial: “No es darle de baja a todo el mundo”",
-    "url": "https://larepublica.pe/politica/2026/12/07/cesar-astudillo-sobre-reforma-policial-no-es-darle-de-baja-a-todo-el-mundo-hnews-589554",
-    "source": "La República",
-    "published": "2026-12-07T22:50:21+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "César Astudillo considera “excesiva” moción de censura contra canciller Carlos Espá",
-    "url": "https://elcomercio.pe/politica/gobierno/cesar-astudillo-considera-excesiva-mocion-de-censura-contra-canciller-carlos-espa-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-07T19:33:43+00:00",
-    "matched_in": "title"
    }
   ]
  }
