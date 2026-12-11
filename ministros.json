@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T20:37:49+00:00",
+ "generated": "2026-12-11T11:56:07+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -11,39 +11,46 @@
  "ministers": {
   "alfonso-carlos-espa-y-garces-alvear": [
    {
-    "title": "“No hay ninguna crisis”: Gobierno respalda “al 100%” al canciller Carlos Espá, acorralado por moción de censura",
-    "url": "https://www.infobae.com/peru/2026/12/10/no-hay-ninguna-crisis-gobierno-respalda-al-100-al-canciller-carlos-espa-acorralado-por-mocion-de-censura/",
-    "source": "Infobae",
-    "published": "2026-12-10T20:32:48+00:00",
+    "title": "Censurar usando pretextos",
+    "url": "https://elcomercio.pe/opinion/editorial/la-mocion-de-censura-contra-carlos-espa-utiliza-como-excusas-las-fallas-en-la-misa-papal-para-castigar-politicamente-el-ingreso-del-peru-al-escudo-de-las-americas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-11T05:10:00+00:00",
+    "matched_in": "summary"
+   },
+   {
+    "title": "Congreso posterga debate de censura contra canciller Carlos Espá para este viernes",
+    "url": "https://gestion.pe/peru/politica/congreso-posterga-debate-de-censura-contra-canciller-carlos-espa-para-este-viernes-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-11T04:45:00+00:00",
     "matched_in": "title"
    },
    {
-    "title": "Censura de Carlos Espá EN VIVO: Cámara de Diputados debate moción por fallas en misa papal y política exterior",
+    "title": "Censura de Carlos Espá: Cámara de Diputados suspende debate hasta mañana viernes 11 de diciembre",
     "url": "https://larepublica.pe/politica/2026/12/10/censura-de-carlos-espa-en-vivo-camara-de-diputados-debate-mocion-por-fallas-en-misa-papal-y-politica-exterior-hnews-457569",
     "source": "La República",
-    "published": "2026-12-10T20:28:24+00:00",
+    "published": "2026-12-11T02:55:24+00:00",
     "matched_in": "title"
    },
    {
-    "title": "Pleno de la Cámara de Diputados debate hoy moción de censura al canciller Carlos Espá",
+    "title": "Pleno de la Cámara de Diputados dejó pendiente el debate de la moción de censura al canciller Carlos Espá",
     "url": "https://elcomercio.pe/politica/carlos-espa-en-vivo-camara-de-diputados-define-pedido-de-censura-al-canciller-debate-votacion-detalles-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-10T17:13:20+00:00",
+    "published": "2026-12-11T01:22:22+00:00",
     "matched_in": "title"
    },
    {
-    "title": "Consejo de Ministros apoya al Canciller Carlos Espá mientras el Congreso debate una moción de censura en su contra",
-    "url": "https://www.infobae.com/peru/2026/12/10/consejo-de-ministros-apoya-al-canciller-carlos-espa-mientras-el-congreso-debate-una-mocion-de-censura-en-su-contra/",
+    "title": "Cancillería presenta estampilla por 200 años de las relaciones diplomáticas entre Perú y Estados Unidos",
+    "url": "https://elcomercio.pe/politica/gobierno/cancilleria-presenta-estampilla-por-el-bicentenario-de-las-relaciones-diplomaticas-entre-peru-y-estados-unidos-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-10T22:57:06+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "EEUU afirma que los ministros de Keiko Fujimori son “un equipo de estrellas” que “trabaja día y noche por su país”",
+    "url": "https://www.infobae.com/peru/2026/12/10/eeuu-afirma-que-los-ministros-de-keiko-fujimori-son-un-equipo-de-estrellas-que-trabaja-dia-y-noche-por-su-pais/",
     "source": "Infobae",
-    "published": "2026-12-10T16:40:45+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Pleno de Diputados debatirá hoy la censura al canciller Espá",
-    "url": "https://gestion.pe/peru/politica/pleno-de-diputados-debatira-la-censura-al-canciller-espa-e-interpelara-al-ministro-shinno-esta-semana-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-10T16:19:30+00:00",
-    "matched_in": "title"
+    "published": "2026-12-10T21:54:31+00:00",
+    "matched_in": "summary"
    },
    {
     "title": "Ministro Marco Vinelli: “Nosotros respaldamos 100% al canciller Carlos Espá”",
@@ -95,6 +102,54 @@
     "matched_in": "title"
    }
   ],
+  "jose-antonio-chang-escobedo": [
+   {
+    "title": "Universidades de élite: de la aspiración a la acción",
+    "url": "https://elcomercio.pe/opinion/columnistas/universidades-de-elite-de-la-aspiracion-a-la-accion-por-alberto-gago-medina-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-11T11:00:01+00:00",
+    "matched_in": "summary"
+   }
+  ],
+  "rafael-jorge-belaunde-llosa": [
+   {
+    "title": "Ministro Rafael Belaunde alerta por nuevas lluvias en Piura y advierte que superan la capacidad de bombeo: “Es una lucha contra el volumen”",
+    "url": "https://www.infobae.com/peru/2026/12/11/piura-ministro-rafael-belaunde-alerta-por-nuevas-lluvias-y-advierte-que-superan-la-capacidad-de-bombeo-es-una-lucha-contra-el-volumen/",
+    "source": "Infobae",
+    "published": "2026-12-11T11:16:09+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Ministro de Defensa: Piura soporta “por lejos” su lluvia más intensa",
+    "url": "https://elcomercio.pe/peru/piura/ministro-de-defensa-piura-soporta-por-lejos-su-lluvia-mas-intensa-fenomeno-el-nino-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-11T04:39:08+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Piura soporta \"por lejos\" su lluvia más intensa, alerta el ministro de Defensa",
+    "url": "https://rpp.pe/peru/piura/lluvias-en-piura-ministro-de-defensa-alerta-tormenta-record-noticia-1722238",
+    "source": "RPP",
+    "published": "2026-12-10T22:13:00-05:00",
+    "matched_in": "title"
+   }
+  ],
+  "guillermo-shinno-huamani": [
+   {
+    "title": "Congreso: Presentan denuncia constitucional contra el ministro Guillermo Shinno por contrato con empresa Cálidda",
+    "url": "https://elcomercio.pe/economia/peru/congreso-presentan-denuncia-constitucional-contra-el-ministro-guillermo-shinno-por-contrato-con-empresa-calidda-osinergmin-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-11T01:11:49+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Denuncian al ministro Guillermo Shinno por presuntas infracciones a la Constitución tras la firma de la adenda Cálidda",
+    "url": "https://larepublica.pe/politica/2026/12/10/denuncian-al-ministro-guillermo-shinno-por-presuntas-infracciones-a-la-constitucion-tras-la-firma-de-la-adenda-calidda-hnews-408820",
+    "source": "La República",
+    "published": "2026-12-10T21:26:19+00:00",
+    "matched_in": "title"
+   }
+  ],
   "marco-antonio-vinelli-ruiz": [
    {
     "title": "Producción agrícola cae 15% en octubre de 2026 por los efectos del fenómeno El Niño",
@@ -102,29 +157,6 @@
     "source": "El Comercio",
     "published": "2026-12-10T18:27:50+00:00",
     "matched_in": "summary"
-   },
-   {
-    "title": "Consejo de Ministros apoya al Canciller Carlos Espá mientras el Congreso debate una moción de censura en su contra",
-    "url": "https://www.infobae.com/peru/2026/12/10/consejo-de-ministros-apoya-al-canciller-carlos-espa-mientras-el-congreso-debate-una-mocion-de-censura-en-su-contra/",
-    "source": "Infobae",
-    "published": "2026-12-10T16:40:45+00:00",
-    "matched_in": "summary"
-   }
-  ],
-  "guillermo-shinno-huamani": [
-   {
-    "title": "Guillermo Shinno: presentan denuncia constitucional contra el ministro de Energía y Minas",
-    "url": "https://gestion.pe/peru/politica/congreso-guillermo-shinno-presentan-denuncia-constitucional-contra-el-ministro-de-energia-y-minas-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-10T17:11:11+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Denuncian al ministro Guillermo Shinno por presuntas infracciones a la Constitución tras la firma de la adenda Cálidda",
-    "url": "https://larepublica.pe/politica/2026/12/10/denuncian-al-ministro-guillermo-shinno-por-presuntas-infracciones-a-la-constitucion-tras-la-firma-de-la-adenda-calidda-hnews-408820",
-    "source": "La República",
-    "published": "2026-12-10T17:08:44+00:00",
-    "matched_in": "title"
    }
   ],
   "luis-fernando-galarreta-velarde": [
@@ -136,31 +168,29 @@
     "matched_in": "title"
    }
   ],
+  "mauricio-fernando-arnillas-gonzalez": [
+   {
+    "title": "Ministro de Vivienda pide a mineros acogerse a la Ley MAPE: \"No hay marcha atrás con el Reinfo\"",
+    "url": "https://rpp.pe/politica/gobierno/ministro-de-vivienda-sobre-el-reinfo-no-hay-marcha-atras-noticia-1722228",
+    "source": "RPP",
+    "published": "2026-12-10T20:09:28-05:00",
+    "matched_in": "title"
+   }
+  ],
   "juan-manuel-kosme-sheput-moore": [
+   {
+    "title": "Sheput: antes de que acabe el año el Gobierno presentará proyecto de ley para mover feriados a lunes",
+    "url": "https://gestion.pe/economia/juan-sheput-antes-de-que-acabe-el-ano-el-gobierno-presentara-proyecto-de-ley-para-mover-feriados-a-lunes-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-11T00:15:00+00:00",
+    "matched_in": "title"
+   },
    {
     "title": "Ministro Juan Sheput: Gobierno presentará proyecto de ley para mover feriados a lunes antes de que acabe el año",
     "url": "https://rpp.pe/economia/economia/ministro-juan-sheput-gobierno-presentara-proyecto-de-ley-para-mover-feriados-a-lunes-antes-de-que-acabe-el-ano-noticia-1722155",
     "source": "RPP",
     "published": "2026-12-10T14:40:24-05:00",
     "matched_in": "title"
-   }
-  ],
-  "alberto-ismael-beingolea-delgado": [
-   {
-    "title": "Machu Picchu: venta anticipada de boletos para el 2027 iniciará este 15 de diciembre de forma escalonada por meses",
-    "url": "https://rpp.pe/peru/cusco/machu-picchu-venta-anticipada-de-boletos-para-el-2027-iniciara-este-15-de-diciembre-de-forma-escalonada-por-meses-noticia-1722150",
-    "source": "RPP",
-    "published": "2026-12-10T14:07:12-05:00",
-    "matched_in": "summary"
-   }
-  ],
-  "maritza-ivonne-canales-martinez": [
-   {
-    "title": "Bono de S/ 200: así podrás saber si estás en la lista de beneficiarios sin hacer trámites",
-    "url": "https://gestion.pe/economia/midis-beneficiarios-del-bono-de-s200-seran-identificados-sin-tramites-y-podran-consultar-con-dni-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-10T04:26:00+00:00",
-    "matched_in": "summary"
    }
   ]
  }
