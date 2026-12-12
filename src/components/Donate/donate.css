@@ -92,7 +92,7 @@
 .donate-close:active { transform: scale(0.94); }
 
 .donate-eyebrow {
-  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-family: var(--font-mono);
   font-size: 0.65rem;
   font-weight: 600;
   letter-spacing: 0.14em;
@@ -100,14 +100,14 @@
   color: var(--color-tintasuave);
 }
 .donate-title {
-  font-family: 'Archivo Black', Archivo, sans-serif;
+  font-family: var(--font-display);
   font-size: 1.55rem;
   line-height: 1.1;
   letter-spacing: -0.03em;
   margin-top: 0.35rem;
 }
 .donate-note {
-  font-family: 'Source Serif 4', Georgia, serif;
+  font-family: var(--font-serif);
   font-size: 0.88rem;
   line-height: 1.55;
   color: var(--color-tintasuave);
@@ -156,7 +156,7 @@
   background: #fff;
   color: #003087;
   border-radius: 0.5rem;
-  font-family: Archivo, sans-serif;
+  font-family: var(--font-sans);
   font-weight: 700;
   font-size: 0.95rem;
   box-shadow: 0 6px 18px rgba(0, 24, 60, 0.3);
