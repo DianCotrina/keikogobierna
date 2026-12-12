@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-12",
   "items": {
     "t1-1.M01": {
       "status": "no_progress",
@@ -431,9 +431,43 @@
           "note": "El Poder Ejecutivo obtuvo del Congreso la delegación de facultades para legislar en seguridad ciudadana y Fenómeno El Niño por 90 días (Ley 32743, publicada el 22 de octubre de 2026) y la viene ejerciendo: el D. Leg. 1742 (8 de noviembre) regula la participación de las Fuerzas Armadas en la seguridad externa de los penales; los D. Leg. 1745, 1746 y 1747 (21 de noviembre) encargan al Ministerio de Defensa las inversiones en infraestructura penitenciaria, crean el Registro Nacional de Organizaciones Criminales con Prácticas Terroristas y modernizan el INPE; y este D. Leg. 1748 reordena el Sistema Penitenciario Nacional bajo la rectoría del Ministerio de Justicia. Queda en progreso, no cumplida: la delegación es de 90 días y no de 60, comparte el plazo con El Niño, no se ha publicado un Plan de Emergencia como documento propio y aún no hay decretos de urgencia económicos o financieros dirigidos a la seguridad ciudadana."
         }
       ]
+    },
+    "t2-3.P01": {
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-08",
+          "source": "El Peruano — DECRETO SUPREMO N° 031-2026-EM",
+          "url": "https://busquedas.elperuano.pe/dispositivo/NL/2582376-7",
+          "note": "El Decreto Supremo aprueba el Reglamento de Generación Distribuida conectada a los sistemas de utilización de los usuarios del servicio público de electricidad (artículo 1). Permite que los usuarios instalen generación propia con energías renovables no convencionales y entreguen sus excedentes a la red de distribución, con un tope de 10 kW en suministros monofásicos de baja tensión, 50 kW en trifásicos de baja tensión y 200 kW en media tensión (artículo 7 del reglamento). Reglamenta un régimen previsto desde 2015 en el Decreto Legislativo 1221 que seguía pendiente. Queda en progreso, no cumplida: es un solo instrumento y de pequeña escala; el compromiso pide que las renovables no convencionales (solar, eólica, geotérmica y biomasa) sean parte fundamental de la matriz energética, y todavía no hay medidas para proyectos de mayor tamaño."
+        }
+      ]
+    },
+    "t3-5.P03": {
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-08",
+          "source": "El Peruano — RESOLUCIÓN MINISTERIAL N° 446-2026-VIVIENDA",
+          "url": "https://busquedas.elperuano.pe/dispositivo/NL/2582363-1",
+          "note": "La Resolución Ministerial aprueba el uso del Sistema de Información Catastral Urbano Nacional (SICUN) como Plataforma Catastral Urbana de alcance nacional (artículo 1), encarga a COFOPRI implementarlo y administrarlo (artículo 2) y dispone su uso obligatorio por los gobiernos locales con funciones de catastro urbano y por las entidades que generan información para el Catastro Urbano Nacional (artículo 3). El sistema fue desarrollado por COFOPRI con un proyecto financiado por el Banco Mundial desde 2020, y el proyecto de esta resolución se publicó el 18 de julio de 2026, antes del inicio de este gobierno, que es el que lo aprueba y lo hace obligatorio. Queda en progreso, no cumplida: el uso es progresivo, según un cronograma que debe emitirse en 180 días; la interoperabilidad con otras entidades también es progresiva y la norma no menciona a SUNARP; y faltan el Catastro Urbano Unificado completo y el Visor Nacional de Vivienda."
+        }
+      ]
     }
   },
   "log": [
+    {
+      "date": "2026-12-08",
+      "item": "t3-5.P03",
+      "status": "in_progress",
+      "text": "El Ministerio de Vivienda aprobó el SICUN como plataforma nacional de catastro urbano, de uso obligatorio para las municipalidades; su uso será progresivo y aún faltan la interoperabilidad con SUNARP y el visor de vivienda."
+    },
+    {
+      "date": "2026-12-08",
+      "item": "t2-3.P01",
+      "status": "in_progress",
+      "text": "El Gobierno aprobó el reglamento que permite a los usuarios de electricidad generar su propia energía renovable y entregar sus excedentes a la red; es un primer instrumento, de pequeña escala."
+    },
     {
       "date": "2026-11-25",
       "item": "t1-1.P18",
