@@ -98,6 +98,8 @@ Confianza: <alta|media|baja>. <What would change the verdict: the act that would
 
 Certification: one evidence entry per commitment id with the same promise (duplicates across topics included), one log line per norma, then `npm run validate` and a PR. The note states what the norma does and, for `in_progress`, "Queda en progreso, no cumplida: …".
 
+Review date: every sweep ends by setting `"reviewed"` in `src/data/tracking.json` to the sweep's date (Lima), whether or not anything was certified. The site shows it as the day the record was last checked; `"updated"` still moves only when a status, evidence or log line changes, and the validator rejects a `reviewed` older than `updated`. A sweep that certifies something sets both in the certification PR. A sweep that certifies nothing opens a `chore/review-date-<YYYY-MM-DD>` PR with that one line (`chore:` so it cuts no release).
+
 **Settled policy** (editor's decision, 2026-11-17):
 - A formal act by the competent ministry that opens the reform of a named body or program (a declaration of reorganization, a working group to diagnose and reform it) *starts* a promise to reform or strengthen that body or program. The note must say that only a diagnosis exists. Precedents: R.M. 00273-2026-PRODUCE (#330), D.S. 018-2026-JUS (#720).
 - A real step in the promised direction that covers only part of the users *starts* a promise worded in general terms ("mecanismos ágiles y digitales"), when the promise sets no coverage. The note names who is left out. Precedent: R.J. 0273-2026-ANA (#713).

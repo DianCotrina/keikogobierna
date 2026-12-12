@@ -185,3 +185,11 @@ describe('commitmentStats', () => {
     assert.equal(commitmentStats(topics, tracking, 't1-1').started, certified('t1-1.'));
   });
 });
+
+test('lastReviewed prefers the review date and falls back to the last change', async () => {
+  const { lastReviewed, loadTracking } = await import('../src/lib/plan.mjs');
+  assert.equal(lastReviewed({ updated: '2026-11-27', reviewed: '2026-12-12' }), '2026-12-12');
+  assert.equal(lastReviewed({ updated: '2026-11-27' }), '2026-11-27');
+  const tracking = loadTracking();
+  assert.ok(lastReviewed(tracking) >= tracking.updated);
+});

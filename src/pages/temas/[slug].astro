@@ -15,6 +15,7 @@ import {
   loadTopics,
   loadGoals,
   loadTracking,
+  lastReviewed,
   statusOf,
   topicStatus,
   topicSummaries,
@@ -80,6 +81,7 @@ const status = topicStatus(topics, tracking, topic.id);
 const responsible = currentCabinet().filter((row) => row.person && row.portfolio.topics.includes(topic.id));
 const description = `${topic.name} en el plan de gobierno de Keiko Fujimori: ${plural(topic.proposals, 'propuesta', 'propuestas')} y ${plural(topic.goals, 'meta', 'metas')} al 2031, con ${status.started} de ${status.total} compromisos iniciados y su evidencia.`;
 const lastModified = topicLastModified(tracking, topic.id);
+const reviewed = lastReviewed(tracking);
 const path = `/temas/${topic.slug}/`;
 const structuredData = graph(
   breadcrumbs([['Inicio', '/'], ['Temas', '/temas/'], [topic.name, path]], Astro.site),
@@ -122,7 +124,7 @@ const structuredData = graph(
       <p class="mt-4 font-mono text-xs text-tintafina">
         {lastModified
           ? <>Último movimiento registrado: <time datetime={lastModified}>{formatDateEs(lastModified)}</time></>
-          : <>Sin movimientos registrados al <time datetime={tracking.updated}>{formatDateEs(tracking.updated)}</time></>}
+          : <>Sin movimientos registrados al <time datetime={reviewed}>{formatDateEs(reviewed)}</time></>}
       </p>
     </section>
 

@@ -287,6 +287,26 @@ def validate_measurements(data: dict, known_ids: set) -> None:
             fail(f"{where} has unknown keys: {sorted(unknown)}")
 
 
+def validate_review_date(data: dict) -> None:
+    """`reviewed` is the day the record was last checked against the sources.
+
+    It moves on every review sweep, also when nothing was certified, so the
+    site can say the record is current without pretending something changed.
+    Optional; when present it can never trail `updated`, because a change is
+    itself the product of a review.
+    """
+    if "reviewed" not in data:
+        return
+    reviewed = data["reviewed"]
+    if not isinstance(reviewed, str) or not DATE_RE.match(reviewed):
+        fail(f"tracking.json: 'reviewed' must be YYYY-MM-DD, got '{reviewed}'")
+    if reviewed < data["updated"]:
+        fail(
+            f"tracking.json: 'reviewed' ({reviewed}) is older than 'updated' ({data['updated']}); "
+            "set it to the date of this change"
+        )
+
+
 def validate_tracking(known_ids: set) -> None:
     data = load_json(TRACKING_PATH)
 
@@ -295,6 +315,7 @@ def validate_tracking(known_ids: set) -> None:
             fail(f"tracking.json: missing top-level key: {key}")
     if not isinstance(data["updated"], str) or not DATE_RE.match(data["updated"]):
         fail(f"tracking.json: 'updated' must be YYYY-MM-DD, got '{data['updated']}'")
+    validate_review_date(data)
     if not isinstance(data["items"], dict):
         fail("tracking.json: 'items' must be a dict")
     if not isinstance(data["log"], list):

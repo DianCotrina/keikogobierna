@@ -58,6 +58,15 @@ export function loadTracking() {
   return trackingData;
 }
 
+/**
+ * The day the record was last checked against the sources. `reviewed` moves on
+ * every review sweep, also when nothing was certified; `updated` only when
+ * something changed. Older data without `reviewed` falls back to `updated`.
+ */
+export function lastReviewed(tracking) {
+  return tracking.reviewed ?? tracking.updated;
+}
+
 export function statusOf(id, tracking) {
   return tracking.items?.[id]?.status ?? 'no_progress';
 }
