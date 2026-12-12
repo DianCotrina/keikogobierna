@@ -9,7 +9,7 @@ export const GET: APIRoute = () => {
       version: pkg.version,
       generated: new Date().toISOString(),
       source: 'https://github.com/DianCotrina/keikogobierna',
-      license: 'Nombramientos: El Peruano (norma citada en cada tenure). Registro judicial: fuentes públicas enlazadas en cada entrada.',
+      license: 'Nombramientos: El Peruano (norma citada en cada tenure). Registro judicial: fuentes públicas enlazadas en cada entrada. Compilación: keikogobierna, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).',
       notice: 'Las etapas procesales no son sentencias. Toda persona es inocente mientras no se declare judicialmente su responsabilidad.',
     },
     portfolios: loadPortfolios(),
