@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.25.2](https://github.com/DianCotrina/keikogobierna/compare/v2.25.1...v2.25.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* fit the homepage title and put the H1 first in every page's outline ([c601cc7](https://github.com/DianCotrina/keikogobierna/commit/c601cc715f496f117933bdfe8bd611d8145d1486))
+
 ## [2.25.1](https://github.com/DianCotrina/keikogobierna/compare/v2.25.0...v2.25.1) (2026-12-12)
 
 
