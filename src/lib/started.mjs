@@ -18,6 +18,9 @@ const daysBetween = (from, to) => Math.round((Date.parse(`${to}T00:00:00Z`) - Da
 /** "t2-7.C03" → "t2-7-c03": the image file name for a commitment. */
 export const imageSlug = (id) => id.toLowerCase().replace('.', '-');
 
+/** "t2-7.C03" → "/compromisos/t2-7-c03/": the commitment's own page. */
+export const commitmentPath = (id) => `/compromisos/${imageSlug(id)}/`;
+
 function median(values) {
   if (values.length === 0) return null;
   const sorted = [...values].sort((a, b) => a - b);

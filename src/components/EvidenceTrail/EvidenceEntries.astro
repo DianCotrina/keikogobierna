@@ -1,0 +1,70 @@
+---
+import { formatDateEsShort, splitEvidenceNote } from '../../lib/format.mjs';
+import { governmentDay } from '../../lib/mandate.mjs';
+
+interface Evidence {
+  date: string;
+  source: string;
+  url?: string;
+  note?: string;
+}
+
+interface Props {
+  evidence: Evidence[];
+  status?: string;
+}
+
+// The dated list of normas behind a commitment, shared by the collapsible trail
+// on topic pages and the always-open record on the commitment's own page.
+const { evidence, status } = Astro.props;
+const inProgress = status === 'in_progress';
+const dot = inProgress ? 'bg-ambar' : 'bg-verde';
+
+// Same shape as TenureTimeline: this is a commitment's passage through the
+// gazette, as that one is a person's passage through the cabinet.
+// Oldest first: the trail reads as what happened, in the order it happened.
+const trail = [...evidence]
+  .sort((a, b) => a.date.localeCompare(b.date))
+  .map((entry) => ({
+    ...entry,
+    ...splitEvidenceNote(entry.note),
+    norma: entry.source.replace(/^El Peruano — /, ''),
+  }));
+
+const entryLabel = (index: number) => {
+  if (!inProgress) return '✓ Verificado';
+  return index === 0 ? 'Esta norma la puso en progreso' : 'Norma posterior';
+};
+---
+
+<ol class="space-y-4">
+  {trail.map((entry, index) => (
+    <li class="relative pl-6 border-l-2 border-tinta/15">
+      <span
+        class:list={['absolute -left-[5px] top-1.5 w-2 h-2 rounded-full', index === trail.length - 1 ? dot : 'bg-tinta/25']}
+        aria-hidden="true"
+      />
+      <p class="font-sans font-bold">{entryLabel(index)}</p>
+      <p class="mt-0.5 font-mono text-xs text-tintasuave">
+        {formatDateEsShort(entry.date)}
+        <span class="text-tintafina"> · día {governmentDay(entry.date)} de gobierno</span>
+      </p>
+      {entry.does.length > 0 && (
+        <p class="mt-1.5 text-sm leading-[1.7] text-tintasuave">
+          {entry.does.map((part) => part.bold ? <strong class="font-semibold text-tinta">{part.text}</strong> : part.text)}
+        </p>
+      )}
+      {entry.pending.length > 0 && (
+        <p class="mt-1.5 text-sm leading-[1.7] text-tintasuave">
+          <strong class="font-semibold text-tinta">Por qué sigue en progreso:</strong>{' '}
+          {entry.pending.map((part) => part.bold ? <strong class="font-semibold text-tinta">{part.text}</strong> : part.text)}
+        </p>
+      )}
+      <p class="mt-1.5 font-mono text-xs">
+        {entry.url
+          ? <a href={entry.url} target="_blank" rel="noopener noreferrer" class="nav-link">{entry.norma} ↗</a>
+          : entry.norma}
+      </p>
+    </li>
+  ))}
+</ol>

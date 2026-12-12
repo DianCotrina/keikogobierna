@@ -8,6 +8,7 @@
  */
 import { loadPlan, loadTracking } from './plan.mjs';
 import { loadMinisters, loadTenures, loadAnnouncements } from './cabinet.mjs';
+import { commitmentPath, startedCommitments } from './started.mjs';
 
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}/;
 
@@ -38,6 +39,17 @@ export function topicLastModified(tracking, topicId) {
     if (topicOf(id) !== topicId) continue;
     for (const point of series.points ?? []) dates.push(point.date);
   }
+  return latestDate(dates);
+}
+
+/** Latest evidence, log entry or measurement point of one commitment. */
+export function commitmentLastModified(tracking, itemId) {
+  const dates = [];
+  for (const entry of tracking.log ?? []) {
+    if (entry.item === itemId) dates.push(entry.date);
+  }
+  for (const evidence of tracking.items?.[itemId]?.evidence ?? []) dates.push(evidence.date);
+  for (const point of tracking.measurements?.[itemId]?.points ?? []) dates.push(point.date);
   return latestDate(dates);
 }
 
@@ -79,6 +91,17 @@ export function pageLastModified({ plan = loadPlan(), tracking = loadTracking(),
   }
   const topics = latestDate(topicDates);
   if (topics) map.set('/temas/', topics);
+  // Only started commitments have a page; startedCommitments decides which.
+  const commitmentDates = [];
+  for (const row of startedCommitments({ plan, tracking })) {
+    const date = commitmentLastModified(tracking, row.id);
+    if (date) {
+      map.set(commitmentPath(row.id), date);
+      commitmentDates.push(date);
+    }
+  }
+  const commitments = latestDate(commitmentDates);
+  if (commitments) map.set('/compromisos/', commitments);
   const cabinetDates = [];
   for (const person of ministers) {
     const date = ministerLastModified(person.slug, { ministers });

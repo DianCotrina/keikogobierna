@@ -1,0 +1,114 @@
+---
+import Base from '../../layouts/Base.astro';
+import Stamp from '../../components/Stamp.astro';
+import DownloadLink from '../../components/DownloadLink/DownloadLink.astro';
+import { formatDateEs, formatDateEsShort, plural } from '../../lib/format.mjs';
+import { breadcrumbs, canonicalUrl, graph, webPage } from '../../lib/seo.mjs';
+import { latestDate } from '../../lib/freshness.mjs';
+import { loadTracking } from '../../lib/plan.mjs';
+import { limaToday } from '../../lib/mandate.mjs';
+import { commitmentPath, startedCommitments } from '../../lib/started.mjs';
+import { byLatestMovement, kindLabel } from '../../lib/commitment.mjs';
+
+const tracking = loadTracking();
+const rows = byLatestMovement(startedCommitments({ today: limaToday(), tracking }), tracking);
+const lastModified = latestDate(rows.map((row) => row.last_modified));
+const topicCount = new Set(rows.map((row) => row.topic.id)).size;
+
+const title = 'Compromisos iniciados del plan de Keiko Fujimori';
+const description = `Los ${rows.length} compromisos del plan de gobierno de Keiko Fujimori con una norma en El Peruano que acredita avance, del más reciente al más antiguo.`;
+
+const structuredData = graph(
+  breadcrumbs([['Inicio', '/'], ['Compromisos iniciados', '/compromisos/']], Astro.site),
+  webPage({
+    type: 'CollectionPage',
+    path: '/compromisos/',
+    name: title,
+    description,
+    dateModified: lastModified,
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: rows.length,
+      itemListElement: rows.map((row, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: row.text,
+        url: canonicalUrl(commitmentPath(row.id), Astro.site),
+      })),
+    },
+  }, Astro.site),
+);
+---
+
+<Base title={title} description={description} structuredData={structuredData}>
+  <main>
+    <section class="mx-auto max-w-4xl px-5 sm:px-8 pt-10 pb-12 sm:pt-14">
+      <p class="flex flex-wrap gap-x-6 gap-y-2 font-mono text-xs text-tintasuave">
+        <a href="/" class="nav-link inline-flex items-center gap-2 active:opacity-70">← Volver al resumen</a>
+        <a href="/temas/" class="nav-link active:opacity-70">Todos los temas</a>
+      </p>
+      <p class="mt-7 font-mono text-xs uppercase tracking-[0.18em] text-tintasuave">Seguimiento del plan · {plural(topicCount, 'tema', 'temas')}</p>
+      <h1 class="relative inline-block font-display text-4xl sm:text-5xl mt-4 pb-3" style="letter-spacing:-0.03em">
+        Compromisos iniciados
+        <svg class="pen-stroke absolute left-0 bottom-0 w-full h-3" viewBox="0 0 300 22" fill="none" aria-hidden="true" preserveAspectRatio="none">
+          <path d="M4 14 C 60 8, 120 18, 170 12 S 270 8, 296 13" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+        </svg>
+      </h1>
+      <p class="mt-7 text-lg leading-[1.7] text-tintasuave max-w-xl">
+        {rows.length === 1
+          ? 'Un compromiso del plan de gobierno de Keiko Fujimori tiene'
+          : `${rows.length} compromisos del plan de gobierno de Keiko Fujimori tienen`} al menos una norma publicada en El Peruano que acredita avance. Cada uno tiene su página, con toda la evidencia. Arriba, el que se movió más recientemente.
+      </p>
+      <div class="mt-6 flex flex-wrap gap-x-6 gap-y-3">
+        <DownloadLink href="/api/compromisos-iniciados.csv" filename="keikogobierna-compromisos-iniciados.csv" label="Descargar la lista" format="CSV" class="text-tintafina hover:text-tinta" />
+        <DownloadLink href="/api/compromisos-iniciados.json" filename="keikogobierna-compromisos-iniciados.json" label="Descargar la lista" format="JSON" class="text-tintafina hover:text-tinta" />
+      </div>
+      {lastModified && (
+        <p class="mt-4 font-mono text-xs text-tintafina">
+          Último movimiento registrado: <time datetime={lastModified}>{formatDateEs(lastModified)}</time>
+        </p>
+      )}
+    </section>
+
+    <section class="border-t border-tinta/10 bg-hoja/40">
+      <div class="mx-auto max-w-4xl px-5 sm:px-8 py-14 sm:py-16">
+        <ol class="bg-hoja rounded-lg border border-tinta/10 shadow-card divide-y divide-tinta/10 px-5 sm:px-6">
+          {rows.map((row) => (
+            <li class="py-5 grid grid-cols-1 sm:grid-cols-[8.5rem_minmax(0,1fr)] gap-x-5 gap-y-2">
+              <p class="font-mono text-xs text-tintasuave sm:pt-1">
+                <time datetime={row.last_modified}>{formatDateEsShort(row.last_modified)}</time>
+              </p>
+              <div>
+                <p class="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+                  <span class="font-mono text-xs font-semibold text-tinta">{row.topic.name} {row.code}</span>
+                  <Stamp status={row.status} />
+                </p>
+                <h2 class="mt-2 font-serif text-base leading-[1.6]">
+                  <a href={commitmentPath(row.id)} class="hub-link line-clamp-3 active:opacity-70">{row.text}</a>
+                </h2>
+                <p class="mt-2 font-mono text-xs text-tintafina">
+                  {kindLabel(row.kind)} · {plural(row.norm_count, 'norma', 'normas')} · última: {row.norms.at(-1)?.norma}
+                </p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  </main>
+</Base>
+
+<style>
+  /* The promise is the link: underlined on hover so a long sentence reads as
+     one target without looking like a wall of link text at rest. */
+  .hub-link {
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 1px;
+  }
+  .hub-link:hover,
+  .hub-link:focus-visible {
+    text-decoration-color: currentColor;
+  }
+</style>

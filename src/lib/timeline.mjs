@@ -1,15 +1,16 @@
 /**
  * The tracking log as rows for the homepage timeline: newest first, grouped by
- * month, each row headed by its topic and pointing at the commitment's anchor
- * on the topic page.
+ * month, each row headed by its topic and pointing at the commitment's own page
+ * when it has one, or at its anchor on the topic page otherwise.
  */
 import { updatesLog } from './plan.mjs';
 
 /**
  * @param {{ log?: { date: string, item: string, status: string, text: string }[] }} tracking
  * @param {{ topics: { id: string, slug: string, name: string }[] }} plan
+ * @param {Map<string, string>} [pages] item id → site path of its own page
  */
-export function timelineEntries(tracking, plan) {
+export function timelineEntries(tracking, plan, pages = new Map()) {
   const topics = new Map(plan.topics.map((topic) => [topic.id, topic]));
   const seen = new Map();
   return updatesLog(tracking).map((entry) => {
@@ -26,7 +27,7 @@ export function timelineEntries(tracking, plan) {
       item: entry.item,
       text: entry.text,
       topicName: topic?.name ?? null,
-      href: topic ? `/temas/${topic.slug}/#${entry.item}` : null,
+      href: pages.get(entry.item) ?? (topic ? `/temas/${topic.slug}/#${entry.item}` : null),
     };
   });
 }

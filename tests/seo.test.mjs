@@ -55,7 +55,7 @@ test('every lastmod date names a page that is built', () => {
   assert.equal(map.get('/'), loadTracking().updated);
   for (const [path, date] of map) {
     assert.match(date, /^\d{4}-\d{2}-\d{2}$/);
-    assert.match(path, /^\/(temas\/([a-z0-9-]+\/)?|gabinete\/([a-z0-9-]+\/)?|primeros-100-dias\/|fuentes\/)?$/);
+    assert.match(path, /^\/(temas\/([a-z0-9-]+\/)?|gabinete\/([a-z0-9-]+\/)?|compromisos\/([a-z0-9-]+\/)?|primeros-100-dias\/|fuentes\/)?$/);
   }
   const topicDates = [...map].filter(([path]) => /^\/temas\/.+\//.test(path)).map(([, date]) => date);
   assert.equal(map.get('/temas/'), latestDate(topicDates));

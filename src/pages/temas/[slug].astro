@@ -10,6 +10,7 @@ import { currentCabinet } from '../../lib/cabinet.mjs';
 import { formatDateEs, plural } from '../../lib/format.mjs';
 import { breadcrumbs, fitTitle, graph, webPage } from '../../lib/seo.mjs';
 import { topicLastModified } from '../../lib/freshness.mjs';
+import { commitmentPath, startedCommitments } from '../../lib/started.mjs';
 import {
   loadPlan,
   loadTopics,
@@ -63,6 +64,8 @@ const tracking = loadTracking();
 
 const topicFile = topics.get(topic.id);
 const topicGoals = goals.filter((goal) => goal.topic === topic.id);
+// Started commitments have a page of their own; their rows link to it.
+const pages = new Map(startedCommitments({ tracking, topics }).map((row) => [row.id, commitmentPath(row.id)]));
 const pillarIndex = Number(topic.pillar.slice(1));
 
 const indexEntries = [
@@ -158,6 +161,7 @@ const structuredData = graph(
                     text={proposal.text}
                     status={tracking.items?.[proposal.id]?.status}
                     evidence={tracking.items?.[proposal.id]?.evidence}
+                    href={pages.get(proposal.id)}
                   />
                 ))}
               </ul>
@@ -182,6 +186,7 @@ const structuredData = graph(
               text={item.text}
               status={tracking.items?.[item.id]?.status}
               evidence={tracking.items?.[item.id]?.evidence}
+              href={pages.get(item.id)}
             />
           ))}
         </ul>
