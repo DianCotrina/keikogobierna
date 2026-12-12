@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.27.0](https://github.com/DianCotrina/keikogobierna/compare/v2.26.1...v2.27.0) (2026-12-12)
+
+
+### Features
+
+* give the methodology its own page at /metodologia/ ([cefa22a](https://github.com/DianCotrina/keikogobierna/commit/cefa22a775bc6ede2af581bb0dba436d40022f69))
+
 ## [2.26.1](https://github.com/DianCotrina/keikogobierna/compare/v2.26.0...v2.26.1) (2026-12-12)
 
 
