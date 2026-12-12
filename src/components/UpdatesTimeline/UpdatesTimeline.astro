@@ -9,6 +9,7 @@
 import './updates-timeline.css';
 import Stamp from '../Stamp.astro';
 import { statusMeta } from '../../lib/statuses.mjs';
+import { FEED_PATH } from '../../lib/feed.mjs';
 import { formatDateEs, formatDateEsShort, formatDayMonthEs, formatMonthEs, plural } from '../../lib/format.mjs';
 
 interface Entry {
@@ -114,10 +115,16 @@ let lastMonth = '';
   </div>
 
   <div class="tl-foot font-mono text-[0.65rem] text-tintafina">
-    <a href={historyHref} target="_blank" rel="noopener noreferrer" class="tl-history">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3" /><path d="M12 3v6" /><path d="M12 15v6" /></svg>
-      Historial completo del registro
-    </a>
+    <span class="tl-foot-links">
+      <a href={historyHref} target="_blank" rel="noopener noreferrer" class="tl-history">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3" /><path d="M12 3v6" /><path d="M12 15v6" /></svg>
+        Historial completo del registro
+      </a>
+      <a href={FEED_PATH} type="application/rss+xml" class="tl-history">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9" /><path d="M4 4a16 16 0 0 1 16 16" /><circle cx="5" cy="19" r="1" /></svg>
+        Suscríbete por RSS
+      </a>
+    </span>
     <span class="tl-foot-state" data-foot-state>Ninguna fila fijada</span>
   </div>
   <p class="sr-only" role="status" aria-live="polite" data-announce></p>
