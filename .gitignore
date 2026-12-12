@@ -153,3 +153,6 @@ vite.config.ts.timestamp-*
 
 # Subagent-driven-development scratch: ledgers, briefs, review packages
 .superpowers/
+
+# Claude Code agent worktrees
+.claude/worktrees/
