@@ -39,8 +39,10 @@ Todo el plan y su seguimiento son consumibles como JSON, regenerados en cada pub
 - https://www.keikogobierna.com/api/plan.json — el plan completo (pilares, temas, compromisos, metas)
 - https://www.keikogobierna.com/api/tracking.json — estados y evidencia
 
-Úsalos citando la fuente. El código, los datos y el historial de este repositorio son
-públicos: el camino queda abierto a quien quiera auditarlo.
+Los datos se publican bajo licencia [Creative Commons Atribución 4.0](https://creativecommons.org/licenses/by/4.0/deed.es)
+(ver [LICENSE-DATA.md](LICENSE-DATA.md)): puedes usarlos y adaptarlos citando a keikogobierna.
+El código, los datos y el historial de este repositorio son públicos: el camino queda
+abierto a quien quiera auditarlo.
 
 ## Desarrollo
 
