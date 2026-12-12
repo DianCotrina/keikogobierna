@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.25.1](https://github.com/DianCotrina/keikogobierna/compare/v2.25.0...v2.25.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* certify the urban cadastre platform and distributed generation as started ([9e06dd8](https://github.com/DianCotrina/keikogobierna/commit/9e06dd8bffa9771fd4d648f136134f35166b35b2))
+
 ## [2.25.0](https://github.com/DianCotrina/keikogobierna/compare/v2.24.0...v2.25.0) (2026-11-27)
 
 
