@@ -1,0 +1,170 @@
+---
+import Base from '../layouts/Base.astro';
+import Stamp from '../components/Stamp.astro';
+import { breadcrumbs, graph, webPage } from '../lib/seo.mjs';
+
+// The methodology in full. Every statement here restates something the site
+// already says (the homepage methodology section, Quiénes somos, Fuentes, the
+// 100-días evidence note) or the documented review policy for El Peruano
+// candidates. Nothing new is claimed: if the review policy changes, change this
+// page with it. No dateModified: no dated record backs this page.
+const title = 'Metodología — keikogobierna';
+const description = 'Cómo se sigue el plan de gobierno de Keiko Fujimori: de dónde salen los compromisos, qué significa cada estado y qué cuenta como evidencia.';
+const structuredData = graph(
+  breadcrumbs([['Inicio', '/'], ['Metodología', '/metodologia/']], Astro.site),
+  webPage({ path: '/metodologia/', name: title, description }, Astro.site),
+);
+
+const card = 'reveal bg-hoja rounded-lg border border-tinta/10 shadow-card p-6 sm:p-7';
+const body = 'mt-2 text-sm leading-[1.7] text-tintasuave';
+const link = 'nav-link font-medium text-tinta active:opacity-70';
+---
+
+<Base title={title} description={description} structuredData={structuredData}>
+  <main>
+    <!-- Masthead -->
+    <section class="mx-auto max-w-4xl px-5 sm:px-8 pt-10 pb-10 sm:pt-14">
+      <a href="/" class="nav-link font-mono text-xs text-tintasuave inline-flex items-center gap-2 active:opacity-70">← Volver al resumen</a>
+      <p class="mt-7 font-mono text-xs uppercase tracking-[0.18em] text-tintasuave">Expediente · Cómo se hace el seguimiento</p>
+      <h1 class="relative inline-block font-display text-4xl sm:text-5xl mt-4 pb-3" style="letter-spacing:-0.03em">
+        Metodología
+        <svg class="pen-stroke absolute left-0 bottom-0 w-full h-3" viewBox="0 0 300 22" fill="none" aria-hidden="true" preserveAspectRatio="none">
+          <path d="M4 14 C 60 8, 120 18, 170 12 S 270 8, 296 13" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+        </svg>
+      </h1>
+      <p class="mt-7 text-lg leading-[1.7] text-tintasuave max-w-xl">Con evidencia, no con opiniones. Ningún estado se asigna sin una fuente pública enlazada. Si la evidencia cambia, el estado cambia, y queda registrado el historial.</p>
+    </section>
+
+    <section class="border-t border-tinta/10 bg-hoja/40">
+      <div class="mx-auto max-w-4xl px-5 sm:px-8 py-14 sm:py-16 space-y-6">
+        <article class={card} aria-labelledby="origen">
+          <h2 id="origen" class="font-sans font-bold text-lg">¿De dónde salen los compromisos?</h2>
+          <p class={body}>
+            Del Plan de Gobierno «Perú con Orden» 2026–2031 de Fuerza Popular, inscrito ante el JNE.
+            De ese documento salen 764 compromisos: 632 propuestas, 67 acciones de los primeros 100 días y 65 metas al 2031.
+            Cada uno conserva el texto tal como figura en el plan.
+          </p>
+          <p class={body}>
+            El plan está en la <a href="https://plataformaelectoral.jne.gob.pe" target="_blank" rel="noopener noreferrer" class={link}>Plataforma Electoral del JNE ↗</a>,
+            y una <a href="https://github.com/DianCotrina/keikogobierna/blob/main/docs/Plan-de-Gobierno-Reforzado_V2.pdf" target="_blank" rel="noopener noreferrer" class={link}>copia de trabajo archivada ↗</a> queda a disposición de quien quiera comparar.
+          </p>
+        </article>
+
+        <article class={card} aria-labelledby="busqueda">
+          <h2 id="busqueda" class="font-sans font-bold text-lg">¿Cómo se encuentra la evidencia?</h2>
+          <p class={body}>
+            Un programa compara cada día las normas publicadas en El Peruano, el diario oficial, con el texto de cada compromiso, y anota las coincidencias para revisión.
+            No usa inteligencia artificial: solo coincidencias de texto que cualquiera puede rehacer.
+          </p>
+          <p class={body}>
+            Una coincidencia solo dice que una norma menciona las palabras de un compromiso, no que lo haga avanzar.
+            Ninguna fuente certifica nada por sí sola: toda coincidencia pasa por revisión humana.
+            Y como el programa no lo detecta todo, al revisar también se buscan las normas relacionadas que no llegó a anotar.
+          </p>
+        </article>
+
+        <article class={card} aria-labelledby="decision">
+          <h2 id="decision" class="font-sans font-bold text-lg">¿Quién decide el estado?</h2>
+          <p class={body}>
+            Una persona, nunca una máquina.
+            Quien revisa lee la norma completa y no solo su extracto: los considerandos, cada artículo y cada disposición complementaria, y las normas que modifica o prorroga, hasta llegar a la que creó el programa o la entidad.
+            Luego busca en todo el plan el compromiso que esa norma realmente mueve, que no siempre es el que señaló el programa; los compromisos que prometen lo mismo reciben la misma decisión.
+          </p>
+          <p class={body}>
+            Cuando el compromiso lo exige, la evidencia se contrasta con otras fuentes oficiales: el MEF, el INEI o el Congreso.
+            Si una norma nombra proyectos o montos, se revisa lo que vino después: la ejecución del gasto en el MEF, el banco de inversiones de Invierte.pe y las obras en INFOBRAS.
+            Si esas consultas no se pueden hacer, queda dicho que no se verificó.
+          </p>
+          <p class={body}>
+            Los casos dudosos los decide quien mantiene el sitio, y cada decisión queda escrita como antecedente: a iguales hechos, igual decisión.
+            Quién lo mantiene y cómo se financia está en <a href="/quienes-somos/" class={link}>Quiénes somos</a>.
+          </p>
+        </article>
+
+        <article class={card} aria-labelledby="estados">
+          <h2 id="estados" class="font-sans font-bold text-lg">¿Qué significa cada estado?</h2>
+          <p class={body}>Cada compromiso lleva uno de cuatro estados: cumplida, en progreso, sin avance o incumplida.</p>
+          <dl class="mt-4 space-y-4">
+            <div>
+              <dt><Stamp status="fulfilled" /></dt>
+              <dd class={body}>La norma cumple cada elemento de lo que el plan promete, tal como está escrito: alcance, cobertura, permanencia y quiénes deben participar.</dd>
+            </div>
+            <div>
+              <dt><Stamp status="in_progress" /></dt>
+              <dd class={body}>
+                Una norma del gobierno da el paso que muestra que el compromiso empezó: lo crea, lo lanza, aprueba el instrumento o lo ejecuta por primera vez.
+                Pero todavía no cubre todo lo prometido, y la nota de cada avance dice qué falta.
+              </dd>
+            </div>
+            <div>
+              <dt><Stamp status="no_progress" /></dt>
+              <dd class={body}>
+                Todavía no hay una norma que lo acredite, no que no se haya hecho nada.
+                Varias acciones, como campañas, operativos, despliegues o inicios de operación, no necesitan una norma publicada para ocurrir, y el diario oficial no las ve.
+              </dd>
+            </div>
+          </dl>
+          <p class={body + ' mt-4'}>En los conteos del sitio, un compromiso iniciado es uno en progreso o cumplido.</p>
+        </article>
+
+        <article class={card} aria-labelledby="evidencia">
+          <h2 id="evidencia" class="font-sans font-bold text-lg">¿Qué cuenta como evidencia?</h2>
+          <p class={body}>
+            Antes de juzgar una norma se escribe, solo a partir del texto del plan, qué acto mostraría que el compromiso empezó, qué tendría que existir para darlo por cumplido y qué lo haría retroceder.
+            Después se compara la norma con esa vara, elemento por elemento.
+          </p>
+          <p class={body}>Para que cuente, la norma tiene que pasar cuatro preguntas:</p>
+          <ul class="mt-3 space-y-2.5 text-sm leading-[1.7] text-tintasuave list-disc pl-5 marker:text-tintafina">
+            <li><strong class="font-semibold text-tinta">Quién la emite.</strong> El Poder Ejecutivo nacional de este gobierno, desde el 28 de julio de 2026: un ministerio, la PCM o la Presidencia.</li>
+            <li><strong class="font-semibold text-tinta">De dónde viene.</strong> Si continúa un programa de un gobierno anterior, cuenta solo si cambia su alcance, su diseño o su cobertura en la dirección de lo prometido.</li>
+            <li><strong class="font-semibold text-tinta">Si es una decisión o un trámite.</strong> Los trámites de rutina no cuentan.</li>
+            <li><strong class="font-semibold text-tinta">Si tiene sustancia.</strong> La norma tiene que crear, lanzar, aprobar o ejecutar algo, no solo planificar, estudiar o convocar.</li>
+          </ul>
+          <p class={body + ' mt-4'}>Además, hay criterios ya fijados para casos que se repiten:</p>
+          <ul class="mt-3 space-y-2.5 text-sm leading-[1.7] text-tintasuave list-disc pl-5 marker:text-tintafina">
+            <li>Un acto formal del ministerio competente que abre la reforma de una entidad o programa con nombre propio, como declararlo en reorganización o crear un grupo de trabajo que lo diagnostique y proponga su reforma, da inicio a un compromiso de reformarlo o fortalecerlo. La nota aclara que por ahora solo existe un diagnóstico.</li>
+            <li>Un paso real en la dirección prometida que alcanza solo a una parte de los usuarios da inicio a un compromiso redactado en términos generales, si el plan no fija una cobertura. La nota dice quiénes quedan fuera.</li>
+            <li>Que una medida sea temporal o parcial baja la calificación solo cuando el compromiso pide permanencia, una composición determinada o alcance nacional. Una promesa pensada para una crisis se cumple con medidas temporales.</li>
+            <li>Un sistema heredado cuenta cuando este gobierno toma la decisión que lo convierte en el instrumento oficial que nombra la promesa.</li>
+            <li>Varias normas pueden juzgarse juntas frente a una promesa que habla de ese conjunto, aunque cada una, por separado, no alcance.</li>
+          </ul>
+        </article>
+
+        <article class={card} aria-labelledby="no-evidencia">
+          <h2 id="no-evidencia" class="font-sans font-bold text-lg">¿Qué no cuenta como evidencia?</h2>
+          <ul class="mt-3 space-y-2.5 text-sm leading-[1.7] text-tintasuave list-disc pl-5 marker:text-tintafina">
+            <li><strong class="font-semibold text-tinta">El gasto.</strong> Las transferencias de presupuesto o de partidas, los subsidios pagados con programas existentes y los convenios de apoyo presupuestario son el Estado funcionando. Cuentan solo si el acto mismo crea o lanza lo que se prometió.</li>
+            <li><strong class="font-semibold text-tinta">Las normas de otros actores.</strong> Los organismos reguladores autónomos, el BCRP, el Congreso, el Poder Judicial y los gobiernos regionales y locales no ejecutan el plan del gobierno nacional, aunque el tema coincida.</li>
+            <li><strong class="font-semibold text-tinta">Los trámites de rutina.</strong> Calificar a una sola empresa para un incentivo que ya existe, delegar facultades, prorrogar el plazo de un órgano que ya existía, transferir obras ya construidas o compilar listas de procedimientos.</li>
+            <li><strong class="font-semibold text-tinta">Lo que solo se permite.</strong> Una norma que autoriza lo prometido no basta hasta que otro acto lo ordena, lo contrata o lo ejecuta.</li>
+            <li><strong class="font-semibold text-tinta">Los estados de emergencia de siempre.</strong> Declarar o prorrogar una emergencia con el esquema habitual es rutina. Cuenta solo si crea o cambia un órgano o una medida que da inicio a un compromiso, y solo para ese compromiso.</li>
+            <li><strong class="font-semibold text-tinta">Las palabras iguales.</strong> Que el título de una norma use las mismas palabras que el plan no la convierte en lo prometido.</li>
+          </ul>
+          <p class={body + ' mt-4'}>
+            Las normas reales de este gobierno que tocan un compromiso pero no llegan a iniciarlo se anotan como contexto, y las que recortan, disuelven o revierten lo prometido, como contraevidencia.
+            Por ahora ninguna de las dos tiene un estado propio en el sitio.
+          </p>
+        </article>
+
+        <article class={card} aria-labelledby="frecuencia">
+          <h2 id="frecuencia" class="font-sans font-bold text-lg">¿Cada cuánto se revisa?</h2>
+          <p class={body}>
+            El programa compara las normas de El Peruano todos los días.
+            Cada estado se publica con su fecha y su fuente enlazada, y cada cambio queda en el <a href="https://github.com/DianCotrina/keikogobierna/commits/main/src/data/tracking.json" target="_blank" rel="noopener noreferrer" class={link}>historial completo del registro ↗</a>.
+            Los últimos movimientos y la fecha de la última revisión están en <a href="/#actualizaciones" class={link}>Últimas actualizaciones</a>.
+          </p>
+        </article>
+
+        <article class={card} aria-labelledby="errores">
+          <h2 id="errores" class="font-sans font-bold text-lg">¿Cómo reportar un error?</h2>
+          <p class={body}>
+            Si encuentras un error o tienes evidencia nueva, escribe a <a href="mailto:dian.cs183@gmail.com" class={link}>dian.cs183@gmail.com</a> y lo revisamos.
+            El <a href="https://github.com/DianCotrina/keikogobierna" target="_blank" rel="noopener noreferrer" class={link}>código ↗</a> y los <a href="/fuentes/" class={link}>datos</a> son públicos: el camino queda abierto a quien quiera auditarlo.
+          </p>
+        </article>
+
+        <p class="pt-4 font-mono text-xs text-tintasuave leading-relaxed max-w-xl">Las fuentes que se leen a diario y las que se consultan antes de certificar están en <a href="/fuentes/" class="nav-link text-tinta active:opacity-70">Fuentes</a>.</p>
+      </div>
+    </section>
+  </main>
+</Base>
