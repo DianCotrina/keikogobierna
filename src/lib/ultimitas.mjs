@@ -172,12 +172,22 @@ export function newsItemList(articles) {
 
 /** Fetch and parse; throws on timeout, non-200, bad JSON or an unusable payload. */
 export async function fetchToday({ url = DATA_URL, fetchImpl = fetch, timeoutMs, init = {} } = {}) {
-  const signal = timeoutMs ? AbortSignal.timeout(timeoutMs) : undefined;
-  const resp = await fetchImpl(url, { ...init, ...(signal && { signal }) });
-  if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-  const today = parseToday(await resp.json());
-  if (!today) throw new Error('empty or malformed payload');
-  return today;
+  // An ordinary timer, not AbortSignal.timeout(): that one is unref'd, so when
+  // nothing else is pending Node exits before it fires and the promise never
+  // settles. The timer also covers reading the body, not just the headers.
+  const controller = timeoutMs ? new AbortController() : null;
+  const timer = controller
+    ? setTimeout(() => controller.abort(new DOMException(`timed out after ${timeoutMs} ms`, 'TimeoutError')), timeoutMs)
+    : undefined;
+  try {
+    const resp = await fetchImpl(url, { ...init, ...(controller && { signal: controller.signal }) });
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+    const today = parseToday(await resp.json());
+    if (!today) throw new Error('empty or malformed payload');
+    return today;
+  } finally {
+    clearTimeout(timer);
+  }
 }
 
 /**
