@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.29.0](https://github.com/DianCotrina/keikogobierna/compare/v2.28.0...v2.29.0) (2026-12-12)
+
+
+### Features
+
+* give every started commitment its own page and a hub ([46c5638](https://github.com/DianCotrina/keikogobierna/commit/46c56388a68b48b435be1e2c0d18440779132783))
+* link feed items to the commitment's own page ([152a5b6](https://github.com/DianCotrina/keikogobierna/commit/152a5b69c84e19b16470d8e13ac478cbf1989ef2))
+
 ## [2.28.0](https://github.com/DianCotrina/keikogobierna/compare/v2.27.0...v2.28.0) (2026-12-12)
 
 
