@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.28.0](https://github.com/DianCotrina/keikogobierna/compare/v2.27.0...v2.28.0) (2026-12-12)
+
+
+### Features
+
+* prerender the ultimitas headlines at build time ([5bd67d7](https://github.com/DianCotrina/keikogobierna/commit/5bd67d78d83f603076b8eec8663348d073c2453d))
+
+
+### Bug Fixes
+
+* time out the headline fetch with a timer that keeps Node alive ([3960d10](https://github.com/DianCotrina/keikogobierna/commit/3960d108054a9eea29dca18f20dbf75805b73a25))
+
 ## [2.27.0](https://github.com/DianCotrina/keikogobierna/compare/v2.26.1...v2.27.0) (2026-12-12)
 
 
