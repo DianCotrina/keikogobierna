@@ -1,17 +1,52 @@
 ---
+// Prerendered from the build-time `today.json` when it loaded; otherwise the
+// empty shell (skeletons) the client script fills in. Either way the script
+// refreshes in place. Card markup mirrors `card()` in ultimitas.ts — both read
+// their classes and text from src/lib/ultimitas.mjs.
 import './ultimitas.css';
+import {
+  CLASSES, COLLECTED_PREFIX, COLLECTED_SUFFIX, collectedAt, dateLine, filterLabel, filterOptions,
+} from '../../lib/ultimitas.mjs';
+
+interface Props {
+  today?: ReturnType<typeof import('../../lib/ultimitas.mjs').parseToday>;
+}
+const { today = null } = Astro.props;
+const collected = today ? collectedAt(today.generated) : null;
+const filters = today ? filterOptions(today.sources) : [];
 ---
 
 <section class="mx-auto max-w-4xl px-5 sm:px-8 pb-16 sm:pb-20" aria-label="Últimas noticias de la prensa">
-  <p id="ultimitas-date" class="font-mono text-xs uppercase tracking-[0.18em] text-tintasuave" aria-live="polite">Cargando titulares…</p>
+  <p id="ultimitas-date" class="font-mono text-xs uppercase tracking-[0.18em] text-tintasuave" aria-live="polite">{today ? dateLine(today.date, collected?.day ?? today.date) : 'Cargando titulares…'}</p>
+  <p id="ultimitas-collected" class="mt-1.5 font-mono text-xs text-tintafina" hidden={!collected}>{collected && (<Fragment>{COLLECTED_PREFIX}<time datetime={collected.datetime}>{collected.text}</time>{COLLECTED_SUFFIX}</Fragment>)}</p>
 
-  <div id="ultimitas-filters" class="mt-5 flex flex-wrap gap-2" role="group" aria-label="Filtrar por medio" hidden></div>
+  <div id="ultimitas-filters" class="mt-5 flex flex-wrap gap-2" role="group" aria-label="Filtrar por medio" hidden={filters.length === 0}>
+    {filters.map((option) => (
+      <button type="button" class={CLASSES.filter} aria-pressed={String(option === 'all')}>{filterLabel(option)}</button>
+    ))}
+  </div>
+  {/* Prerendered chips only work once the script wires them up. */}
+  <noscript><style>#ultimitas-filters { display: none; }</style></noscript>
   <p id="ultimitas-filter-empty" class="hidden mt-6 font-mono text-sm text-tintasuave" aria-live="polite"></p>
 
-  <div id="ultimitas-list" class="mt-6 space-y-5">
+  <div id="ultimitas-list" class="mt-6 space-y-5" data-generated={today?.generated ?? undefined} data-day={today?.date}>
+    {today ? today.articles.map((article) => (
+      <article class={CLASSES.card} data-source={article.source}>
+        <div class={CLASSES.head}>
+          <p class={CLASSES.meta}>{article.meta}</p>
+          <span class={CLASSES.source}>{article.source}</span>
+        </div>
+        <h2 class={CLASSES.title}>{article.title}</h2>
+        {article.summary && <p class={CLASSES.summary}>{article.summary}</p>}
+        {article.href && (
+          <p class={CLASSES.linkWrap}><a href={article.href} target="_blank" rel="noopener noreferrer" class={CLASSES.link}>{article.linkText}</a></p>
+        )}
+      </article>
+    )) : (<Fragment>
     <div class="ultimitas-skeleton bg-hoja rounded-lg border border-tinta/10 shadow-card h-32" aria-hidden="true"></div>
     <div class="ultimitas-skeleton bg-hoja rounded-lg border border-tinta/10 shadow-card h-32" aria-hidden="true"></div>
     <div class="ultimitas-skeleton bg-hoja rounded-lg border border-tinta/10 shadow-card h-32" aria-hidden="true"></div>
+    </Fragment>)}
   </div>
 
   <div id="ultimitas-error" class="hidden bg-hoja rounded-lg border border-tinta/10 shadow-card p-6 sm:p-7">

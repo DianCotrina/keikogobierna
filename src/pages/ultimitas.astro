@@ -1,11 +1,31 @@
 ---
-import { breadcrumbs } from '../lib/seo.mjs';
+import { breadcrumbs, graph, webPage } from '../lib/seo.mjs';
+import { DATA_URL, loadTodayAtBuild, newsItemList } from '../lib/ultimitas.mjs';
 import Base from '../layouts/Base.astro';
 import Ultimitas from '../components/Ultimitas/Ultimitas.astro';
 
 const title = 'Noticias de Keiko Fujimori hoy: titulares de la prensa';
 const description = 'Titulares de El Comercio, La República, RPP, Gestión e Infobae sobre Keiko Fujimori y Fuerza Popular, actualizados varias veces al día.';
-const structuredData = breadcrumbs([['Inicio', '/'], ['Las ultimitas', '/ultimitas/']], Astro.site);
+const crumbs = breadcrumbs([['Inicio', '/'], ['Las ultimitas', '/ultimitas/']], Astro.site);
+
+// Headlines are prerendered so crawlers that never run the client script still
+// read them. ULTIMITAS_DATA_URL only exists to exercise the failure path; a
+// failed load ships the empty shell, exactly as before prerendering.
+const today = await loadTodayAtBuild({ url: process.env.ULTIMITAS_DATA_URL || DATA_URL });
+
+const structuredData = today
+  ? graph(
+      crumbs,
+      webPage({
+        type: 'CollectionPage',
+        path: '/ultimitas/',
+        name: title,
+        description,
+        dateModified: today.generated,
+        mainEntity: newsItemList(today.articles),
+      }, Astro.site),
+    )
+  : crumbs;
 ---
 
 <Base title={title} description={description} structuredData={structuredData} activeNav="ultimitas">
@@ -23,7 +43,7 @@ const structuredData = breadcrumbs([['Inicio', '/'], ['Las ultimitas', '/ultimit
     </section>
 
     <div class="border-t border-tinta/10 bg-hoja/40 pt-10">
-      <Ultimitas />
+      <Ultimitas today={today} />
     </div>
   </main>
 </Base>
