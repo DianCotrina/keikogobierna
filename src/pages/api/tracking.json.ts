@@ -9,7 +9,7 @@ export const GET: APIRoute = () => {
       version: pkg.version,
       generated: new Date().toISOString(),
       source: 'https://github.com/DianCotrina/keikogobierna',
-      license: 'Datos del plan: documento público inscrito ante el JNE. Seguimiento: keikogobierna.',
+      license: 'Datos del plan: documento público inscrito ante el JNE. Seguimiento: keikogobierna, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).',
     },
     ...loadTracking(),
   };

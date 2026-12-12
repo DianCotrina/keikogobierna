@@ -15,7 +15,7 @@ export const GET: APIRoute = () => {
       generated: new Date().toISOString(),
       as_of: today,
       source: 'https://github.com/DianCotrina/keikogobierna',
-      license: 'Datos del plan: documento público inscrito ante el JNE. Seguimiento: keikogobierna.',
+      license: 'Datos del plan: documento público inscrito ante el JNE. Seguimiento: keikogobierna, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).',
       definitions: {
         started: 'En progreso o cumplido, según una norma publicada en El Peruano y revisada por una persona.',
         government_day: 'Día de gobierno de la norma; el 28 de julio de 2026 es el día 1.',
