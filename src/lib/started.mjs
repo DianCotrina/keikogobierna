@@ -97,6 +97,16 @@ export function startedCommitments({ today, plan = loadPlan(), topics = loadTopi
   return rows;
 }
 
+/**
+ * Item id → site path, for every commitment that has its own page. Whatever
+ * lists log entries (the homepage timeline, the RSS feed) links through this,
+ * so both point at the same place.
+ * @param {Parameters<typeof startedCommitments>[0]} [data]
+ */
+export function commitmentPages(data) {
+  return new Map(startedCommitments(data).map((row) => [row.id, commitmentPath(row.id)]));
+}
+
 /** Metrics computed from the tracker itself (no visitor data). */
 export function startedSummary(rows, totals) {
   const count = (key) =>
