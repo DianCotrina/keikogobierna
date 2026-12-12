@@ -27,6 +27,23 @@ Decided cases, so the same facts get the same verdict. Newest first within each 
 - **D.S. 017-2026-MINEDU** (#475): discard. PRONABEC regulation finishing a reengineering started by the previous government; no increase in scholarships.
 - **R.M. 321-2026-VIVIENDA** (#352): discard. Monitoring plan for an inherited treatment-plant project; builds nothing.
 
+### Reviewed 2026-12-12 (59 candidates, #776–#834)
+
+### #831 — R.M. 446-2026-VIVIENDA: in progress for `t3-5.P03` (2026-12-12, editor's call)
+Approves the SICUN as the national Plataforma Catastral Urbana, run by COFOPRI, mandatory for local governments. Built under the previous government (World Bank project, 2020) and its draft was published 2026-07-18, ten days before this one took office; this government approved it and made it mandatory. Reviewed as in progress (medium). Misses: progressive use on a schedule due in 180 days, no SUNARP, no housing viewer. Lesson: an inherited system counts when this government takes the decision that makes it the official instrument the promise names.
+
+### #827 — D.S. 031-2026-EM: in progress for `t2-3.P01` (2026-12-12, editor's call)
+Distributed-generation regulation: users generate with non-conventional renewables up to 10/50/200 kW and inject surplus. Pending since D. Leg. 1221 (2015). Reviewed as in progress (medium) for a broadly worded "impulso" promise; the note says it is one small-scale instrument.
+
+### #785 — R.M. 413-2026-JUS: discard «no acredita avance» (2026-12-12)
+Removes six environmental procedures from the MINJUSDH TUPA because they were transferred to SENACE. Moved, not eliminated, so nothing for `t1-3.P12`. Same lesson as #650 and #663.
+
+### #789 — Res. 013-2026-PCM-SGP: context, below `t1-3.P07` (2026-12-12)
+Adjusts and reschedules the 2025 re-evaluation of procedures under negative silence. No procedure moves to positive silence.
+
+### Matcher noise seen in this sweep
+"Delegación de facultades" in internal administrative delegations (#767, #779) matches `t1-1.P18`; always discard. El Niño D.U. and D. Leg. (#819, #820, #825) do not count for `t1-1.P18`, which is about security.
+
 ### Reviewed 2026-11-27 (45 candidates, #729–#773)
 
 ### `t1-1.P18` — Ley 32743 and its decretos legislativos: in progress (2026-11-27, editor's call)
