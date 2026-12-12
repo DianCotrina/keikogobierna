@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.26.1](https://github.com/DianCotrina/keikogobierna/compare/v2.26.0...v2.26.1) (2026-12-12)
+
+
+### Performance Improvements
+
+* self-host the site fonts with the Astro Fonts API ([777d24f](https://github.com/DianCotrina/keikogobierna/commit/777d24ff86985bf143cc65af0a3f16d71ff77add))
+
 ## [2.26.0](https://github.com/DianCotrina/keikogobierna/compare/v2.25.2...v2.26.0) (2026-12-12)
 
 
