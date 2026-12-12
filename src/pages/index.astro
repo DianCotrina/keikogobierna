@@ -6,7 +6,7 @@ import CumplidasRegistry from '../components/CumplidasRegistry.astro';
 import HeroBanner from '../components/HeroBanner.astro';
 import UpdatesTimeline from '../components/UpdatesTimeline/UpdatesTimeline.astro';
 import DownloadLink from '../components/DownloadLink/DownloadLink.astro';
-import { loadPlan, loadTopics, loadGoals, loadTracking, goalStats, commitmentStats, topicSummaries, statusOf, fulfilledItems } from '../lib/plan.mjs';
+import { loadPlan, loadTopics, loadGoals, loadTracking, goalStats, commitmentStats, topicSummaries, statusOf, fulfilledItems, lastReviewed } from '../lib/plan.mjs';
 import { timelineEntries } from '../lib/timeline.mjs';
 import { formatDateEs } from '../lib/format.mjs';
 import { organization, website } from '../lib/seo.mjs';
@@ -107,7 +107,7 @@ const structuredData = {
         <div class="reveal mt-10">
           <UpdatesTimeline
             entries={updates}
-            reviewed={tracking.updated}
+            reviewed={lastReviewed(tracking)}
             historyHref="https://github.com/DianCotrina/keikogobierna/commits/main/src/data/tracking.json"
           />
         </div>

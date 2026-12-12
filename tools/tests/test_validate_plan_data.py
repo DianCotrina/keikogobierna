@@ -10,7 +10,7 @@ anything downstream.
 import copy
 import unittest
 
-from tools.plan.validate_plan_data import validate_measurements  # noqa: E402
+from tools.plan.validate_plan_data import validate_measurements, validate_review_date  # noqa: E402
 
 KNOWN = {"t2-1.P22", "t1-1.M01"}
 
@@ -91,3 +91,26 @@ class MeasurementsTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ReviewDateTest(unittest.TestCase):
+    """`reviewed` moves on every sweep; `updated` only when something changed."""
+
+    def assertRejected(self, payload):
+        with self.assertRaises(SystemExit):
+            validate_review_date(payload)
+
+    def test_the_field_is_optional(self):
+        validate_review_date({"updated": "2026-11-27"})
+
+    def test_a_review_on_or_after_the_last_change_passes(self):
+        validate_review_date({"updated": "2026-11-27", "reviewed": "2026-11-27"})
+        validate_review_date({"updated": "2026-11-27", "reviewed": "2026-12-12"})
+
+    def test_it_must_be_an_iso_date(self):
+        self.assertRejected({"updated": "2026-11-27", "reviewed": "12 de diciembre"})
+        self.assertRejected({"updated": "2026-11-27", "reviewed": 20261212})
+
+    def test_it_cannot_trail_the_last_change(self):
+        # A change is the product of a review: bumping `updated` alone is a slip.
+        self.assertRejected({"updated": "2026-12-12", "reviewed": "2026-11-27"})
