@@ -92,3 +92,15 @@ test('kinds and measurements read in Spanish', () => {
   assert.equal(formatMeasure(12.5, '%'), '12.5 %');
   assert.equal(formatMeasure(340, 'km'), '340 km');
 });
+
+test('the feed and the timeline link a logged commitment to its own page', async () => {
+  const { commitmentPages, startedCommitments } = await import('../src/lib/started.mjs');
+  const { timelineEntries } = await import('../src/lib/timeline.mjs');
+  const { loadPlan, loadTracking } = await import('../src/lib/plan.mjs');
+  const pages = commitmentPages();
+  assert.equal(pages.size, startedCommitments().length);
+  for (const row of timelineEntries(loadTracking(), loadPlan(), pages)) {
+    if (pages.has(row.item)) assert.equal(row.href, pages.get(row.item));
+    else assert.match(row.href, /^\/temas\/[a-z0-9-]+\/#/);
+  }
+});

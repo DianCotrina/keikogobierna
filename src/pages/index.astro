@@ -8,7 +8,7 @@ import UpdatesTimeline from '../components/UpdatesTimeline/UpdatesTimeline.astro
 import DownloadLink from '../components/DownloadLink/DownloadLink.astro';
 import { loadPlan, loadTopics, loadGoals, loadTracking, goalStats, commitmentStats, topicSummaries, statusOf, fulfilledItems, lastReviewed } from '../lib/plan.mjs';
 import { timelineEntries } from '../lib/timeline.mjs';
-import { commitmentPath, startedCommitments } from '../lib/started.mjs';
+import { startedCommitments, commitmentPages } from '../lib/started.mjs';
 import { formatDateEs } from '../lib/format.mjs';
 import { organization, website } from '../lib/seo.mjs';
 
@@ -38,7 +38,7 @@ const pillarGroups = plan.pillars.map((pillar) => ({
 const cumplidas = fulfilledItems(plan, topicFiles, tracking);
 
 const started = startedCommitments({ plan, topics: topicFiles, tracking });
-const updates = timelineEntries(tracking, plan, new Map(started.map((row) => [row.id, commitmentPath(row.id)])));
+const updates = timelineEntries(tracking, plan, commitmentPages({ plan, topics: topicFiles, tracking }));
 
 const structuredData = {
   '@context': 'https://schema.org',
