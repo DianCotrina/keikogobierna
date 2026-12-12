@@ -1,66 +1,57 @@
-import { formatDateEs } from '../../lib/format.mjs';
-import { safeHttpUrl } from '../../lib/safe-url.mjs';
+import {
+  CLASSES, COLLECTED_PREFIX, COLLECTED_SUFFIX, DATA_URL, collectedAt, dateLine, fetchToday,
+  filterLabel, filterOptions, isNewer, limaDay,
+} from '../../lib/ultimitas.mjs';
 
-const DATA_URL = 'https://raw.githubusercontent.com/DianCotrina/keikogobierna/ultimitas-data/today.json';
-// Records written before the source field existed are all El Comercio.
-const DEFAULT_SOURCE = 'El Comercio';
-
+// What parseToday() hands back, per article (see src/lib/ultimitas.mjs).
 interface Article {
   title: string;
-  url: string;
   summary: string;
-  author: string;
-  published: string;
-  source?: string;
-}
-
-const LIMA = 'America/Lima';
-const timeFmt = new Intl.DateTimeFormat('es-PE', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: LIMA });
-
-function limaToday(): string {
-  return new Intl.DateTimeFormat('en-CA', { timeZone: LIMA }).format(new Date());
+  source: string;
+  meta: string;
+  href: string;
+  linkText: string;
 }
 
 // Third-party text: build every node with textContent — never innerHTML.
+// Mirrors the prerendered card in Ultimitas.astro node for node.
 function card(article: Article): HTMLElement {
-  const source = article.source ?? DEFAULT_SOURCE;
   const el = document.createElement('article');
-  el.className = 'ultimitas-card bg-hoja rounded-lg border border-tinta/10 shadow-card p-6 sm:p-7';
-  el.dataset.source = source;
+  el.className = CLASSES.card;
+  el.dataset.source = article.source;
 
   const head = document.createElement('div');
-  head.className = 'flex flex-wrap items-center justify-between gap-x-4 gap-y-1.5';
+  head.className = CLASSES.head;
   const meta = document.createElement('p');
-  meta.className = 'font-mono text-[0.65rem] uppercase tracking-[0.14em] text-tintafina';
-  meta.textContent = `${timeFmt.format(new Date(article.published))}${article.author ? ` · ${article.author}` : ''}`;
+  meta.className = CLASSES.meta;
+  meta.textContent = article.meta;
   const chip = document.createElement('span');
-  chip.className = 'ultimitas-source';
-  chip.textContent = source;
+  chip.className = CLASSES.source;
+  chip.textContent = article.source;
   head.append(meta, chip);
   el.append(head);
 
   const title = document.createElement('h2');
-  title.className = 'font-sans font-bold text-lg mt-1.5 leading-snug';
+  title.className = CLASSES.title;
   title.textContent = article.title;
   el.append(title);
 
   if (article.summary) {
     const summary = document.createElement('p');
-    summary.className = 'mt-2 text-sm leading-[1.7] text-tintasuave';
+    summary.className = CLASSES.summary;
     summary.textContent = article.summary;
     el.append(summary);
   }
 
-  const safeUrl = safeHttpUrl(article.url);
-  if (safeUrl) {
+  if (article.href) {
     const linkWrap = document.createElement('p');
-    linkWrap.className = 'mt-3';
+    linkWrap.className = CLASSES.linkWrap;
     const link = document.createElement('a');
-    link.href = safeUrl;
+    link.href = article.href;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
-    link.className = 'nav-link font-sans text-sm font-medium';
-    link.textContent = `Leer en ${source} →`;
+    link.className = CLASSES.link;
+    link.textContent = article.linkText;
     linkWrap.append(link);
     el.append(linkWrap);
   }
@@ -79,48 +70,79 @@ function applyFilter(list: HTMLElement, emptyEl: HTMLElement, filter: string): v
   emptyEl.classList.toggle('hidden', filter === 'all' || visible > 0);
 }
 
+// Rebuilt rather than appended to: the build may already have drawn the same
+// chips, without handlers. Same markup, so swapping them moves nothing.
 function renderFilters(bar: HTMLElement, list: HTMLElement, emptyEl: HTMLElement, sources: string[]): void {
-  // Chips come from the data, not a hardcoded outlet list; skip on single-source days.
-  if (sources.length < 2) return;
-  const options = ['all', ...sources];
-  for (const option of options) {
+  const options: string[] = filterOptions(sources);
+  const buttons = options.map((option) => {
     const btn = document.createElement('button');
     btn.type = 'button';
-    btn.className = 'ultimitas-filter';
-    btn.textContent = option === 'all' ? 'Todas' : option;
+    btn.className = CLASSES.filter;
+    btn.textContent = filterLabel(option);
     btn.setAttribute('aria-pressed', String(option === 'all'));
     btn.addEventListener('click', () => {
       for (const other of bar.querySelectorAll('button')) other.setAttribute('aria-pressed', 'false');
       btn.setAttribute('aria-pressed', 'true');
       applyFilter(list, emptyEl, option);
     });
-    bar.append(btn);
+    return btn;
+  });
+  bar.replaceChildren(...buttons);
+  bar.hidden = buttons.length === 0;
+}
+
+// Outlets of the cards on the page, in order of first appearance.
+function shownSources(list: HTMLElement): string[] {
+  return [...new Set([...list.querySelectorAll<HTMLElement>('.ultimitas-card')].map((el) => el.dataset.source ?? ''))];
+}
+
+function renderCollected(el: HTMLElement, generated: string | null): void {
+  const collected = collectedAt(generated);
+  if (!collected) {
+    el.replaceChildren();
+    el.hidden = true;
+    return;
   }
-  bar.hidden = false;
+  const time = document.createElement('time');
+  time.dateTime = collected.datetime;
+  time.textContent = collected.text;
+  el.replaceChildren(COLLECTED_PREFIX, time, COLLECTED_SUFFIX);
+  el.hidden = false;
 }
 
 async function load(): Promise<void> {
   const list = document.getElementById('ultimitas-list');
   const dateEl = document.getElementById('ultimitas-date');
+  const collectedEl = document.getElementById('ultimitas-collected');
   const errorEl = document.getElementById('ultimitas-error');
   const filtersEl = document.getElementById('ultimitas-filters');
   const filterEmptyEl = document.getElementById('ultimitas-filter-empty');
-  if (!list || !dateEl || !errorEl || !filtersEl || !filterEmptyEl) return;
+  if (!list || !dateEl || !collectedEl || !errorEl || !filtersEl || !filterEmptyEl) return;
+
+  const prerendered = list.querySelector('.ultimitas-card') !== null;
 
   try {
-    const resp = await fetch(DATA_URL, { cache: 'no-cache' });
-    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-    const data: { date: string; articles: Article[] } = await resp.json();
-    if (!data.date || !Array.isArray(data.articles) || data.articles.length === 0) {
-      throw new Error('empty payload');
+    const data = await fetchToday({ url: DATA_URL, init: { cache: 'no-cache' } });
+    // An unchanged (or older, from a lagging CDN) payload keeps the build's
+    // cards: replacing identical nodes would only replay their entrance.
+    if (!prerendered || isNewer(data.generated, list.dataset.generated)) {
+      list.replaceChildren(...data.articles.map(card));
+      list.dataset.day = data.date;
+      if (data.generated) list.dataset.generated = data.generated;
+      else delete list.dataset.generated;
+      renderCollected(collectedEl, data.generated);
     }
-    const suffix = data.date === limaToday() ? '' : ' · último día con noticias';
-    dateEl.textContent = `Ultimitas del ${formatDateEs(data.date)}${suffix}`;
-    list.replaceChildren(...data.articles.map(card));
-    const sources = [...new Set(data.articles.map((a) => a.source ?? DEFAULT_SOURCE))];
-    renderFilters(filtersEl, list, filterEmptyEl, sources);
+    // The build judged "today" by the collection day; the reader's today wins now.
+    if (list.dataset.day) dateEl.textContent = dateLine(list.dataset.day, limaDay());
+    renderFilters(filtersEl, list, filterEmptyEl, shownSources(list));
   } catch (err) {
     console.error('ultimitas:', err);
+    // Prerendered headlines stay: the "recopilados" line already says how old
+    // they are. Only the empty shell falls back to the error card.
+    if (prerendered) {
+      renderFilters(filtersEl, list, filterEmptyEl, shownSources(list));
+      return;
+    }
     dateEl.textContent = 'Ultimitas';
     list.classList.add('hidden');
     errorEl.classList.remove('hidden');

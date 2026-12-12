@@ -42,7 +42,7 @@ The amber node is the only step a machine does not perform.
 
 **Plane 1 — the plan (build time, immutable).** The PDF was extracted once into `src/data/plan/`; `tracking.json` holds the living status. `astro build` reads both through `src/lib/plan.mjs` and emits plain HTML. Every commitment page is fully rendered before a visitor arrives.
 
-**Plane 2 — the news (runtime, live).** `/ultimitas/` is the one page that fetches at load: its client script pulls `today.json` from the `ultimitas-data` branch over raw.githubusercontent.com. Fresh headlines four times a day without rebuilding or redeploying the site.
+**Plane 2 — the news (runtime, live).** `/ultimitas/` is the one page that fetches at load: its client script pulls `today.json` from the `ultimitas-data` branch over raw.githubusercontent.com. Fresh headlines four times a day without rebuilding or redeploying the site. The build also fetches the same file once (5 s timeout) and prerenders the list, its "recopilados el …" timestamp and an `ItemList` JSON-LD, so crawlers that never run JavaScript still read the headlines; the client then refreshes in place only when its copy is newer. Any build-time failure logs one `[ultimitas]` warning and ships the empty shell instead — the network can never fail the build. `ULTIMITAS_DATA_URL` overrides the URL, only to exercise that path.
 
 **Plane 3 — discovery (asynchronous, human-gated).** Scrapers read primary sources, match them against the plan's own commitments, and file GitHub issues. **Nothing automated ever writes `tracking.json`** — a status changes only when a human reviews an issue and opens a PR. That PR triggers a rebuild, closing the loop back to plane 1.
 
@@ -71,6 +71,7 @@ The amber node is the only step a machine does not perform.
 | `src/lib/plan.mjs` | Build-time data access + aggregates (pure functions; JSON via static ESM imports — `fs` reads break under the bundler, see the comment in the file): `loadPlan`, `loadTopics`, `loadGoals`, `loadTracking`, `statusOf`, `goalStats`, `topicSummaries`, `updatesLog`, `firstHundredDays`, `firstHundredDaysStats`, `fulfilledItems` |
 | `src/lib/statuses.mjs` | `STATUSES` map (fulfilled/in_progress/no_progress/unfulfilled → Spanish label + color) and `statusMeta()` |
 | `src/lib/format.mjs` | `formatDateEs()` — shared by build-time components and the Ultimitas client script |
+| `src/lib/ultimitas.mjs` | The `today.json` shaping both Ultimitas renderers share: `parseToday` (normalise, default source, `safeHttpUrl`, newest first), date and "recopilados" lines, filter chips, card class strings, `newsItemList`, `fetchToday`/`loadTodayAtBuild` |
 | `src/lib/search.mjs` | The buscador: `foldText`, `foldWithMap`, `buildCorpus`, `prepare`, `searchCorpus`. Pure, and **imports no JSON** — it ships to the browser, so a static data import would drag the whole plan into the client bundle |
 | `src/layouts/Base.astro` | `<head>` (title/description/OG, lang `es-PE`, fonts, `global.css`), header nav, footer, donate widget, reveal script |
 | `src/styles/global.css` | Tailwind v4 `@theme` tokens + custom CSS (grain, stamps, pen, reveal, buttons) |
@@ -79,7 +80,7 @@ The amber node is the only step a machine does not perform.
 
 **Components** — flat `.astro` files for Tailwind-only pieces (`Stamp`, `PenProgress`, `TrackerCard`, `TopicCard`, `GoalRow`, `ProposalRow`, `HeroBanner`, `CumplidasRegistry`); folder modules for anything carrying its own CSS/JS (`Donate/`, `IndexRail/`, `Search/`, `Ultimitas/`). That split is the convention: a component that needs a stylesheet or a client script gets a folder.
 
-`Ultimitas/ultimitas.ts` is the only component that talks to the network. It renders every field through `textContent`, never `innerHTML` — the feed is third-party text.
+`Ultimitas/ultimitas.ts` is the only component that talks to the network in the browser. It renders every field through `textContent`, never `innerHTML` — the feed is third-party text; the prerendered cards in `Ultimitas.astro` go through Astro's escaping. Both take their markup from `src/lib/ultimitas.mjs`, and a test fails if either hard-codes the card classes.
 
 ## Plan data
 
