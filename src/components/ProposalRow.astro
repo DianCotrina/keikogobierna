@@ -14,9 +14,11 @@ interface Props {
   text: string;
   status?: string;
   evidence?: Evidence[];
+  /** The commitment's own page, for the started ones that have it. */
+  href?: string;
 }
 
-const { id, text, status, evidence = [] } = Astro.props;
+const { id, text, status, evidence = [], href } = Astro.props;
 const certified = status === 'fulfilled';
 ---
 
@@ -39,6 +41,7 @@ const certified = status === 'fulfilled';
   )}
   <div class:list={['col-start-2', status ? 'row-start-2 sm:row-start-1' : 'row-start-1']}>
     <p class="text-sm leading-[1.7]">{text}</p>
+    {href && <a href={href} class="nav-link mt-1.5 inline-block font-mono text-[0.7rem] font-semibold text-tinta active:opacity-70">Ver la página del compromiso →</a>}
     {evidence.length > 0 && <EvidenceTrail id={id} evidence={evidence} status={status} class="mt-2" />}
   </div>
 </li>

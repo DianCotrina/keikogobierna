@@ -1,0 +1,207 @@
+---
+import Base from '../../layouts/Base.astro';
+import Stamp from '../../components/Stamp.astro';
+import EvidenceEntries from '../../components/EvidenceTrail/EvidenceEntries.astro';
+import DownloadLink from '../../components/DownloadLink/DownloadLink.astro';
+import { currentCabinet } from '../../lib/cabinet.mjs';
+import { formatDateEs, formatDateEsShort, plural } from '../../lib/format.mjs';
+import { breadcrumbs, graph, webPage } from '../../lib/seo.mjs';
+import { commitmentLastModified } from '../../lib/freshness.mjs';
+import { loadTracking } from '../../lib/plan.mjs';
+import { limaToday } from '../../lib/mandate.mjs';
+import { commitmentPath, imageSlug, startedCommitments } from '../../lib/started.mjs';
+import { byLatestMovement, commitmentDescription, commitmentTitles, formatMeasure, kindLabel } from '../../lib/commitment.mjs';
+
+// One page per started commitment, from the same rows as its image and the open
+// data. An un-started commitment would be a page with only the promise on it.
+export function getStaticPaths() {
+  const tracking = loadTracking();
+  const rows = byLatestMovement(startedCommitments({ today: limaToday(), tracking }), tracking);
+  const titles = commitmentTitles(rows);
+  const byId = new Map(rows.map((row) => [row.id, row]));
+  const link = (row) => (row ? { id: row.id, code: row.code, topicName: row.topic.name, path: commitmentPath(row.id) } : null);
+  return rows.map((row, index) => ({
+    params: { slug: imageSlug(row.id) },
+    props: {
+      row,
+      title: titles.get(row.id),
+      related: row.shares_norms_with.map((id) => byId.get(id)).filter(Boolean).map((other) => ({ ...link(other), text: other.text })),
+      prev: link(rows[index - 1]),
+      next: link(rows[index + 1]),
+    },
+  }));
+}
+
+const { row, title, related, prev, next } = Astro.props;
+
+const tracking = loadTracking();
+const item = tracking.items[row.id];
+const log = (tracking.log ?? []).filter((entry) => entry.item === row.id).sort((a, b) => b.date.localeCompare(a.date));
+const measurement = tracking.measurements?.[row.id] ?? null;
+const points = [...(measurement?.points ?? [])].sort((a, b) => b.date.localeCompare(a.date));
+const responsible = currentCabinet().filter((cab) => cab.person && cab.portfolio.topics.includes(row.topic.id));
+const lastModified = commitmentLastModified(tracking, row.id);
+const pillarIndex = Number(row.pillar.id.slice(1));
+const topicAnchor = `/temas/${row.topic.slug}/#${row.id}`;
+const path = commitmentPath(row.id);
+const description = commitmentDescription(row);
+
+// The promise is the headline, and some run to 500 characters: the longer it
+// is, the smaller it sets, so the longest still fits a phone screen or two.
+const headlineSize =
+  row.text.length > 350 ? 'text-[1.2rem] sm:text-[1.55rem]'
+  : row.text.length > 200 ? 'text-[1.35rem] sm:text-[1.8rem]'
+  : 'text-[1.55rem] sm:text-[2.1rem]';
+
+const structuredData = graph(
+  breadcrumbs([['Inicio', '/'], ['Temas', '/temas/'], [row.topic.name, `/temas/${row.topic.slug}/`], [title, path]], Astro.site),
+  webPage({ path, name: title, description, dateModified: lastModified, about: { '@type': 'Thing', name: row.text } }, Astro.site),
+);
+---
+
+<Base title={title} description={description} structuredData={structuredData}>
+  <main>
+    <!-- Masthead -->
+    <section class="mx-auto max-w-4xl px-5 sm:px-8 pt-10 pb-12 sm:pt-14">
+      <p class="flex flex-wrap gap-x-6 gap-y-2 font-mono text-xs text-tintasuave">
+        <a href="/compromisos/" class="nav-link inline-flex items-center gap-2 active:opacity-70">← Compromisos iniciados</a>
+        <a href={topicAnchor} class="nav-link active:opacity-70">Verlo en {row.topic.name}</a>
+      </p>
+      <p class="mt-7 font-mono text-xs uppercase tracking-[0.18em] text-tintasuave">{kindLabel(row.kind)} {row.code} · {row.topic.name}</p>
+      <h1 class:list={['mt-4 max-w-3xl font-serif font-semibold leading-[1.3]', headlineSize]} style="letter-spacing:-0.02em">{row.text}</h1>
+      <svg class="pen-stroke mt-4 block w-32 h-3" viewBox="0 0 300 22" fill="none" aria-hidden="true" preserveAspectRatio="none">
+        <path d="M4 14 C 60 8, 120 18, 170 12 S 270 8, 296 13" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+      </svg>
+
+      <div class="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2">
+        <Stamp status={row.status} />
+        <p class="font-mono text-xs text-tintasuave">
+          Iniciado el <time datetime={row.started_on}>{formatDateEs(row.started_on)}</time>, día {row.started_government_day} de gobierno
+        </p>
+      </div>
+
+      <dl class="mt-8 max-w-xl border-l-2 border-tinta/15 pl-4 sm:pl-5 grid grid-cols-1 sm:grid-cols-[8.5rem_minmax(0,1fr)] gap-x-5 gap-y-1 sm:gap-y-2.5 text-sm leading-[1.7]">
+        <dt class="font-mono text-xs uppercase tracking-[0.14em] text-tintafina sm:pt-0.5">Tipo</dt>
+        <dd class="text-tintasuave mb-2 sm:mb-0">{kindLabel(row.kind)}</dd>
+        <dt class="font-mono text-xs uppercase tracking-[0.14em] text-tintafina sm:pt-0.5">Código</dt>
+        <dd class="font-mono text-xs text-tintasuave mb-2 sm:mb-0 sm:pt-0.5">{row.id}</dd>
+        <dt class="font-mono text-xs uppercase tracking-[0.14em] text-tintafina sm:pt-0.5">Tema</dt>
+        <dd class="text-tintasuave mb-2 sm:mb-0">
+          <a href={topicAnchor} class="nav-link font-medium text-tinta active:opacity-70">{row.topic.name}</a>, pilar {pillarIndex}: {row.pillar.name}
+          <span class="block text-tintafina">{row.group}</span>
+        </dd>
+        <dt class="font-mono text-xs uppercase tracking-[0.14em] text-tintafina sm:pt-0.5">A cargo</dt>
+        <dd class="text-tintasuave">
+          {responsible.length > 0
+            ? responsible.map((cab, index) => (
+                <>
+                  {index > 0 && '; '}
+                  <a href={`/gabinete/${cab.person.slug}/`} class="nav-link font-medium text-tinta active:opacity-70">{cab.person.name}</a>, {cab.portfolio.name}
+                </>
+              ))
+            : 'Sin cartera asignada en el gabinete actual'}
+        </dd>
+      </dl>
+
+      <DownloadLink
+        href={`/infografias/compromiso-${imageSlug(row.id)}.png`}
+        filename={`keikogobierna-${imageSlug(row.id)}.png`}
+        label="Descargar ficha del compromiso"
+        format="PNG"
+        class="mt-8 text-tintafina hover:text-tinta"
+      />
+      <p class="mt-4 font-mono text-xs text-tintafina">
+        Último movimiento registrado: <time datetime={lastModified}>{formatDateEs(lastModified)}</time>
+      </p>
+    </section>
+
+    <!-- Evidencia -->
+    <section id="evidencia" class="border-t border-tinta/10 bg-hoja/40 scroll-mt-6">
+      <div class="mx-auto max-w-4xl px-5 sm:px-8 py-14 sm:py-16">
+        <p class="font-mono text-xs uppercase tracking-[0.18em] text-tintasuave">Expediente</p>
+        <h2 class="font-display text-2xl sm:text-3xl mt-3" style="letter-spacing:-0.03em">Evidencia en El Peruano</h2>
+        <p class="mt-3 text-base leading-[1.7] text-tintasuave max-w-xl">
+          {plural(row.norm_count, 'norma publicada acredita', 'normas publicadas acreditan')} avance en este compromiso. Cada una enlaza a su texto oficial.
+        </p>
+        <div class="mt-8 bg-hoja rounded-lg border border-tinta/10 shadow-card p-6 sm:p-7">
+          <EvidenceEntries evidence={item.evidence} status={row.status} />
+        </div>
+        {related.length > 0 && (
+          <div class="mt-8">
+            <h3 class="font-sans font-bold text-base">La misma evidencia acredita avance en</h3>
+            <ul class="mt-3 space-y-3">
+              {related.map((other) => (
+                <li class="text-sm leading-[1.7] text-tintasuave">
+                  <a href={other.path} class="nav-link font-mono text-xs font-semibold text-tinta active:opacity-70">{other.topicName} {other.code}</a>
+                  {' '}{other.text}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </div>
+    </section>
+
+    {log.length > 0 && (
+      <section id="registro" class="border-t border-tinta/10 scroll-mt-6">
+        <div class="mx-auto max-w-4xl px-5 sm:px-8 py-14 sm:py-16">
+          <p class="font-mono text-xs uppercase tracking-[0.18em] text-tintasuave">Registro</p>
+          <h2 class="font-display text-2xl sm:text-3xl mt-3" style="letter-spacing:-0.03em">Bitácora del seguimiento</h2>
+          <ol class="mt-8 divide-y divide-tinta/10 border-y border-tinta/10">
+            {log.map((entry) => (
+              <li class="py-4 grid grid-cols-1 sm:grid-cols-[8.5rem_minmax(0,1fr)] gap-x-5 gap-y-2">
+                <p class="font-mono text-xs text-tintasuave sm:pt-1"><time datetime={entry.date}>{formatDateEsShort(entry.date)}</time></p>
+                <div>
+                  <Stamp status={entry.status} />
+                  <p class="mt-2 text-sm leading-[1.7]">{entry.text}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+    )}
+
+    {measurement && points.length > 0 && (
+      <section id="medicion" class="border-t border-tinta/10 bg-hoja/40 scroll-mt-6">
+        <div class="mx-auto max-w-4xl px-5 sm:px-8 py-14 sm:py-16">
+          <p class="font-mono text-xs uppercase tracking-[0.18em] text-tintasuave">Medición</p>
+          <h2 class="font-display text-2xl sm:text-3xl mt-3" style="letter-spacing:-0.03em">Serie de medición</h2>
+          {measurement.target != null && (
+            <p class="mt-3 font-mono text-xs text-tintasuave">
+              Meta: {formatMeasure(measurement.target, measurement.unit)}{measurement.period && <> en {measurement.period}</>}
+            </p>
+          )}
+          <ol class="mt-8 bg-hoja rounded-lg border border-tinta/10 shadow-card divide-y divide-tinta/10 px-6">
+            {points.map((point) => (
+              <li class="py-5 grid grid-cols-1 sm:grid-cols-[8.5rem_minmax(0,1fr)] gap-x-5 gap-y-2">
+                <p class="font-mono text-xs text-tintasuave sm:pt-1.5"><time datetime={point.date}>{formatDateEsShort(point.date)}</time></p>
+                <div>
+                  <p class="font-display text-xl" style="letter-spacing:-0.02em">{formatMeasure(point.value, measurement.unit)}</p>
+                  {point.note && <p class="mt-1.5 text-sm leading-[1.7] text-tintasuave">{point.note}</p>}
+                  <p class="mt-1.5 font-mono text-xs">
+                    {point.url
+                      ? <a href={point.url} target="_blank" rel="noopener noreferrer" class="nav-link active:opacity-70">{point.source.replace(/^El Peruano — /, '')} ↗</a>
+                      : point.source}
+                  </p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+    )}
+
+    <!-- Prev/next, in the hub's order: newest movement first -->
+    <nav class="border-t border-tinta/10" aria-label="Navegación entre compromisos iniciados">
+      <div class="mx-auto max-w-4xl px-5 sm:px-8 py-8 flex items-start justify-between gap-4 font-sans text-sm font-medium">
+        {prev
+          ? <a href={prev.path} class="nav-link active:opacity-70">← {prev.topicName} {prev.code}</a>
+          : <span></span>}
+        {next
+          ? <a href={next.path} class="nav-link text-right active:opacity-70">{next.topicName} {next.code} →</a>
+          : <span></span>}
+      </div>
+    </nav>
+  </main>
+</Base>

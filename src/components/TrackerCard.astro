@@ -30,9 +30,11 @@ interface Props {
   highlights: Highlight[];
   sourcesLine: string;
   updatedText: string;
+  /** How many commitments have their own page at /compromisos/. */
+  startedCount?: number;
 }
 
-const { stats, commitments, highlights, sourcesLine, updatedText } = Astro.props;
+const { stats, commitments, highlights, sourcesLine, updatedText, startedCount = 0 } = Astro.props;
 ---
 
 <div class="bg-hoja/85 backdrop-blur rounded-lg shadow-lift border border-tinta/10 p-6 sm:p-7">
@@ -89,6 +91,11 @@ const { stats, commitments, highlights, sourcesLine, updatedText } = Astro.props
         <p class="text-[0.6rem] uppercase tracking-wider text-tintafina mt-1">Incumplidos</p>
       </div>
     </div>
+    {startedCount > 0 && (
+      <a href="/compromisos/" class="nav-link mt-4 inline-block font-mono text-xs font-semibold text-tinta active:opacity-70">
+        {startedCount === 1 ? "Ver el compromiso iniciado" : `Ver los ${startedCount} compromisos iniciados`} →
+      </a>
+    )}
   </div>
   <ul class="mt-6 space-y-3 border-t border-dashed border-tinta/20 pt-5">
     {highlights.map((h) => (
