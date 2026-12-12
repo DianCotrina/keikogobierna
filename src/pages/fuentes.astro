@@ -122,6 +122,9 @@ const download = (name, path, encodingFormat = 'application/json') => ({
   encodingFormat,
   contentUrl: new URL(path, Astro.site).href,
 });
+// The site's own compilation (statuses, evidence notes, cabinet data) is CC BY
+// 4.0; see LICENSE-DATA.md for what that does and does not cover.
+const DATA_LICENSE = 'https://creativecommons.org/licenses/by/4.0/';
 const structuredData = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -133,6 +136,7 @@ const structuredData = {
       url: new URL('/fuentes/', Astro.site).href,
       inLanguage: 'es-PE',
       isAccessibleForFree: true,
+      license: DATA_LICENSE,
       dateModified: loadTracking().updated,
       creator: organization(Astro.site),
       distribution: [
@@ -190,7 +194,7 @@ const structuredData = {
         <div class="reveal mt-10 bg-tinta text-papel rounded-lg shadow-lift p-6 sm:p-7">
           <p class="font-mono text-[0.65rem] uppercase tracking-[0.14em] text-papel/60">Datos abiertos</p>
           <h2 class="font-sans font-bold text-lg mt-1.5">Consume nuestros datos</h2>
-          <p class="mt-2 text-sm leading-[1.7] text-papel/80">Todo el plan y su seguimiento están disponibles como JSON, regenerados en cada publicación. Úsalos citando la fuente.</p>
+          <p class="mt-2 text-sm leading-[1.7] text-papel/80">Todo el plan y su seguimiento están disponibles como JSON, regenerados en cada publicación. Se publican bajo licencia <a href={DATA_LICENSE} target="_blank" rel="license noopener noreferrer" class="font-medium text-papel underline decoration-papel/40 underline-offset-4 hover:decoration-papel active:opacity-70">Creative Commons Atribución 4.0 ↗</a>: puedes usarlos y adaptarlos citando a keikogobierna.</p>
           <div class="mt-3 flex flex-wrap gap-x-6 gap-y-2">
             <DownloadLink href="/api/plan.json" filename="keikogobierna-plan.json" label="Plan de gobierno" format="JSON" class="text-papel/85 hover:text-papel" />
             <DownloadLink href="/api/tracking.json" filename="keikogobierna-seguimiento.json" label="Seguimiento" format="JSON" class="text-papel/85 hover:text-papel" />

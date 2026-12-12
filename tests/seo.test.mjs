@@ -129,3 +129,13 @@ test('topicStatus reports the real record, newest norm first', () => {
     if (started > 0) assert.ok(latestNorm, `${id} started with no norm`);
   }
 });
+
+test('the open data declares its licence where machines and people look', () => {
+  const CC_BY = 'https://creativecommons.org/licenses/by/4.0/';
+  const fuentes = readFileSync('src/pages/fuentes.astro', 'utf8');
+  assert.ok(fuentes.includes(`const DATA_LICENSE = '${CC_BY}'`));
+  assert.match(fuentes, /license: DATA_LICENSE/, 'the Dataset markup must carry the licence');
+  assert.match(fuentes, /rel="license/, 'the visible link must be marked rel=license');
+  assert.ok(existsSync('LICENSE-DATA.md'));
+  assert.ok(!readFileSync('src/layouts/Base.astro', 'utf8').includes('Todos los derechos reservados'));
+});
