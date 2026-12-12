@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.26.0](https://github.com/DianCotrina/keikogobierna/compare/v2.25.2...v2.26.0) (2026-12-12)
+
+
+### Features
+
+* record when the tracking was last reviewed, apart from when it changed ([655e6b6](https://github.com/DianCotrina/keikogobierna/commit/655e6b6cf6f9d52a100040f771220fead51f6101))
+
 ## [2.25.2](https://github.com/DianCotrina/keikogobierna/compare/v2.25.1...v2.25.2) (2026-12-12)
 
 
