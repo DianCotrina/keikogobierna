@@ -19,10 +19,14 @@
   --color-plomo: #6B6F7B;
   --color-morado: #742384;
 
-  --font-display: "Archivo Black", Archivo, sans-serif;
-  --font-sans: Archivo, sans-serif;
-  --font-serif: "Source Serif 4", Georgia, serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  /* The --ff-* variables come from the self-hosted fonts configured in
+     astro.config.mjs (rendered by <Font /> in Base.astro). Their face names
+     carry a hash, so always reach a family through these tokens, never by
+     its literal name. */
+  --font-display: var(--ff-archivo-black), var(--ff-archivo);
+  --font-sans: var(--ff-archivo);
+  --font-serif: var(--ff-source-serif);
+  --font-mono: var(--ff-plex-mono);
 
   --shadow-card: 0 1px 2px rgb(var(--shade) / 0.06), 0 8px 24px rgb(var(--shade) / 0.10), 0 32px 64px -32px rgb(var(--shade) / 0.22);
   --shadow-lift: 0 2px 4px rgb(var(--shade) / 0.08), 0 16px 40px rgb(var(--shade) / 0.14), 0 40px 80px -40px rgb(var(--shade) / 0.28);
@@ -114,7 +118,7 @@ body {
   border: 1.5px solid currentColor;
   border-radius: 0.25rem;
   padding: 0.15rem 0.5rem;
-  font-family: 'IBM Plex Mono', monospace;
+  font-family: var(--font-mono);
   font-size: 0.65rem;
   font-weight: 600;
   letter-spacing: 0.08em;
@@ -160,7 +164,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
   border: 1.5px solid rgb(var(--ink) / 0.25);
   padding: 0.75rem 1.5rem;
   border-radius: 0.25rem;
-  font-family: Archivo, sans-serif;
+  font-family: var(--font-sans);
   font-weight: 600;
 }
 .nav-link { position: relative; }

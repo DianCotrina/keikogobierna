@@ -21,7 +21,7 @@
 
 /* Source wordmark on each card + filter chips. Wordmarks by design — never logos. */
 .ultimitas-source {
-  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-family: var(--font-mono);
   font-size: 0.6rem;
   text-transform: uppercase;
   letter-spacing: 0.12em;
@@ -33,7 +33,7 @@
 }
 
 .ultimitas-filter {
-  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-family: var(--font-mono);
   font-size: 0.65rem;
   text-transform: uppercase;
   letter-spacing: 0.12em;

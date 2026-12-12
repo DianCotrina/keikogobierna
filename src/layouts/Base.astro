@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { Font } from 'astro:assets';
 import Donate from '../components/Donate/Donate.astro';
 import SearchTrigger from '../components/Search/SearchTrigger.astro';
 import SearchOverlay from '../components/Search/SearchOverlay.astro';
@@ -78,12 +79,13 @@ const navLinks = [
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={socialImage} />
     <meta name="twitter:image:alt" content={socialImageAlt} />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Archivo+Black&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
+    {/* Self-hosted fonts (see `fonts` in astro.config.mjs). Only the H1 face
+        is preloaded: it is ~10 KB, while the body serif (~120 KB, variable)
+        would compete with more important first-render requests. */}
+    <Font cssVariable="--ff-archivo-black" preload={[{ subset: 'latin' }]} />
+    <Font cssVariable="--ff-archivo" />
+    <Font cssVariable="--ff-source-serif" />
+    <Font cssVariable="--ff-plex-mono" />
     <noscript>
       <style>
         .reveal { opacity: 1; transform: none; }
