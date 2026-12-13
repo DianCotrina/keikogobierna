@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T08:36:31+00:00",
+ "generated": "2026-12-13T02:35:30+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -11,31 +11,59 @@
  "ministers": {
   "alfonso-carlos-espa-y-garces-alvear": [
    {
-    "title": "Más fresco que nunca",
-    "url": "https://elcomercio.pe/opinion/columnistas/mas-fresco-que-nunca-por-mario-ghibellini-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-12T05:35:00+00:00",
-    "matched_in": "summary"
+    "title": "Galarreta aviva quiebre en la oposición y agredece a “facción de la izquierda” que no votó para censurar a Espa",
+    "url": "https://larepublica.pe/politica/2026/12/12/galarreta-aviva-quiebre-en-la-oposicion-y-agredece-a-faccion-de-la-izquierda-que-no-voto-para-censurar-a-espa-hnews-593748",
+    "source": "La República",
+    "published": "2026-12-13T00:11:32+00:00",
+    "matched_in": "title"
    },
    {
-    "title": "Primó la sensatez",
-    "url": "https://elcomercio.pe/opinion/editorial/censura-carlos-espa-primo-la-sensatez-noticia/",
+    "title": "Juntos por el Perú cuestiona ausencia de sus diputados en la votación de la censura contra el canciller Carlos Espá",
+    "url": "https://elcomercio.pe/politica/congreso/juntos-por-el-peru-cuestiona-ausencia-de-sus-diputados-en-la-votacion-de-la-censura-contra-el-canciller-carlos-espa-ultimas-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-12T05:10:00+00:00",
-    "matched_in": "summary"
+    "published": "2026-12-12T18:23:36+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Carlos Espá: Gobierno autoriza viaje del canciller a Estados Unidos luego de superar moción de censura en Diputados",
+    "url": "https://elcomercio.pe/politica/actualidad/carlos-espa-gobierno-autoriza-viaje-del-canciller-a-estados-unidos-luego-de-superar-mocion-de-censura-en-diputados-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-12T17:23:16+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Carlos, ya no brinques, una crónica de Fernando Vivas sobre el canciller Espá",
+    "url": "https://elcomercio.pe/politica/congreso/carlos-ya-no-brinques-una-cronica-de-fernando-vivas-sobre-el-canciller-espa-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-12T17:05:00+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Canciller Espá viajará a Miami para abordar cooperación de EE.UU. ante El Niño",
+    "url": "https://gestion.pe/peru/politica/autorizan-viaje-de-canciller-espa-a-miami-para-abordar-cooperacion-de-eeuu-ante-el-nino-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-12T16:02:17+00:00",
+    "matched_in": "title"
    },
    {
     "title": "Votos y ausencias de JP, AN y Obras evitan la censura del canciller Espá: ¿quiénes faltaron a la sesión?",
     "url": "https://elcomercio.pe/politica/votos-y-ausencias-de-jp-an-y-obras-evitan-la-censura-del-canciller-espa-quienes-faltaron-a-la-sesion-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-12T05:01:00+00:00",
+    "published": "2026-12-12T15:54:17+00:00",
     "matched_in": "title"
    },
    {
-    "title": "Luis Galarreta se pronunció tras la no censura del canciller Carlos Espá: \"Quiero descartar cualquier arreglo político\"",
-    "url": "https://rpp.pe/politica/gobierno/luis-galarreta-se-pronuncio-tras-la-no-censura-del-canciller-carlos-espa-quiero-descartar-cualquier-arreglo-politico-noticia-1722398",
-    "source": "RPP",
-    "published": "2026-12-11T20:38:53-05:00",
+    "title": "Juntos por el Perú denuncia presuntos “pactos bajo la mesa” de sus propios diputados con el fujimorismo",
+    "url": "https://www.infobae.com/peru/2026/12/12/juntos-por-el-peru-denuncia-presuntos-pactos-bajo-la-mesa-de-sus-propios-diputados-con-el-fujimorismo/",
+    "source": "Infobae",
+    "published": "2026-12-12T14:54:22+00:00",
+    "matched_in": "summary"
+   },
+   {
+    "title": "Tras evitar la censura, canciller Carlos Espá viaja a Estados Unidos: Esta es su agenda de actividades",
+    "url": "https://www.infobae.com/peru/2026/12/12/tras-evitar-la-censura-canciller-carlos-espa-viaja-a-estados-unidos-esta-es-su-agenda-de-actividades/",
+    "source": "Infobae",
+    "published": "2026-12-12T12:46:19+00:00",
     "matched_in": "title"
    },
    {
@@ -67,13 +95,6 @@
     "matched_in": "title"
    },
    {
-    "title": "Ausencias de diputados de Juntos por el Perú y Obras jugaron a favor de Carlos Espá",
-    "url": "https://www.infobae.com/peru/2026/12/11/ausencias-de-diputados-de-juntos-por-el-peru-y-obras-jugaron-a-favor-de-carlos-espa/",
-    "source": "Infobae",
-    "published": "2026-12-11T19:05:39+00:00",
-    "matched_in": "title"
-   },
-   {
     "title": "Carlos Espá: Pleno de la Cámara de Diputados rechaza censura al canciller",
     "url": "https://elcomercio.pe/politica/carlos-espa-en-vivo-camara-de-diputados-define-pedido-de-censura-al-canciller-debate-votacion-detalles-noticia/",
     "source": "El Comercio",
@@ -81,24 +102,10 @@
     "matched_in": "title"
    },
    {
-    "title": "Carlos Espá se mantiene como canciller: Cámara de Diputados no alcanza los votos para censurarlo",
-    "url": "https://www.infobae.com/peru/2026/12/11/carlos-espa-se-mantiene-como-canciller-camara-de-diputados-no-alcanza-los-votos-para-censurarlo/",
-    "source": "Infobae",
-    "published": "2026-12-11T18:00:12+00:00",
-    "matched_in": "title"
-   },
-   {
     "title": "Carlos Espá: Congreso rechaza moción de censura al canciller",
     "url": "https://gestion.pe/peru/politica/carlos-espa-y-el-congreso-diputados-rechaza-mocion-de-censura-al-canciller-noticia/",
     "source": "Gestión",
     "published": "2026-12-11T17:37:42+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Cámara de Diputados reanuda su sesión con la censura al canciller Carlos Espá",
-    "url": "https://www.infobae.com/peru/2026/12/11/camara-de-diputados-reanuda-hoy-su-sesion-con-la-censura-a-carlos-espa-como-principal-punto-de-agenda/",
-    "source": "Infobae",
-    "published": "2026-12-11T17:12:37+00:00",
     "matched_in": "title"
    },
    {
@@ -114,34 +121,22 @@
     "source": "La República",
     "published": "2026-12-11T02:55:24+00:00",
     "matched_in": "title"
-   },
+   }
+  ],
+  "luis-fernando-galarreta-velarde": [
    {
-    "title": "Cancillería presenta estampilla por 200 años de las relaciones diplomáticas entre Perú y Estados Unidos",
-    "url": "https://elcomercio.pe/politica/gobierno/cancilleria-presenta-estampilla-por-el-bicentenario-de-las-relaciones-diplomaticas-entre-peru-y-estados-unidos-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-10T22:57:06+00:00",
+    "title": "Luis Galarreta advierte posible uso de la fuerza para liberar vías bloqueadas por mineros: “Esperemos no llegar a esa situación”",
+    "url": "https://www.infobae.com/peru/2026/12/12/luis-galarreta-advierte-posible-uso-de-la-fuerza-para-liberar-vias-bloqueadas-por-mineros-esperemos-no-llegar-a-esa-situacion/",
+    "source": "Infobae",
+    "published": "2026-12-12T21:51:37+00:00",
     "matched_in": "title"
    },
    {
-    "title": "Ministro Marco Vinelli: “Nosotros respaldamos 100% al canciller Carlos Espá”",
-    "url": "https://elcomercio.pe/politica/gobierno/ministro-marco-vinelli-nosotros-respaldamos-100-al-canciller-carlos-espa-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-10T15:48:31+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Carlos Espá: Roxana Rocha anuncia que bancada de Renovación Popular “no apoyará moción de censura” contra el canciller",
-    "url": "https://elcomercio.pe/politica/congreso/carlos-espa-roxana-rocha-anuncia-que-bancada-de-renovacion-popular-no-apoyara-mocion-de-censura-contra-el-canciller-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-10T15:17:54+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Carlos Espá sería el primer ministro censurado del Gobierno de Keiko Fujimori",
-    "url": "https://larepublica.pe/politica/2026/12/09/carlos-espa-seria-el-primer-ministro-censurado-del-gobierno-de-keiko-fujimori-hnews-291330",
+    "title": "Carlos Espá viajará a Miami por cooperación ante el FEN tras rechazarse su censura",
+    "url": "https://larepublica.pe/politica/2026/12/12/carlos-espa-viajara-a-miami-por-cooperacion-ante-el-fen-tras-rechazarse-su-censura-hnews-453264",
     "source": "La República",
-    "published": "2026-12-10T10:51:41+00:00",
-    "matched_in": "title"
+    "published": "2026-12-12T17:02:51+00:00",
+    "matched_in": "summary"
    }
   ],
   "guillermo-shinno-huamani": [
@@ -150,13 +145,6 @@
     "url": "https://larepublica.pe/politica/2026/12/11/ministro-de-energia-y-minas-espera-que-senado-apruebe-ampliacion-a-12-meses-del-plazo-de-adecuacion-del-reinfo-hnews-420024",
     "source": "La República",
     "published": "2026-12-12T02:08:07+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Guillermo Shinno, ministro de Energía y Minas: El proyecto Siete Regiones se ampliaría a más ciudades y provincias",
-    "url": "https://elcomercio.pe/economia/gas-natural-guillermo-shinno-ministro-de-energia-y-minas-el-proyecto-siete-regiones-se-ampliaria-a-mas-ciudades-y-provincias-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-12T00:13:47+00:00",
     "matched_in": "title"
    },
    {
@@ -172,61 +160,6 @@
     "source": "La República",
     "published": "2026-12-11T21:56:50+00:00",
     "matched_in": "summary"
-   },
-   {
-    "title": "Ministro Shinno responderá a dos interpelaciones en la Cámara de Diputados",
-    "url": "https://gestion.pe/peru/politica/ministro-shinno-respondera-a-dos-interpelaciones-en-la-camara-de-diputados-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-11T12:20:00+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Denuncian al ministro Guillermo Shinno por presuntas infracciones a la Constitución tras la firma de la adenda Cálidda",
-    "url": "https://larepublica.pe/politica/2026/12/10/denuncian-al-ministro-guillermo-shinno-por-presuntas-infracciones-a-la-constitucion-tras-la-firma-de-la-adenda-calidda-hnews-408820",
-    "source": "La República",
-    "published": "2026-12-10T21:26:19+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "maritza-ivonne-canales-martinez": [
-   {
-    "title": "Midis confirma que el bono preventivo de S/200 se pagará entre Navidad y Año Nuevo",
-    "url": "https://elcomercio.pe/economia/peru/midis-confirma-que-el-bono-preventivo-de-s200-se-pagara-entre-navidad-y-ano-nuevo-fenomeno-el-nino-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-12T01:03:21+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Bono de S/ 200 por El Niño: Gobierno entregará ayuda económica entre Navidad y Año Nuevo",
-    "url": "https://gestion.pe/peru/bono-de-s-200-por-el-nino-gobierno-entregara-ayuda-economica-entre-navidad-y-ano-nuevo-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-11T21:16:26+00:00",
-    "matched_in": "summary"
-   }
-  ],
-  "luis-fernando-galarreta-velarde": [
-   {
-    "title": "PCM asegura que respeta la autonomía del INEI tras revelarse presiones por reducir cifras de homicidios",
-    "url": "https://larepublica.pe/politica/2026/12/09/pcm-asegura-que-respeta-la-autonomia-del-inei-tras-revelarse-presiones-por-reducir-cifras-de-homicidios-hnews-890469",
-    "source": "La República",
-    "published": "2026-12-10T10:16:06+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "juan-manuel-kosme-sheput-moore": [
-   {
-    "title": "Ministro de Trabajo: Los feriados pueden ser “un perjuicio” para personas que viven del día a día",
-    "url": "https://www.infobae.com/peru/2026/12/11/ministro-de-trabajo-los-feriados-pueden-ser-un-perjuicio-para-personas-que-viven-del-dia-a-dia/",
-    "source": "Infobae",
-    "published": "2026-12-11T18:50:35+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Ministro Juan Sheput: Gobierno presentará proyecto de ley para trasladar feriados a los lunes antes de que acabe el año",
-    "url": "https://rpp.pe/economia/economia/ministro-juan-sheput-gobierno-presentara-proyecto-de-ley-para-mover-feriados-a-lunes-antes-de-que-acabe-el-ano-noticia-1722155",
-    "source": "RPP",
-    "published": "2026-12-10T14:40:24-05:00",
-    "matched_in": "title"
    }
   ],
   "marco-antonio-vinelli-ruiz": [
@@ -234,7 +167,7 @@
     "title": "Lima en alerta por El Niño: 21 pasos a desnivel podrían inundarse por las lluvias",
     "url": "https://gestion.pe/peru/lima-en-alerta-por-el-nino-identifican-21-pasos-a-desnivel-que-podrian-inundarse-por-las-lluvias-noticia/",
     "source": "Gestión",
-    "published": "2026-12-12T04:09:33+00:00",
+    "published": "2026-12-12T13:58:50+00:00",
     "matched_in": "summary"
    },
    {
@@ -250,20 +183,24 @@
     "source": "Gestión",
     "published": "2026-12-12T01:58:10+00:00",
     "matched_in": "summary"
-   },
+   }
+  ],
+  "juan-manuel-kosme-sheput-moore": [
    {
-    "title": "Piura soportó su segunda lluvia más intensa en 50 años: ministro Vinelli advierte por el avance de las lluvias",
-    "url": "https://www.infobae.com/peru/2026/12/12/piura-soporto-su-segunda-lluvia-mas-intensa-en-50-anos-ministro-vinelli-advierte-por-el-avance-de-las-lluvias/",
-    "source": "Infobae",
-    "published": "2026-12-12T01:32:04+00:00",
+    "title": "Sheput: antes de que acabe el año el Gobierno presentará proyecto de ley para mover feriados a lunes",
+    "url": "https://gestion.pe/economia/juan-sheput-antes-de-que-acabe-el-ano-el-gobierno-presentara-proyecto-de-ley-para-mover-feriados-a-lunes-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-12T13:48:54+00:00",
     "matched_in": "title"
-   },
+   }
+  ],
+  "maritza-ivonne-canales-martinez": [
    {
-    "title": "Lluvias en Piura: Ministro Vinelli llegó a la región con maquinarias y motobombas para evacuar el agua que dejó zonas bajo dos metros de inundación",
-    "url": "https://www.infobae.com/peru/2026/12/11/lluvias-en-piura-ministro-vinelli-llego-a-la-region-con-maquinarias-y-motobombas-para-evacuar-el-agua-que-dejo-zonas-bajo-dos-metros-de-inundacion/",
-    "source": "Infobae",
-    "published": "2026-12-11T14:31:37+00:00",
-    "matched_in": "title"
+    "title": "Bono de S/ 200 por El Niño: Gobierno entregará ayuda económica entre Navidad y Año Nuevo",
+    "url": "https://gestion.pe/peru/bono-de-s-200-por-el-nino-gobierno-entregara-ayuda-economica-entre-navidad-y-ano-nuevo-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-11T21:16:26+00:00",
+    "matched_in": "summary"
    }
   ],
   "alberto-ismael-beingolea-delgado": [
