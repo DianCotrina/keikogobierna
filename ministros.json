@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T02:35:30+00:00",
+ "generated": "2026-12-13T19:44:39+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -9,6 +9,15 @@
   "Infobae"
  ],
  "ministers": {
+  "luis-williams-dyer-fernandez": [
+   {
+    "title": "Luis Dyer: “Se perdieron 1.300 camas UCI por falta de mantenimiento”",
+    "url": "https://elcomercio.pe/politica/luis-dyer-se-perdieron-1300-camas-uci-por-falta-de-mantenimiento-entrevista-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-13T14:35:00+00:00",
+    "matched_in": "title"
+   }
+  ],
   "alfonso-carlos-espa-y-garces-alvear": [
    {
     "title": "Galarreta aviva quiebre en la oposición y agredece a “facción de la izquierda” que no votó para censurar a Espa",
@@ -53,20 +62,6 @@
     "matched_in": "title"
    },
    {
-    "title": "Juntos por el Perú denuncia presuntos “pactos bajo la mesa” de sus propios diputados con el fujimorismo",
-    "url": "https://www.infobae.com/peru/2026/12/12/juntos-por-el-peru-denuncia-presuntos-pactos-bajo-la-mesa-de-sus-propios-diputados-con-el-fujimorismo/",
-    "source": "Infobae",
-    "published": "2026-12-12T14:54:22+00:00",
-    "matched_in": "summary"
-   },
-   {
-    "title": "Tras evitar la censura, canciller Carlos Espá viaja a Estados Unidos: Esta es su agenda de actividades",
-    "url": "https://www.infobae.com/peru/2026/12/12/tras-evitar-la-censura-canciller-carlos-espa-viaja-a-estados-unidos-esta-es-su-agenda-de-actividades/",
-    "source": "Infobae",
-    "published": "2026-12-12T12:46:19+00:00",
-    "matched_in": "title"
-   },
-   {
     "title": "Luis Galarreta saluda que la Cámara de Diputados no aprobara la censura contra el canciller Carlos Espá",
     "url": "https://elcomercio.pe/politica/luis-galarreta-saluda-que-la-camara-de-diputados-no-aprobara-la-censura-contra-el-canciller-carlos-espa-ultimas-noticia/",
     "source": "El Comercio",
@@ -92,34 +87,6 @@
     "url": "https://larepublica.pe/politica/2026/12/11/carlos-espa-se-salva-de-la-censura-diputados-lo-blindaron-con-xx-votos-hnews-704638",
     "source": "La República",
     "published": "2026-12-11T21:22:59+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Carlos Espá: Pleno de la Cámara de Diputados rechaza censura al canciller",
-    "url": "https://elcomercio.pe/politica/carlos-espa-en-vivo-camara-de-diputados-define-pedido-de-censura-al-canciller-debate-votacion-detalles-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-11T18:09:25+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Carlos Espá: Congreso rechaza moción de censura al canciller",
-    "url": "https://gestion.pe/peru/politica/carlos-espa-y-el-congreso-diputados-rechaza-mocion-de-censura-al-canciller-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-11T17:37:42+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Keiko Fujimori recibe cartas credenciales de nuevos embajadores de Ecuador, Costa Rica, Canadá y México",
-    "url": "https://elcomercio.pe/politica/actualidad/keiko-fujimori-recibe-cartas-credenciales-de-nuevos-embajadores-de-ecuador-costa-rica-canada-y-mexico-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-11T13:29:35+00:00",
-    "matched_in": "summary"
-   },
-   {
-    "title": "Censura de Carlos Espá: Cámara de Diputados suspende debate hasta mañana viernes 11 de diciembre",
-    "url": "https://larepublica.pe/politica/2026/12/10/censura-de-carlos-espa-en-vivo-camara-de-diputados-debate-mocion-por-fallas-en-misa-papal-y-politica-exterior-hnews-457569",
-    "source": "La República",
-    "published": "2026-12-11T02:55:24+00:00",
     "matched_in": "title"
    }
   ],
@@ -164,6 +131,13 @@
   ],
   "marco-antonio-vinelli-ruiz": [
    {
+    "title": "Piura soportó la segunda lluvia más intensa de los últimos 50 años, afirmó ministro Marco Vinelli",
+    "url": "https://rpp.pe/peru/actualidad/piura-soporto-la-segunda-lluvia-mas-intensa-de-los-ultimos-50-anos-afirma-ministro-marco-vinelli-noticia-1722563",
+    "source": "RPP",
+    "published": "2026-12-13T10:55:39-05:00",
+    "matched_in": "title"
+   },
+   {
     "title": "Lima en alerta por El Niño: 21 pasos a desnivel podrían inundarse por las lluvias",
     "url": "https://gestion.pe/peru/lima-en-alerta-por-el-nino-identifican-21-pasos-a-desnivel-que-podrian-inundarse-por-las-lluvias-noticia/",
     "source": "Gestión",
@@ -200,15 +174,6 @@
     "url": "https://gestion.pe/peru/bono-de-s-200-por-el-nino-gobierno-entregara-ayuda-economica-entre-navidad-y-ano-nuevo-noticia/",
     "source": "Gestión",
     "published": "2026-12-11T21:16:26+00:00",
-    "matched_in": "summary"
-   }
-  ],
-  "alberto-ismael-beingolea-delgado": [
-   {
-    "title": "Machu Picchu: se habilita comprar entradas con un año de anticipación, ¿adiós a la reventa?",
-    "url": "https://gestion.pe/economia/machu-picchu-habilita-compra-de-entradas-con-un-ano-de-anticipacion-adios-a-la-reventa-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-11T17:07:07+00:00",
     "matched_in": "summary"
    }
   ]
