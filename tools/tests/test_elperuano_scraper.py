@@ -1,6 +1,7 @@
 """Unit tests for the El Peruano scraper's deterministic stages (no network)."""
 
 import io
+from datetime import date, datetime, timezone
 import sys
 import unittest
 import urllib.error
@@ -868,3 +869,18 @@ class InlineTagWordSplitTest(unittest.TestCase):
         self.assertEqual(act["action"], "renuncia")
         self.assertEqual(act["person"], "Felipe César Meza Millán")
         self.assertEqual(act["portfolio"], "m-agrario")
+
+
+class EditionDateTest(unittest.TestCase):
+    """Times are the real start times of scheduled runs (cron 13:00 UTC, run late)."""
+
+    def test_on_time_run_reads_the_same_day(self):
+        self.assertEqual(er.edition_date(datetime(2026, 12, 2, 11, 37, tzinfo=timezone.utc)), date(2026, 12, 2))
+
+    def test_run_delayed_past_utc_midnight_still_reads_the_lima_day(self):
+        # 2026-12-14 04:10 UTC is 23:10 on the 13th in Lima; the 14th was not printed yet.
+        self.assertEqual(er.edition_date(datetime(2026, 12, 14, 4, 10, tzinfo=timezone.utc)), date(2026, 12, 13))
+
+    def test_day_turns_at_lima_midnight(self):
+        self.assertEqual(er.edition_date(datetime(2026, 12, 14, 4, 59, tzinfo=timezone.utc)), date(2026, 12, 13))
+        self.assertEqual(er.edition_date(datetime(2026, 12, 14, 5, 0, tzinfo=timezone.utc)), date(2026, 12, 14))
