@@ -20,6 +20,8 @@ import json
 import re
 import subprocess
 import sys
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -27,9 +29,40 @@ BASE = "https://busquedas.elperuano.pe"
 UA = {"User-Agent": "Mozilla/5.0 (keikogobierna review)"}
 
 
+# The ordinary edition lives under NL, the extraordinary one (urgency decrees,
+# emergencies, late laws) under EX. An op id belongs to exactly one of them.
+EDITIONS = ("NL", "EX")
+RETRIES = 4
+
+
 def get(url: str) -> bytes:
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as resp:
-        return resp.read()
+    """GET with retries: the site drops connections (SSL EOF) when asked quickly.
+
+    An HTTP status is an answer, not a dropped connection, so it is raised at once.
+    """
+    for attempt in range(RETRIES):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as resp:
+                return resp.read()
+        except urllib.error.HTTPError:
+            raise
+        except (urllib.error.URLError, ConnectionError, TimeoutError):
+            if attempt == RETRIES - 1:
+                raise
+            time.sleep(2 * (attempt + 1))
+    raise AssertionError("unreachable")
+
+
+def get_page(op: str) -> tuple[str, str]:
+    """The norma's page and its URL, from whichever edition holds the op."""
+    for edition in EDITIONS:
+        url = f"{BASE}/dispositivo/{edition}/{op}"
+        try:
+            return get(url).decode("utf-8", "ignore"), url
+        except urllib.error.HTTPError as error:
+            if error.code != 404 or edition == EDITIONS[-1]:
+                raise
+    raise AssertionError("unreachable")
 
 
 def page_field(raw: str, name: str) -> str | None:
@@ -46,14 +79,14 @@ def strip(raw: str) -> str:
 def fetch(op: str, out: Path) -> dict:
     target = out / op
     target.mkdir(parents=True, exist_ok=True)
-    raw = get(f"{BASE}/dispositivo/NL/{op}").decode("utf-8", "ignore")
+    raw, url = get_page(op)
     visor = re.search(r'id="visor-html"[^>]*>([\s\S]*?)</div>\s*</div>', raw)
     (target / "page.txt").write_text(strip(visor.group(1) if visor else raw))
 
     pdf_path = page_field(raw, "urlPDF")
     meta = {
         "op": op,
-        "url": f"{BASE}/dispositivo/NL/{op}",
+        "url": url,
         "pdf_url": f"{BASE}{pdf_path}" if pdf_path else None,
         "sumilla": page_field(raw, "sumilla"),
         "sector": page_field(raw, "sector"),
