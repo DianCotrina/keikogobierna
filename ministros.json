@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T19:44:39+00:00",
+ "generated": "2026-12-14T10:30:50+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -11,14 +11,42 @@
  "ministers": {
   "luis-williams-dyer-fernandez": [
    {
+    "title": "Ministro de Salud anuncia compra de un millón 400 mil nuevas vacunas contra el dengue",
+    "url": "https://rpp.pe/politica/gobierno/minsa-anuncia-compra-de-14-millones-de-vacunas-contra-el-dengue-noticia-1722688",
+    "source": "RPP",
+    "published": "2026-12-14T00:07:19-05:00",
+    "matched_in": "title"
+   },
+   {
     "title": "Luis Dyer: “Se perdieron 1.300 camas UCI por falta de mantenimiento”",
     "url": "https://elcomercio.pe/politica/luis-dyer-se-perdieron-1300-camas-uci-por-falta-de-mantenimiento-entrevista-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-13T14:35:00+00:00",
+    "published": "2026-12-14T00:24:01+00:00",
     "matched_in": "title"
    }
   ],
   "alfonso-carlos-espa-y-garces-alvear": [
+   {
+    "title": "Carlos, ya no brinques, una crónica de Fernando Vivas sobre el canciller Espá",
+    "url": "https://elcomercio.pe/politica/congreso/carlos-ya-no-brinques-una-cronica-de-fernando-vivas-sobre-el-canciller-espa-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-13T21:45:00+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Carlos Espá justifica sus TikToks porque no tiene tiempo para entrevistas y afirma que se moderará: “Debo ser más serio”",
+    "url": "https://www.infobae.com/peru/2026/12/13/carlos-espa-justifica-sus-tiktoks-porque-no-tiene-tiempo-para-entrevistas-y-afirma-que-se-moderara-debo-ser-mas-serio/",
+    "source": "Infobae",
+    "published": "2026-12-13T21:10:13+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Canciller Carlos Espá confirma que habló con López Aliaga y Ricardo Belmont antes de salvarse de la censura",
+    "url": "https://www.infobae.com/peru/2026/12/13/canciller-carlos-espa-confirma-que-hablo-con-rafael-lopez-aliaga-y-ricardo-belmont-antes-de-salvarse-de-la-censura/",
+    "source": "Infobae",
+    "published": "2026-12-13T20:52:32+00:00",
+    "matched_in": "title"
+   },
    {
     "title": "Galarreta aviva quiebre en la oposición y agredece a “facción de la izquierda” que no votó para censurar a Espa",
     "url": "https://larepublica.pe/politica/2026/12/12/galarreta-aviva-quiebre-en-la-oposicion-y-agredece-a-faccion-de-la-izquierda-que-no-voto-para-censurar-a-espa-hnews-593748",
@@ -41,13 +69,6 @@
     "matched_in": "title"
    },
    {
-    "title": "Carlos, ya no brinques, una crónica de Fernando Vivas sobre el canciller Espá",
-    "url": "https://elcomercio.pe/politica/congreso/carlos-ya-no-brinques-una-cronica-de-fernando-vivas-sobre-el-canciller-espa-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-12T17:05:00+00:00",
-    "matched_in": "title"
-   },
-   {
     "title": "Canciller Espá viajará a Miami para abordar cooperación de EE.UU. ante El Niño",
     "url": "https://gestion.pe/peru/politica/autorizan-viaje-de-canciller-espa-a-miami-para-abordar-cooperacion-de-eeuu-ante-el-nino-noticia/",
     "source": "Gestión",
@@ -60,43 +81,15 @@
     "source": "El Comercio",
     "published": "2026-12-12T15:54:17+00:00",
     "matched_in": "title"
-   },
-   {
-    "title": "Luis Galarreta saluda que la Cámara de Diputados no aprobara la censura contra el canciller Carlos Espá",
-    "url": "https://elcomercio.pe/politica/luis-galarreta-saluda-que-la-camara-de-diputados-no-aprobara-la-censura-contra-el-canciller-carlos-espa-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-12T00:32:03+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Ricardo Belmont señala que diputados de su bancada acordaron votar a favor de la censura contra Espá",
-    "url": "https://larepublica.pe/politica/2026/12/11/ricardo-belmont-senala-que-diputados-de-su-bancada-acordaron-votar-a-favor-de-la-censura-contra-carlos-espa-hnews-542509",
-    "source": "La República",
-    "published": "2026-12-12T00:17:02+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Congreso EN VIVO: Carlos Espá se salva de censura gracias a las ausencias de Juntos por el Perú y Obras",
-    "url": "https://larepublica.pe/politica/2026/12/11/congreso-en-vivo-camara-de-diputados-agenda-mocion-de-censura-contra-espa-e-interpelacion-a-shinno-hnews-388564",
-    "source": "La República",
-    "published": "2026-12-11T21:56:50+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Carlos Espá se salva de la censura gracias a la ausencia de diputados de JP y Obras",
-    "url": "https://larepublica.pe/politica/2026/12/11/carlos-espa-se-salva-de-la-censura-diputados-lo-blindaron-con-xx-votos-hnews-704638",
-    "source": "La República",
-    "published": "2026-12-11T21:22:59+00:00",
-    "matched_in": "title"
    }
   ],
   "luis-fernando-galarreta-velarde": [
    {
-    "title": "Luis Galarreta advierte posible uso de la fuerza para liberar vías bloqueadas por mineros: “Esperemos no llegar a esa situación”",
-    "url": "https://www.infobae.com/peru/2026/12/12/luis-galarreta-advierte-posible-uso-de-la-fuerza-para-liberar-vias-bloqueadas-por-mineros-esperemos-no-llegar-a-esa-situacion/",
-    "source": "Infobae",
-    "published": "2026-12-12T21:51:37+00:00",
-    "matched_in": "title"
+    "title": "Editorial de Gestión: Para nunca más volver",
+    "url": "https://gestion.pe/opinion/editorial/editorial-de-gestion-para-nunca-mas-volver-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-14T10:00:00+00:00",
+    "matched_in": "summary"
    },
    {
     "title": "Carlos Espá viajará a Miami por cooperación ante el FEN tras rechazarse su censura",
@@ -106,56 +99,12 @@
     "matched_in": "summary"
    }
   ],
-  "guillermo-shinno-huamani": [
-   {
-    "title": "Ministro de Energía y Minas espera que Senado apruebe ampliación a 12 meses del plazo de adecuación del Reinfo",
-    "url": "https://larepublica.pe/politica/2026/12/11/ministro-de-energia-y-minas-espera-que-senado-apruebe-ampliacion-a-12-meses-del-plazo-de-adecuacion-del-reinfo-hnews-420024",
-    "source": "La República",
-    "published": "2026-12-12T02:08:07+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Proyecto “7 regiones”: ministro Shinno responde sobre adenda ante el Congreso, ¿qué dijo?",
-    "url": "https://gestion.pe/economia/proyecto-7-regiones-de-calidda-ministro-guillermo-shinno-responde-sobre-adenda-ante-el-congreso-en-interpelacion-que-dijo-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-11T23:13:39+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Congreso EN VIVO: Carlos Espá se salva de censura gracias a las ausencias de Juntos por el Perú y Obras",
-    "url": "https://larepublica.pe/politica/2026/12/11/congreso-en-vivo-camara-de-diputados-agenda-mocion-de-censura-contra-espa-e-interpelacion-a-shinno-hnews-388564",
-    "source": "La República",
-    "published": "2026-12-11T21:56:50+00:00",
-    "matched_in": "summary"
-   }
-  ],
   "marco-antonio-vinelli-ruiz": [
-   {
-    "title": "Piura soportó la segunda lluvia más intensa de los últimos 50 años, afirmó ministro Marco Vinelli",
-    "url": "https://rpp.pe/peru/actualidad/piura-soporto-la-segunda-lluvia-mas-intensa-de-los-ultimos-50-anos-afirma-ministro-marco-vinelli-noticia-1722563",
-    "source": "RPP",
-    "published": "2026-12-13T10:55:39-05:00",
-    "matched_in": "title"
-   },
    {
     "title": "Lima en alerta por El Niño: 21 pasos a desnivel podrían inundarse por las lluvias",
     "url": "https://gestion.pe/peru/lima-en-alerta-por-el-nino-identifican-21-pasos-a-desnivel-que-podrian-inundarse-por-las-lluvias-noticia/",
     "source": "Gestión",
     "published": "2026-12-12T13:58:50+00:00",
-    "matched_in": "summary"
-   },
-   {
-    "title": "Tumbes acumula lluvias equivalentes al 90% de todo el Fenómeno El Niño de 2017",
-    "url": "https://gestion.pe/peru/tumbes-acumula-lluvias-equivalentes-al-90-de-todo-el-fenomeno-el-nino-de-2017-anuncio-vinelli-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-12T02:22:59+00:00",
-    "matched_in": "summary"
-   },
-   {
-    "title": "Gobierno estima entregar bonos a damnificados por El Niño desde el 21 de diciembre",
-    "url": "https://gestion.pe/economia/gobierno-estima-entregar-bonos-a-damnificados-por-el-nino-desde-el-21-de-diciembre-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-12T01:58:10+00:00",
     "matched_in": "summary"
    }
   ],
@@ -166,15 +115,6 @@
     "source": "Gestión",
     "published": "2026-12-12T13:48:54+00:00",
     "matched_in": "title"
-   }
-  ],
-  "maritza-ivonne-canales-martinez": [
-   {
-    "title": "Bono de S/ 200 por El Niño: Gobierno entregará ayuda económica entre Navidad y Año Nuevo",
-    "url": "https://gestion.pe/peru/bono-de-s-200-por-el-nino-gobierno-entregara-ayuda-economica-entre-navidad-y-ano-nuevo-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-11T21:16:26+00:00",
-    "matched_in": "summary"
    }
   ]
  }
