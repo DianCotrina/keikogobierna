@@ -30,7 +30,7 @@ import json
 import os
 import re
 import sys
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from tools.scrapers.common.elperuano_client import fetch_normas, norma_text
@@ -508,9 +508,23 @@ def run(target: date, dry_run: bool, archive_dir: str | None) -> int:
     return 0
 
 
+# Peru keeps UTC-5 all year (no daylight saving).
+LIMA = timezone(timedelta(hours=-5))
+
+
+def edition_date(now: datetime) -> date:
+    """The El Peruano edition to read at `now`: the calendar day in Lima.
+
+    The scheduled run is often hours late. Taking the UTC day made any run that
+    slipped past 00:00 UTC ask for an edition that was not printed yet: from
+    2026-12-10 to 2026-12-14 every run archived 0 normas and filed nothing.
+    """
+    return now.astimezone(LIMA).date()
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--date", help="YYYY-MM-DD (default: today, UTC)")
+    parser.add_argument("--date", help="YYYY-MM-DD (default: today in Lima)")
     parser.add_argument("--dry-run", action="store_true", help="print records/matches without writing issues")
     parser.add_argument("--archive-dir", help="write the day's records as <dir>/<date>.jsonl")
     args = parser.parse_args()
@@ -518,7 +532,7 @@ def main() -> int:
     if args.date:
         target = datetime.strptime(args.date, "%Y-%m-%d").date()
     else:
-        target = datetime.now(timezone.utc).date()
+        target = edition_date(datetime.now(timezone.utc))
 
     return run(target, args.dry_run, args.archive_dir)
 

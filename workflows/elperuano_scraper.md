@@ -8,7 +8,7 @@ El Peruano is the primary-source, high-precision stream feeding the `evidencia-c
 
 ## How it works
 
-1. `.github/workflows/elperuano-scraper.yml` runs daily (13:00 UTC ≈ 08:00 Lima) or on manual dispatch.
+1. `.github/workflows/elperuano-scraper.yml` runs daily (13:00 UTC ≈ 08:00 Lima) or on manual dispatch. With no `--date` it reads **today's edition in Lima (UTC-5)**, not the UTC day: GitHub starts scheduled runs hours late, and a run that slipped past 00:00 UTC used to ask for an edition not printed yet (2026-12-10 to 12-14 archived 0 normas and filed nothing; backfilled by dispatching each date). If the queue is empty for more than two days, check the `N normas` line in the run log and the record counts on `normas-archive` before trusting it.
 2. `tools/scrapers/elperuano_scraper.py` runs three stages:
    - **Fetch** — GET the public search page `https://busquedas.elperuano.pe/?fechaIni&fechaFin&tipoPublicacion=<NL|BO|PC|EX>&ci=ONLY&start`, paginated 20 cards/page across the day's four editions. Each server-rendered result card is parsed into `{tipo, numero, sector, sumilla, url, op, …}` (`url` is the norma's `/dispositivo/<tipoPub>/<op>` page).
    - **Match against plan commitments** — each norma's `numero + tipo + sumilla` is matched by the shared `tools/scrapers/common/matcher.py` against `commitment_index.json`, a distinctive-**bigram** index built from all 764 plan commitments (see below). A norma matches a commitment when it contains one of that commitment's distinctive bigrams. A day with zero matches ends the run.
