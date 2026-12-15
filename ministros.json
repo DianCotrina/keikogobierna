@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T10:30:50+00:00",
+ "generated": "2026-12-15T08:20:29+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -9,12 +9,51 @@
   "Infobae"
  ],
  "ministers": {
+  "marco-antonio-vinelli-ruiz": [
+   {
+    "title": "Gobierno advierte que Lima es la ciudad que corre mayor riesgo ante el fenómeno de El Niño",
+    "url": "https://elcomercio.pe/politica/gobierno-advierte-que-lima-es-la-ciudad-que-corre-mayor-riesgo-ante-el-fenomeno-de-el-nino-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-15T05:01:00+00:00",
+    "matched_in": "summary"
+   }
+  ],
+  "juan-carlos-requejo-aleman": [
+   {
+    "title": "Gobierno entregará bono de S/1.500 a pescadores desde este martes: ¿qué otras acciones se preparan frente a El Niño?",
+    "url": "https://elcomercio.pe/politica/gobierno/gobierno-entregara-bono-de-s1500-a-pescadores-desde-este-martes-que-otras-acciones-se-preparan-frente-a-el-nino-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-15T00:58:42+00:00",
+    "matched_in": "summary"
+   }
+  ],
   "luis-williams-dyer-fernandez": [
    {
-    "title": "Ministro de Salud anuncia compra de un millón 400 mil nuevas vacunas contra el dengue",
-    "url": "https://rpp.pe/politica/gobierno/minsa-anuncia-compra-de-14-millones-de-vacunas-contra-el-dengue-noticia-1722688",
-    "source": "RPP",
-    "published": "2026-12-14T00:07:19-05:00",
+    "title": "Dengue: Perú anuncia compra de 1,4 mllns. de vacunas, pero solo 18 mil personas han completado su inmunización",
+    "url": "https://elcomercio.pe/peru/dengue-peru-anuncia-compra-de-14-mllns-de-vacunas-pero-solo-18-mil-personas-han-completado-su-inmunizacion-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-15T02:15:00+00:00",
+    "matched_in": "summary"
+   },
+   {
+    "title": "Ministro Luis Dyer anuncia gestiones para adelantar llegada de vacunas contra el dengue",
+    "url": "https://elcomercio.pe/politica/ministro-luis-dyer-anuncia-gestiones-para-adelantar-llegada-de-vacunas-contra-el-dengue-a-diciembre-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-14T22:17:52+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Minsa advierte que Lima tendrá una nueva ola de dengue en enero y amplía los distritos con vacunación gratuita",
+    "url": "https://www.infobae.com/peru/2026/12/14/minsa-advierte-que-lima-tendra-una-nueva-ola-de-dengue-en-enero-y-amplia-los-distritos-con-vacunacion-gratuita/",
+    "source": "Infobae",
+    "published": "2026-12-14T15:51:48+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Minsa afirma que emergencia sanitaria busca reforzar la preparación del norte y Lima frente al dengue para los próximos meses",
+    "url": "https://www.infobae.com/peru/2026/12/14/minsa-anuncia-que-emergencia-sanitaria-busca-reforzar-la-preparacion-del-norte-y-lima-frente-al-dengue-para-los-proximos-meses/",
+    "source": "Infobae",
+    "published": "2026-12-14T14:50:03+00:00",
     "matched_in": "title"
    },
    {
@@ -25,96 +64,54 @@
     "matched_in": "title"
    }
   ],
+  "guillermo-shinno-huamani": [
+   {
+    "title": "Ministro Shinno sobre formalización minera con Ley MAPE: “Vamos a simplificar muchos de los requisitos”",
+    "url": "https://elcomercio.pe/politica/gobierno/ministro-guillermo-shinno-sobre-formalizacion-minera-con-ley-mape-vamos-a-simplificar-muchos-de-los-requisitos-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-14T17:11:15+00:00",
+    "matched_in": "title"
+   }
+  ],
   "alfonso-carlos-espa-y-garces-alvear": [
+   {
+    "title": "Diputada Pilar Sulca permanece en UCI tras ser internada de emergencia por neumonía",
+    "url": "https://larepublica.pe/politica/2026/12/14/diputada-pilar-sulca-permanece-en-uci-tras-ser-internada-de-emergencia-por-neumonia-hnews-1215550",
+    "source": "La República",
+    "published": "2026-12-14T23:51:44+00:00",
+    "matched_in": "summary"
+   },
+   {
+    "title": "Gobierno de Keiko Fujimori tiene mayor control de la Cámara de Diputados",
+    "url": "https://larepublica.pe/politica/2026/12/14/gobierno-de-keiko-fujimori-tiene-mayor-control-de-la-camara-de-diputados-hnews-780654",
+    "source": "La República",
+    "published": "2026-12-14T21:57:19+00:00",
+    "matched_in": "summary"
+   },
    {
     "title": "Carlos, ya no brinques, una crónica de Fernando Vivas sobre el canciller Espá",
     "url": "https://elcomercio.pe/politica/congreso/carlos-ya-no-brinques-una-cronica-de-fernando-vivas-sobre-el-canciller-espa-noticia/",
     "source": "El Comercio",
     "published": "2026-12-13T21:45:00+00:00",
     "matched_in": "title"
-   },
+   }
+  ],
+  "vladimiro-huaroc-portocarrero": [
    {
-    "title": "Carlos Espá justifica sus TikToks porque no tiene tiempo para entrevistas y afirma que se moderará: “Debo ser más serio”",
-    "url": "https://www.infobae.com/peru/2026/12/13/carlos-espa-justifica-sus-tiktoks-porque-no-tiene-tiempo-para-entrevistas-y-afirma-que-se-moderara-debo-ser-mas-serio/",
-    "source": "Infobae",
-    "published": "2026-12-13T21:10:13+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Canciller Carlos Espá confirma que habló con López Aliaga y Ricardo Belmont antes de salvarse de la censura",
-    "url": "https://www.infobae.com/peru/2026/12/13/canciller-carlos-espa-confirma-que-hablo-con-rafael-lopez-aliaga-y-ricardo-belmont-antes-de-salvarse-de-la-censura/",
-    "source": "Infobae",
-    "published": "2026-12-13T20:52:32+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Galarreta aviva quiebre en la oposición y agredece a “facción de la izquierda” que no votó para censurar a Espa",
-    "url": "https://larepublica.pe/politica/2026/12/12/galarreta-aviva-quiebre-en-la-oposicion-y-agredece-a-faccion-de-la-izquierda-que-no-voto-para-censurar-a-espa-hnews-593748",
-    "source": "La República",
-    "published": "2026-12-13T00:11:32+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Juntos por el Perú cuestiona ausencia de sus diputados en la votación de la censura contra el canciller Carlos Espá",
-    "url": "https://elcomercio.pe/politica/congreso/juntos-por-el-peru-cuestiona-ausencia-de-sus-diputados-en-la-votacion-de-la-censura-contra-el-canciller-carlos-espa-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-12T18:23:36+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Carlos Espá: Gobierno autoriza viaje del canciller a Estados Unidos luego de superar moción de censura en Diputados",
-    "url": "https://elcomercio.pe/politica/actualidad/carlos-espa-gobierno-autoriza-viaje-del-canciller-a-estados-unidos-luego-de-superar-mocion-de-censura-en-diputados-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-12T17:23:16+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Canciller Espá viajará a Miami para abordar cooperación de EE.UU. ante El Niño",
-    "url": "https://gestion.pe/peru/politica/autorizan-viaje-de-canciller-espa-a-miami-para-abordar-cooperacion-de-eeuu-ante-el-nino-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-12T16:02:17+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Votos y ausencias de JP, AN y Obras evitan la censura del canciller Espá: ¿quiénes faltaron a la sesión?",
-    "url": "https://elcomercio.pe/politica/votos-y-ausencias-de-jp-an-y-obras-evitan-la-censura-del-canciller-espa-quienes-faltaron-a-la-sesion-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-12T15:54:17+00:00",
+    "title": "Ministro del Ambiente exhorta a alcaldes salientes a no abandonar el recojo de basura en pleno fenómeno El Niño",
+    "url": "https://rpp.pe/politica/gobierno/minam-exhorta-a-alcaldes-a-no-abandonar-recojo-de-basura-por-fin-de-ano-noticia-1722770",
+    "source": "RPP",
+    "published": "2026-12-14T15:52:06-05:00",
     "matched_in": "title"
    }
   ],
-  "luis-fernando-galarreta-velarde": [
+  "rogers-martin-valencia-espinoza": [
    {
-    "title": "Editorial de Gestión: Para nunca más volver",
-    "url": "https://gestion.pe/opinion/editorial/editorial-de-gestion-para-nunca-mas-volver-noticia/",
+    "title": "El Niño: Gobierno contempla transporte marítimo de cabotaje ante posibles bloqueos de vías",
+    "url": "https://gestion.pe/peru/gobierno-contempla-transporte-maritimo-de-cabotaje-ante-posibles-bloqueos-de-vias-por-el-nino-noticia/",
     "source": "Gestión",
-    "published": "2026-12-14T10:00:00+00:00",
+    "published": "2026-12-15T02:59:43+00:00",
     "matched_in": "summary"
-   },
-   {
-    "title": "Carlos Espá viajará a Miami por cooperación ante el FEN tras rechazarse su censura",
-    "url": "https://larepublica.pe/politica/2026/12/12/carlos-espa-viajara-a-miami-por-cooperacion-ante-el-fen-tras-rechazarse-su-censura-hnews-453264",
-    "source": "La República",
-    "published": "2026-12-12T17:02:51+00:00",
-    "matched_in": "summary"
-   }
-  ],
-  "marco-antonio-vinelli-ruiz": [
-   {
-    "title": "Lima en alerta por El Niño: 21 pasos a desnivel podrían inundarse por las lluvias",
-    "url": "https://gestion.pe/peru/lima-en-alerta-por-el-nino-identifican-21-pasos-a-desnivel-que-podrian-inundarse-por-las-lluvias-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-12T13:58:50+00:00",
-    "matched_in": "summary"
-   }
-  ],
-  "juan-manuel-kosme-sheput-moore": [
-   {
-    "title": "Sheput: antes de que acabe el año el Gobierno presentará proyecto de ley para mover feriados a lunes",
-    "url": "https://gestion.pe/economia/juan-sheput-antes-de-que-acabe-el-ano-el-gobierno-presentara-proyecto-de-ley-para-mover-feriados-a-lunes-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-12T13:48:54+00:00",
-    "matched_in": "title"
    }
   ]
  }
