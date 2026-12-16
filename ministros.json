@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T15:53:01+00:00",
+ "generated": "2026-12-16T23:20:20+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -11,10 +11,24 @@
  "ministers": {
   "marco-antonio-vinelli-ruiz": [
    {
+    "title": "“No perdamos esa fe”: Ministro Marco Vinelli advierte que vienen “100 días complicados” por lluvias intensas en el país",
+    "url": "https://www.infobae.com/peru/2026/12/16/no-perdamos-fe-ministro-marco-vinelli-advierte-que-vienen-100-dias-complicados-por-lluvias-intensas-en-el-pais/",
+    "source": "Infobae",
+    "published": "2026-12-16T20:39:12+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Ministro Vinelli advierte que se vienen 100 días complicados por lluvias en el país",
+    "url": "https://gestion.pe/peru/politica/ministro-vinelli-advierte-que-se-vienen-100-dias-complicados-por-lluvias-en-el-pais-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-16T20:37:00+00:00",
+    "matched_in": "title"
+   },
+   {
     "title": "Gobierno advierte que Lima es la ciudad que corre mayor riesgo ante el fenómeno de El Niño",
     "url": "https://elcomercio.pe/politica/gobierno-advierte-que-lima-es-la-ciudad-que-corre-mayor-riesgo-ante-el-fenomeno-de-el-nino-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-15T23:11:00+00:00",
+    "published": "2026-12-16T17:25:00+00:00",
     "matched_in": "summary"
    }
   ],
@@ -29,13 +43,6 @@
   ],
   "luis-williams-dyer-fernandez": [
    {
-    "title": "Insecticidas para fumigación de hogares son eficaces, afirma el Minsa",
-    "url": "https://gestion.pe/peru/insecticidas-para-fumigacion-de-hogares-son-eficaces-segun-el-minsa-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-16T01:15:00+00:00",
-    "matched_in": "title"
-   },
-   {
     "title": "Ministro Luis Dyer anuncia gestiones para adelantar llegada de vacunas contra el dengue",
     "url": "https://elcomercio.pe/politica/ministro-luis-dyer-anuncia-gestiones-para-adelantar-llegada-de-vacunas-contra-el-dengue-a-diciembre-noticia/",
     "source": "El Comercio",
@@ -43,25 +50,14 @@
     "matched_in": "title"
    }
   ],
-  "guillermo-shinno-huamani": [
-   {
-    "title": "Ministro Shinno sobre formalización minera con Ley MAPE: “Vamos a simplificar muchos de los requisitos”",
-    "url": "https://elcomercio.pe/politica/gobierno/ministro-guillermo-shinno-sobre-formalizacion-minera-con-ley-mape-vamos-a-simplificar-muchos-de-los-requisitos-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-14T17:11:15+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "jose-antonio-chang-escobedo": [
-   {
-    "title": "Keiko Fujimori presenta norma técnica para regular el Año Escolar 2027 a nivel nacional",
-    "url": "https://elcomercio.pe/lima/sucesos/keiko-fujimori-presenta-norma-tecnica-para-regular-el-ano-escolar-2027-a-nivel-nacional-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-16T15:24:25+00:00",
-    "matched_in": "summary"
-   }
-  ],
   "alfonso-carlos-espa-y-garces-alvear": [
+   {
+    "title": "Presidente de Corea del Sur llegó este miércoles al Perú: ¿cuál es su agenda?",
+    "url": "https://rpp.pe/peru/actualidad/lee-jae-myung-presidente-de-corea-del-sur-llego-este-miercoles-al-peru-cual-es-su-agenda-oficial-noticia-1723108",
+    "source": "RPP",
+    "published": "2026-12-16T16:42:31-05:00",
+    "matched_in": "summary"
+   },
    {
     "title": "Carlos Espá tras rechazo de censura en su contra: “Me ha fortalecido espiritualmente más que políticamente”",
     "url": "https://larepublica.pe/politica/2026/12/15/carlos-espa-tras-rechazo-de-censura-en-su-contra-me-ha-fortalecido-espiritualmente-mas-que-politicamente-hnews-1239540",
@@ -74,13 +70,6 @@
     "url": "https://larepublica.pe/politica/2026/12/12/galarreta-aviva-quiebre-en-la-oposicion-y-agredece-a-faccion-de-la-izquierda-que-no-voto-para-censurar-a-espa-hnews-593748",
     "source": "La República",
     "published": "2026-12-16T00:54:29+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Canciller Carlos Espa asegura que su estrategia comunicacional será “más seria”",
-    "url": "https://gestion.pe/peru/politica/canciller-carlos-espa-asegura-que-su-estrategia-comunicacional-sera-mas-seria-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-16T00:45:00+00:00",
     "matched_in": "title"
    },
    {
@@ -99,13 +88,6 @@
    }
   ],
   "juan-manuel-kosme-sheput-moore": [
-   {
-    "title": "Juan Sheput: Pedro Castillo no es una moneda de cambio para evitar censura de Carlos Espá",
-    "url": "https://gestion.pe/peru/politica/ministro-juan-sheput-pedro-castillo-no-es-una-moneda-de-cambio-para-evitar-censura-del-canciller-carlos-espa-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-15T18:10:00+00:00",
-    "matched_in": "title"
-   },
    {
     "title": "Juan Sheput descarta negociaciones con Juntos por el Perú: \"Ni Carlos Espá ni Pedro Castillo son monedas de cambio políticas\"",
     "url": "https://larepublica.pe/politica/2026/12/15/juan-sheput-descarta-negociaciones-con-juntos-por-el-peru-ni-carlos-espa-ni-pedro-castillo-son-monedas-de-cambio-politicas-hnews-841410",
