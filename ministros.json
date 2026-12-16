@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T04:57:12+00:00",
+ "generated": "2026-12-16T15:53:01+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -52,37 +52,23 @@
     "matched_in": "title"
    }
   ],
-  "juan-manuel-kosme-sheput-moore": [
+  "jose-antonio-chang-escobedo": [
    {
-    "title": "Juan Sheput, ministro de Trabajo, sobre la suspensión perfecta de labores: “No hay ninguna solicitud”",
-    "url": "https://elcomercio.pe/economia/peru/juan-sheput-ministro-de-trabajo-sobre-la-suspension-perfecta-de-labores-no-hay-ninguna-solicitud-l-ultimas-noticia/",
+    "title": "Keiko Fujimori presenta norma técnica para regular el Año Escolar 2027 a nivel nacional",
+    "url": "https://elcomercio.pe/lima/sucesos/keiko-fujimori-presenta-norma-tecnica-para-regular-el-ano-escolar-2027-a-nivel-nacional-ultimas-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-15T19:56:05+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Juan Sheput: Pedro Castillo no es una moneda de cambio para evitar censura de Carlos Espá",
-    "url": "https://gestion.pe/peru/politica/ministro-juan-sheput-pedro-castillo-no-es-una-moneda-de-cambio-para-evitar-censura-del-canciller-carlos-espa-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-15T18:10:00+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Juan Sheput descarta negociaciones con Juntos por el Perú: \"Ni Carlos Espá ni Pedro Castillo son monedas de cambio políticas\"",
-    "url": "https://larepublica.pe/politica/2026/12/15/juan-sheput-descarta-negociaciones-con-juntos-por-el-peru-ni-carlos-espa-ni-pedro-castillo-son-monedas-de-cambio-politicas-hnews-841410",
-    "source": "La República",
-    "published": "2026-12-15T17:24:48+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "MTPE sobre suspensión perfecta de labores: “No hay ninguna solicitud”",
-    "url": "https://gestion.pe/economia/mtpe-sobre-suspension-perfecta-de-labores-no-hay-ninguna-solicitud-dice-juan-sheput-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-15T15:00:22+00:00",
-    "matched_in": "title"
+    "published": "2026-12-16T15:24:25+00:00",
+    "matched_in": "summary"
    }
   ],
   "alfonso-carlos-espa-y-garces-alvear": [
+   {
+    "title": "Carlos Espá tras rechazo de censura en su contra: “Me ha fortalecido espiritualmente más que políticamente”",
+    "url": "https://larepublica.pe/politica/2026/12/15/carlos-espa-tras-rechazo-de-censura-en-su-contra-me-ha-fortalecido-espiritualmente-mas-que-politicamente-hnews-1239540",
+    "source": "La República",
+    "published": "2026-12-16T10:18:52+00:00",
+    "matched_in": "title"
+   },
    {
     "title": "Galarreta aviva quiebre en la oposición y agradece a “facción de la izquierda” que no votó para censurar a Espá",
     "url": "https://larepublica.pe/politica/2026/12/12/galarreta-aviva-quiebre-en-la-oposicion-y-agredece-a-faccion-de-la-izquierda-que-no-voto-para-censurar-a-espa-hnews-593748",
@@ -105,20 +91,6 @@
     "matched_in": "summary"
    },
    {
-    "title": "Carlos Espá tras rechazo de censura en su contra: “Me ha fortalecido espiritualmente más que políticamente”",
-    "url": "https://larepublica.pe/politica/2026/12/15/carlos-espa-tras-rechazo-de-censura-en-su-contra-me-ha-fortalecido-espiritualmente-mas-que-politicamente-hnews-1239540",
-    "source": "La República",
-    "published": "2026-12-15T23:18:33+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Canciller Carlos Espá sobre el rechazo a su censura y su permanencia en Torre Tagle: \"Me ha fortalecido espiritualmente\"",
-    "url": "https://www.infobae.com/peru/2026/12/15/canciller-carlos-espa-sobre-el-rechazo-a-su-censura-y-su-permanencia-en-torre-tagle-me-ha-fortalecido-espiritualmente/",
-    "source": "Infobae",
-    "published": "2026-12-15T20:28:51+00:00",
-    "matched_in": "title"
-   },
-   {
     "title": "Diputada Pilar Sulca permanece en UCI tras ser internada de emergencia por neumonía",
     "url": "https://larepublica.pe/politica/2026/12/14/diputada-pilar-sulca-permanece-en-uci-tras-ser-internada-de-emergencia-por-neumonia-hnews-1215550",
     "source": "La República",
@@ -126,12 +98,19 @@
     "matched_in": "summary"
    }
   ],
-  "alberto-ismael-beingolea-delgado": [
+  "juan-manuel-kosme-sheput-moore": [
    {
-    "title": "Ministro de Cultura niega que Caral esté lotizada y respalda a Ruth Shady ante versiones sobre venta de terrenos",
-    "url": "https://www.infobae.com/peru/2026/12/15/ministro-de-cultura-niega-que-caral-este-lotizada-y-respalda-a-ruth-shady-ante-versiones-sobre-venta-de-terrenos/",
-    "source": "Infobae",
-    "published": "2026-12-15T22:00:08+00:00",
+    "title": "Juan Sheput: Pedro Castillo no es una moneda de cambio para evitar censura de Carlos Espá",
+    "url": "https://gestion.pe/peru/politica/ministro-juan-sheput-pedro-castillo-no-es-una-moneda-de-cambio-para-evitar-censura-del-canciller-carlos-espa-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-15T18:10:00+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Juan Sheput descarta negociaciones con Juntos por el Perú: \"Ni Carlos Espá ni Pedro Castillo son monedas de cambio políticas\"",
+    "url": "https://larepublica.pe/politica/2026/12/15/juan-sheput-descarta-negociaciones-con-juntos-por-el-peru-ni-carlos-espa-ni-pedro-castillo-son-monedas-de-cambio-politicas-hnews-841410",
+    "source": "La República",
+    "published": "2026-12-15T17:24:48+00:00",
     "matched_in": "title"
    }
   ]
