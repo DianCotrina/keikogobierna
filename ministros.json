@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T08:20:29+00:00",
+ "generated": "2026-12-16T04:57:12+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -14,7 +14,7 @@
     "title": "Gobierno advierte que Lima es la ciudad que corre mayor riesgo ante el fenómeno de El Niño",
     "url": "https://elcomercio.pe/politica/gobierno-advierte-que-lima-es-la-ciudad-que-corre-mayor-riesgo-ante-el-fenomeno-de-el-nino-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-15T05:01:00+00:00",
+    "published": "2026-12-15T23:11:00+00:00",
     "matched_in": "summary"
    }
   ],
@@ -23,44 +23,23 @@
     "title": "Gobierno entregará bono de S/1.500 a pescadores desde este martes: ¿qué otras acciones se preparan frente a El Niño?",
     "url": "https://elcomercio.pe/politica/gobierno/gobierno-entregara-bono-de-s1500-a-pescadores-desde-este-martes-que-otras-acciones-se-preparan-frente-a-el-nino-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-15T00:58:42+00:00",
+    "published": "2026-12-15T16:53:34+00:00",
     "matched_in": "summary"
    }
   ],
   "luis-williams-dyer-fernandez": [
    {
-    "title": "Dengue: Perú anuncia compra de 1,4 mllns. de vacunas, pero solo 18 mil personas han completado su inmunización",
-    "url": "https://elcomercio.pe/peru/dengue-peru-anuncia-compra-de-14-mllns-de-vacunas-pero-solo-18-mil-personas-han-completado-su-inmunizacion-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-15T02:15:00+00:00",
-    "matched_in": "summary"
+    "title": "Insecticidas para fumigación de hogares son eficaces, afirma el Minsa",
+    "url": "https://gestion.pe/peru/insecticidas-para-fumigacion-de-hogares-son-eficaces-segun-el-minsa-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-16T01:15:00+00:00",
+    "matched_in": "title"
    },
    {
     "title": "Ministro Luis Dyer anuncia gestiones para adelantar llegada de vacunas contra el dengue",
     "url": "https://elcomercio.pe/politica/ministro-luis-dyer-anuncia-gestiones-para-adelantar-llegada-de-vacunas-contra-el-dengue-a-diciembre-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-14T22:17:52+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Minsa advierte que Lima tendrá una nueva ola de dengue en enero y amplía los distritos con vacunación gratuita",
-    "url": "https://www.infobae.com/peru/2026/12/14/minsa-advierte-que-lima-tendra-una-nueva-ola-de-dengue-en-enero-y-amplia-los-distritos-con-vacunacion-gratuita/",
-    "source": "Infobae",
-    "published": "2026-12-14T15:51:48+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Minsa afirma que emergencia sanitaria busca reforzar la preparación del norte y Lima frente al dengue para los próximos meses",
-    "url": "https://www.infobae.com/peru/2026/12/14/minsa-anuncia-que-emergencia-sanitaria-busca-reforzar-la-preparacion-del-norte-y-lima-frente-al-dengue-para-los-proximos-meses/",
-    "source": "Infobae",
-    "published": "2026-12-14T14:50:03+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Luis Dyer: “Se perdieron 1.300 camas UCI por falta de mantenimiento”",
-    "url": "https://elcomercio.pe/politica/luis-dyer-se-perdieron-1300-camas-uci-por-falta-de-mantenimiento-entrevista-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-14T00:24:01+00:00",
+    "published": "2026-12-15T15:25:01+00:00",
     "matched_in": "title"
    }
   ],
@@ -73,45 +52,87 @@
     "matched_in": "title"
    }
   ],
+  "juan-manuel-kosme-sheput-moore": [
+   {
+    "title": "Juan Sheput, ministro de Trabajo, sobre la suspensión perfecta de labores: “No hay ninguna solicitud”",
+    "url": "https://elcomercio.pe/economia/peru/juan-sheput-ministro-de-trabajo-sobre-la-suspension-perfecta-de-labores-no-hay-ninguna-solicitud-l-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-15T19:56:05+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Juan Sheput: Pedro Castillo no es una moneda de cambio para evitar censura de Carlos Espá",
+    "url": "https://gestion.pe/peru/politica/ministro-juan-sheput-pedro-castillo-no-es-una-moneda-de-cambio-para-evitar-censura-del-canciller-carlos-espa-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-15T18:10:00+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Juan Sheput descarta negociaciones con Juntos por el Perú: \"Ni Carlos Espá ni Pedro Castillo son monedas de cambio políticas\"",
+    "url": "https://larepublica.pe/politica/2026/12/15/juan-sheput-descarta-negociaciones-con-juntos-por-el-peru-ni-carlos-espa-ni-pedro-castillo-son-monedas-de-cambio-politicas-hnews-841410",
+    "source": "La República",
+    "published": "2026-12-15T17:24:48+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "MTPE sobre suspensión perfecta de labores: “No hay ninguna solicitud”",
+    "url": "https://gestion.pe/economia/mtpe-sobre-suspension-perfecta-de-labores-no-hay-ninguna-solicitud-dice-juan-sheput-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-15T15:00:22+00:00",
+    "matched_in": "title"
+   }
+  ],
   "alfonso-carlos-espa-y-garces-alvear": [
+   {
+    "title": "Galarreta aviva quiebre en la oposición y agradece a “facción de la izquierda” que no votó para censurar a Espá",
+    "url": "https://larepublica.pe/politica/2026/12/12/galarreta-aviva-quiebre-en-la-oposicion-y-agredece-a-faccion-de-la-izquierda-que-no-voto-para-censurar-a-espa-hnews-593748",
+    "source": "La República",
+    "published": "2026-12-16T00:54:29+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Canciller Carlos Espa asegura que su estrategia comunicacional será “más seria”",
+    "url": "https://gestion.pe/peru/politica/canciller-carlos-espa-asegura-que-su-estrategia-comunicacional-sera-mas-seria-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-16T00:45:00+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Gobierno de Keiko Fujimori tiene mayor control de la Cámara de Diputados",
+    "url": "https://larepublica.pe/politica/2026/12/14/gobierno-de-keiko-fujimori-tiene-mayor-control-de-la-camara-de-diputados-hnews-780654",
+    "source": "La República",
+    "published": "2026-12-15T23:24:37+00:00",
+    "matched_in": "summary"
+   },
+   {
+    "title": "Carlos Espá tras rechazo de censura en su contra: “Me ha fortalecido espiritualmente más que políticamente”",
+    "url": "https://larepublica.pe/politica/2026/12/15/carlos-espa-tras-rechazo-de-censura-en-su-contra-me-ha-fortalecido-espiritualmente-mas-que-politicamente-hnews-1239540",
+    "source": "La República",
+    "published": "2026-12-15T23:18:33+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Canciller Carlos Espá sobre el rechazo a su censura y su permanencia en Torre Tagle: \"Me ha fortalecido espiritualmente\"",
+    "url": "https://www.infobae.com/peru/2026/12/15/canciller-carlos-espa-sobre-el-rechazo-a-su-censura-y-su-permanencia-en-torre-tagle-me-ha-fortalecido-espiritualmente/",
+    "source": "Infobae",
+    "published": "2026-12-15T20:28:51+00:00",
+    "matched_in": "title"
+   },
    {
     "title": "Diputada Pilar Sulca permanece en UCI tras ser internada de emergencia por neumonía",
     "url": "https://larepublica.pe/politica/2026/12/14/diputada-pilar-sulca-permanece-en-uci-tras-ser-internada-de-emergencia-por-neumonia-hnews-1215550",
     "source": "La República",
     "published": "2026-12-14T23:51:44+00:00",
     "matched_in": "summary"
-   },
-   {
-    "title": "Gobierno de Keiko Fujimori tiene mayor control de la Cámara de Diputados",
-    "url": "https://larepublica.pe/politica/2026/12/14/gobierno-de-keiko-fujimori-tiene-mayor-control-de-la-camara-de-diputados-hnews-780654",
-    "source": "La República",
-    "published": "2026-12-14T21:57:19+00:00",
-    "matched_in": "summary"
-   },
-   {
-    "title": "Carlos, ya no brinques, una crónica de Fernando Vivas sobre el canciller Espá",
-    "url": "https://elcomercio.pe/politica/congreso/carlos-ya-no-brinques-una-cronica-de-fernando-vivas-sobre-el-canciller-espa-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-13T21:45:00+00:00",
-    "matched_in": "title"
    }
   ],
-  "vladimiro-huaroc-portocarrero": [
+  "alberto-ismael-beingolea-delgado": [
    {
-    "title": "Ministro del Ambiente exhorta a alcaldes salientes a no abandonar el recojo de basura en pleno fenómeno El Niño",
-    "url": "https://rpp.pe/politica/gobierno/minam-exhorta-a-alcaldes-a-no-abandonar-recojo-de-basura-por-fin-de-ano-noticia-1722770",
-    "source": "RPP",
-    "published": "2026-12-14T15:52:06-05:00",
+    "title": "Ministro de Cultura niega que Caral esté lotizada y respalda a Ruth Shady ante versiones sobre venta de terrenos",
+    "url": "https://www.infobae.com/peru/2026/12/15/ministro-de-cultura-niega-que-caral-este-lotizada-y-respalda-a-ruth-shady-ante-versiones-sobre-venta-de-terrenos/",
+    "source": "Infobae",
+    "published": "2026-12-15T22:00:08+00:00",
     "matched_in": "title"
-   }
-  ],
-  "rogers-martin-valencia-espinoza": [
-   {
-    "title": "El Niño: Gobierno contempla transporte marítimo de cabotaje ante posibles bloqueos de vías",
-    "url": "https://gestion.pe/peru/gobierno-contempla-transporte-maritimo-de-cabotaje-ante-posibles-bloqueos-de-vias-por-el-nino-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-15T02:59:43+00:00",
-    "matched_in": "summary"
    }
   ]
  }
