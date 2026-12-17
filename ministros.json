@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T11:28:42+00:00",
+ "generated": "2026-12-17T20:58:46+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -9,33 +9,35 @@
   "Infobae"
  ],
  "ministers": {
+  "maritza-ivonne-canales-martinez": [
+   {
+    "title": "Renuncia ministra de Desarrollo e Inclusión Social: Maritza Canales es la segunda baja del gabinete Galarreta",
+    "url": "https://larepublica.pe/politica/2026/12/17/renuncia-ministra-de-desarrollo-e-inclusion-social-maritza-canales-es-la-segunda-baja-del-gabinete-galarreta-hnews-1505316",
+    "source": "La República",
+    "published": "2026-12-17T20:58:08+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Ministra de Desarrollo e Inclusión Social renuncia: ¿Quiénes están en el bolo para sucederla?",
+    "url": "https://elcomercio.pe/politica/ministra-de-desarrollo-e-inclusion-social-renuncia-quienes-estan-en-el-bolo-para-sucederla-keiko-fujimori-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-17T20:44:25+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Renunció la ministra de Desarrollo e Inclusión Social",
+    "url": "https://gestion.pe/peru/politica/gobierno-de-keiko-fujimori-maritza-canales-ministra-de-desarrollo-e-inclusion-social-presento-su-renuncia-al-cargo-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-17T20:41:57+00:00",
+    "matched_in": "title"
+   }
+  ],
   "marco-antonio-vinelli-ruiz": [
    {
     "title": "Ministro Marco Vinelli: “Siempre va a existir riesgo [de racionar agua], depende de la magnitud del evento”",
     "url": "https://elcomercio.pe/politica/entrevista-marco-vinelli-ministro-de-desarrollo-agrario-y-riego-siempre-va-a-existir-riesgo-de-racionar-agua-depende-de-la-magnitud-del-evento-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-17T11:00:01+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Fenómeno El Niño: instalan 11 de las 12 barreras dinámicas previstas para proteger a la población de Chosica",
-    "url": "https://elcomercio.pe/lima/fenomeno-el-nino-instalan-11-de-las-12-barreras-dinamicas-previstas-para-proteger-a-la-poblacion-de-chosica-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-17T04:11:39+00:00",
-    "matched_in": "summary"
-   },
-   {
-    "title": "Ministro Vinelli advierte que se vienen 100 días complicados por lluvias en el país",
-    "url": "https://gestion.pe/peru/politica/ministro-vinelli-advierte-que-se-vienen-100-dias-complicados-por-lluvias-en-el-pais-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-16T23:30:00+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "“No perdamos esa fe”: Ministro Marco Vinelli advierte que vienen “100 días complicados” por lluvias intensas en el país",
-    "url": "https://www.infobae.com/peru/2026/12/16/no-perdamos-fe-ministro-marco-vinelli-advierte-que-vienen-100-dias-complicados-por-lluvias-intensas-en-el-pais/",
-    "source": "Infobae",
-    "published": "2026-12-16T20:39:12+00:00",
+    "published": "2026-12-17T19:18:00+00:00",
     "matched_in": "title"
    },
    {
@@ -46,39 +48,12 @@
     "matched_in": "summary"
    }
   ],
-  "juan-carlos-requejo-aleman": [
-   {
-    "title": "Gobierno entregará bono de S/1.500 a pescadores desde este martes: ¿qué otras acciones se preparan frente a El Niño?",
-    "url": "https://elcomercio.pe/politica/gobierno/gobierno-entregara-bono-de-s1500-a-pescadores-desde-este-martes-que-otras-acciones-se-preparan-frente-a-el-nino-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-15T16:53:34+00:00",
-    "matched_in": "summary"
-   }
-  ],
-  "luis-williams-dyer-fernandez": [
-   {
-    "title": "Ministro Luis Dyer anuncia gestiones para adelantar llegada de vacunas contra el dengue",
-    "url": "https://elcomercio.pe/politica/ministro-luis-dyer-anuncia-gestiones-para-adelantar-llegada-de-vacunas-contra-el-dengue-a-diciembre-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-15T15:25:01+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "jose-antonio-chang-escobedo": [
-   {
-    "title": "Keiko Fujimori presenta norma técnica para regular el Año Escolar 2027 a nivel nacional",
-    "url": "https://elcomercio.pe/lima/sucesos/keiko-fujimori-presenta-norma-tecnica-para-regular-el-ano-escolar-2027-a-nivel-nacional-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-17T04:53:08+00:00",
-    "matched_in": "summary"
-   }
-  ],
   "alfonso-carlos-espa-y-garces-alvear": [
    {
-    "title": "Presidente de Corea del Sur llegó este miércoles al Perú: ¿cuál es su agenda?",
-    "url": "https://rpp.pe/peru/actualidad/lee-jae-myung-presidente-de-corea-del-sur-llego-este-miercoles-al-peru-cual-es-su-agenda-oficial-noticia-1723108",
-    "source": "RPP",
-    "published": "2026-12-16T16:42:31-05:00",
+    "title": "Keiko Fujimori se reune con el presidente de Corea del Sur, Lee Jae-myung",
+    "url": "https://larepublica.pe/politica/2026/12/17/keiko-fujimori-se-reune-con-el-presidente-de-corea-del-sur-lee-jaemyung-hnews-430338",
+    "source": "La República",
+    "published": "2026-12-17T17:02:28+00:00",
     "matched_in": "summary"
    },
    {
@@ -103,19 +78,35 @@
     "matched_in": "summary"
    }
   ],
-  "juan-manuel-kosme-sheput-moore": [
+  "rafael-jorge-belaunde-llosa": [
    {
-    "title": "Juan Sheput descarta pacto político por amnistía a Pedro Castillo y minimiza influencia de Héctor Flores en el Gobierno",
-    "url": "https://rpp.pe/politica/gobierno/juan-sheput-niega-pacto-con-la-oposicion-por-amnistia-a-pedro-castillo-y-habla-de-hector-flores-noticia-1723145",
+    "title": "Keiko Fujimori se reune con el presidente de Corea del Sur, Lee Jae-myung",
+    "url": "https://larepublica.pe/politica/2026/12/17/keiko-fujimori-se-reune-con-el-presidente-de-corea-del-sur-lee-jaemyung-hnews-430338",
+    "source": "La República",
+    "published": "2026-12-17T17:02:28+00:00",
+    "matched_in": "summary"
+   }
+  ],
+  "luis-williams-dyer-fernandez": [
+   {
+    "title": "Minsa habilitará hospitales del Niño de Breña y San Borja para vacunar contra el dengue sin restricción de distrito",
+    "url": "https://rpp.pe/peru/actualidad/vacuna-contra-el-dengue-minsa-habilitara-dos-hospitales-en-lima-para-inmunizacion-sin-restriccion-de-distrito-noticia-1723267",
     "source": "RPP",
-    "published": "2026-12-16T23:49:50-05:00",
+    "published": "2026-12-17T15:30:27-05:00",
     "matched_in": "title"
    },
    {
-    "title": "Juan Sheput descarta negociaciones con Juntos por el Perú: \"Ni Carlos Espá ni Pedro Castillo son monedas de cambio políticas\"",
-    "url": "https://larepublica.pe/politica/2026/12/15/juan-sheput-descarta-negociaciones-con-juntos-por-el-peru-ni-carlos-espa-ni-pedro-castillo-son-monedas-de-cambio-politicas-hnews-841410",
-    "source": "La República",
-    "published": "2026-12-15T17:24:48+00:00",
+    "title": "Dengue en Perú: Minsa anuncia adelanto de un millón 150 mil vacunas para fines de diciembre",
+    "url": "https://rpp.pe/peru/actualidad/dengue-en-peru-minsa-anuncia-adelanto-de-un-millon-150-mil-vacunas-para-fines-de-diciembre-noticia-1723269",
+    "source": "RPP",
+    "published": "2026-12-17T15:00:26-05:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Ministro de Salud advierte que Madre de Dios registra 14 fallecidos y 30 casos de dengue",
+    "url": "https://rpp.pe/peru/actualidad/ministro-de-salud-advierte-que-madre-de-dios-registra-14-fallecidos-y-30-casos-de-dengue-noticia-1723254",
+    "source": "RPP",
+    "published": "2026-12-17T14:51:41-05:00",
     "matched_in": "title"
    }
   ]
