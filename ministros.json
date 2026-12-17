@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T23:20:20+00:00",
+ "generated": "2026-12-17T11:28:42+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -11,17 +11,31 @@
  "ministers": {
   "marco-antonio-vinelli-ruiz": [
    {
-    "title": "“No perdamos esa fe”: Ministro Marco Vinelli advierte que vienen “100 días complicados” por lluvias intensas en el país",
-    "url": "https://www.infobae.com/peru/2026/12/16/no-perdamos-fe-ministro-marco-vinelli-advierte-que-vienen-100-dias-complicados-por-lluvias-intensas-en-el-pais/",
-    "source": "Infobae",
-    "published": "2026-12-16T20:39:12+00:00",
+    "title": "Ministro Marco Vinelli: “Siempre va a existir riesgo [de racionar agua], depende de la magnitud del evento”",
+    "url": "https://elcomercio.pe/politica/entrevista-marco-vinelli-ministro-de-desarrollo-agrario-y-riego-siempre-va-a-existir-riesgo-de-racionar-agua-depende-de-la-magnitud-del-evento-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-17T11:00:01+00:00",
     "matched_in": "title"
+   },
+   {
+    "title": "Fenómeno El Niño: instalan 11 de las 12 barreras dinámicas previstas para proteger a la población de Chosica",
+    "url": "https://elcomercio.pe/lima/fenomeno-el-nino-instalan-11-de-las-12-barreras-dinamicas-previstas-para-proteger-a-la-poblacion-de-chosica-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-17T04:11:39+00:00",
+    "matched_in": "summary"
    },
    {
     "title": "Ministro Vinelli advierte que se vienen 100 días complicados por lluvias en el país",
     "url": "https://gestion.pe/peru/politica/ministro-vinelli-advierte-que-se-vienen-100-dias-complicados-por-lluvias-en-el-pais-noticia/",
     "source": "Gestión",
-    "published": "2026-12-16T20:37:00+00:00",
+    "published": "2026-12-16T23:30:00+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "“No perdamos esa fe”: Ministro Marco Vinelli advierte que vienen “100 días complicados” por lluvias intensas en el país",
+    "url": "https://www.infobae.com/peru/2026/12/16/no-perdamos-fe-ministro-marco-vinelli-advierte-que-vienen-100-dias-complicados-por-lluvias-intensas-en-el-pais/",
+    "source": "Infobae",
+    "published": "2026-12-16T20:39:12+00:00",
     "matched_in": "title"
    },
    {
@@ -48,6 +62,15 @@
     "source": "El Comercio",
     "published": "2026-12-15T15:25:01+00:00",
     "matched_in": "title"
+   }
+  ],
+  "jose-antonio-chang-escobedo": [
+   {
+    "title": "Keiko Fujimori presenta norma técnica para regular el Año Escolar 2027 a nivel nacional",
+    "url": "https://elcomercio.pe/lima/sucesos/keiko-fujimori-presenta-norma-tecnica-para-regular-el-ano-escolar-2027-a-nivel-nacional-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-17T04:53:08+00:00",
+    "matched_in": "summary"
    }
   ],
   "alfonso-carlos-espa-y-garces-alvear": [
@@ -78,16 +101,16 @@
     "source": "La República",
     "published": "2026-12-15T23:24:37+00:00",
     "matched_in": "summary"
-   },
-   {
-    "title": "Diputada Pilar Sulca permanece en UCI tras ser internada de emergencia por neumonía",
-    "url": "https://larepublica.pe/politica/2026/12/14/diputada-pilar-sulca-permanece-en-uci-tras-ser-internada-de-emergencia-por-neumonia-hnews-1215550",
-    "source": "La República",
-    "published": "2026-12-14T23:51:44+00:00",
-    "matched_in": "summary"
    }
   ],
   "juan-manuel-kosme-sheput-moore": [
+   {
+    "title": "Juan Sheput descarta pacto político por amnistía a Pedro Castillo y minimiza influencia de Héctor Flores en el Gobierno",
+    "url": "https://rpp.pe/politica/gobierno/juan-sheput-niega-pacto-con-la-oposicion-por-amnistia-a-pedro-castillo-y-habla-de-hector-flores-noticia-1723145",
+    "source": "RPP",
+    "published": "2026-12-16T23:49:50-05:00",
+    "matched_in": "title"
+   },
    {
     "title": "Juan Sheput descarta negociaciones con Juntos por el Perú: \"Ni Carlos Espá ni Pedro Castillo son monedas de cambio políticas\"",
     "url": "https://larepublica.pe/politica/2026/12/15/juan-sheput-descarta-negociaciones-con-juntos-por-el-peru-ni-carlos-espa-ni-pedro-castillo-son-monedas-de-cambio-politicas-hnews-841410",
