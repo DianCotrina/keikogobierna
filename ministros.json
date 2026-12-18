@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T16:40:21+00:00",
+ "generated": "2026-12-18T20:56:43+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -10,13 +10,6 @@
  ],
  "ministers": {
   "maritza-ivonne-canales-martinez": [
-   {
-    "title": "Patricia Juárez dice que “no se ha evaluado una cuota partidaria” en la designación de Martha Moyano como titular del Midis",
-    "url": "https://rpp.pe/politica/congreso/patricia-juarez-dice-que-no-se-ha-evaluado-una-cuota-partidaria-en-la-designacion-de-martha-moyano-como-titular-del-midis-noticia-1723375",
-    "source": "RPP",
-    "published": "2026-12-18T10:00:39-05:00",
-    "matched_in": "title"
-   },
    {
     "title": "Martha Moyano jura como ministra de Desarrollo e Inclusión Social",
     "url": "https://elcomercio.pe/politica/gobierno/martha-moyano-jura-como-ministra-de-desarrollo-e-inclusion-social-noticia/",
@@ -29,13 +22,6 @@
     "url": "https://larepublica.pe/politica/2026/12/17/martha-moyano-jura-como-nueva-ministra-de-desarrollo-e-inclusion-social-hnews-940950",
     "source": "La República",
     "published": "2026-12-18T10:55:45+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Keiko Fujimori revela por qué Maritza Canales renunció al Midis y expresa su respaldo: “Hoy lo más importante es su recuperación”",
-    "url": "https://www.infobae.com/peru/2026/12/18/keiko-fujimori-revela-por-que-maritza-canales-renuncio-al-midis-y-expresa-su-respaldo-hoy-lo-mas-importante-es-su-recuperacion/",
-    "source": "Infobae",
-    "published": "2026-12-18T02:04:30+00:00",
     "matched_in": "title"
    },
    {
@@ -67,13 +53,6 @@
     "source": "El Comercio",
     "published": "2026-12-17T21:32:35+00:00",
     "matched_in": "title"
-   },
-   {
-    "title": "Gobierno advierte que Lima es la ciudad que corre mayor riesgo ante el fenómeno de El Niño",
-    "url": "https://elcomercio.pe/politica/gobierno-advierte-que-lima-es-la-ciudad-que-corre-mayor-riesgo-ante-el-fenomeno-de-el-nino-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-16T17:25:00+00:00",
-    "matched_in": "summary"
    }
   ],
   "luis-williams-dyer-fernandez": [
@@ -81,7 +60,7 @@
     "title": "Niños de cualquier distrito de Lima podrán vacunarse contra el dengue",
     "url": "https://gestion.pe/peru/politica/ninos-de-cualquier-distrito-de-lima-podran-vacunarse-contra-el-dengue-noticia/",
     "source": "Gestión",
-    "published": "2026-12-18T04:07:46+00:00",
+    "published": "2026-12-18T19:30:07+00:00",
     "matched_in": "summary"
    },
    {
@@ -93,13 +72,6 @@
    }
   ],
   "alfonso-carlos-espa-y-garces-alvear": [
-   {
-    "title": "Autorizan viaje de Carlos Espá a EE.UU. para conocer el proceso de fabricación de los F-16 que llegarán al Perú",
-    "url": "https://rpp.pe/politica/gobierno/autorizan-viaje-de-carlos-espa-a-eeuu-para-conocer-el-proceso-de-fabricacion-de-los-f-16-que-llegaran-al-peru-noticia-1723361",
-    "source": "RPP",
-    "published": "2026-12-18T08:15:58-05:00",
-    "matched_in": "title"
-   },
    {
     "title": "Canciller Espá viajará a EEUU para ver la fabricación de aviones F-16 que adquirió el Perú",
     "url": "https://gestion.pe/peru/politica/canciller-espa-viajara-a-eeuu-para-ver-la-fabricacion-de-aviones-f-16-que-adquirio-el-peru-noticia/",
@@ -122,6 +94,24 @@
     "source": "La República",
     "published": "2026-12-17T17:02:28+00:00",
     "matched_in": "summary"
+   }
+  ],
+  "jose-antonio-chang-escobedo": [
+   {
+    "title": "Ministro de Educación plantea reforzar en los colegios la enseñanza sobre el terrorismo",
+    "url": "https://gestion.pe/peru/ministro-de-educacion-plantea-reforzar-ensenanza-sobre-terrorismo-en-los-colegios-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-18T19:39:14+00:00",
+    "matched_in": "title"
+   }
+  ],
+  "juan-manuel-kosme-sheput-moore": [
+   {
+    "title": "MTPE pide que traslado de feriados se debata en ampliación de legislatura del Congreso",
+    "url": "https://www.infobae.com/peru/2026/12/18/mtpe-pide-que-traslado-de-feriados-se-debata-en-ampliacion-de-legislatura-del-congreso/",
+    "source": "Infobae",
+    "published": "2026-12-18T16:40:22+00:00",
+    "matched_in": "title"
    }
   ]
  }
