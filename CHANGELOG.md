@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.29.2](https://github.com/DianCotrina/keikogobierna/compare/v2.29.1...v2.29.2) (2026-12-18)
+
+
+### Bug Fixes
+
+* fetch extraordinary-edition normas and retry dropped connections in the review tool ([dde5dea](https://github.com/DianCotrina/keikogobierna/commit/dde5deab4580d0b92cc41653c92cfdbe82ffa164))
+* read the Lima day's El Peruano edition when the scheduled run is late ([224f08a](https://github.com/DianCotrina/keikogobierna/commit/224f08a5eb395526c33f26631b9aa23eb7f9b93a))
+
 ## [2.29.1](https://github.com/DianCotrina/keikogobierna/compare/v2.29.0...v2.29.1) (2026-12-18)
 
 
