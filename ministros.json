@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T01:57:51+00:00",
+ "generated": "2026-12-18T10:57:20+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -11,17 +11,17 @@
  "ministers": {
   "maritza-ivonne-canales-martinez": [
    {
-    "title": "Keiko Fujimori revela por qué Maritza Canales renunció al Midis y expresa su respaldo: “Hoy lo más importante es su recuperación”",
-    "url": "https://www.infobae.com/peru/2026/12/18/keiko-fujimori-revela-por-que-maritza-canales-renuncio-al-midis-y-expresa-su-respaldo-hoy-lo-mas-importante-es-su-recuperacion/",
-    "source": "Infobae",
-    "published": "2026-12-18T01:53:21+00:00",
-    "matched_in": "title"
-   },
-   {
     "title": "Martha Moyano jura como ministra de Desarrollo e Inclusión Social",
     "url": "https://elcomercio.pe/politica/gobierno/martha-moyano-jura-como-ministra-de-desarrollo-e-inclusion-social-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-18T01:49:13+00:00",
+    "published": "2026-12-18T02:47:09+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Keiko Fujimori revela por qué Maritza Canales renunció al Midis y expresa su respaldo: “Hoy lo más importante es su recuperación”",
+    "url": "https://www.infobae.com/peru/2026/12/18/keiko-fujimori-revela-por-que-maritza-canales-renuncio-al-midis-y-expresa-su-respaldo-hoy-lo-mas-importante-es-su-recuperacion/",
+    "source": "Infobae",
+    "published": "2026-12-18T02:04:30+00:00",
     "matched_in": "title"
    },
    {
@@ -78,48 +78,34 @@
   ],
   "luis-williams-dyer-fernandez": [
    {
+    "title": "Niños de cualquier distrito de Lima podrán vacunarse contra el dengue",
+    "url": "https://gestion.pe/peru/politica/ninos-de-cualquier-distrito-de-lima-podran-vacunarse-contra-el-dengue-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-18T04:07:46+00:00",
+    "matched_in": "summary"
+   },
+   {
     "title": "Luis Dyer enfrenta reclamos en Madre de Dios por crisis del dengue y falta de atención hospitalaria",
     "url": "https://larepublica.pe/politica/2026/12/17/luis-dyer-enfrenta-reclamos-en-madre-de-dios-por-crisis-del-dengue-y-falta-de-atencion-hospitalaria-hnews-499630",
     "source": "La República",
     "published": "2026-12-18T00:02:15+00:00",
     "matched_in": "title"
-   },
-   {
-    "title": "Minsa habilitará hospitales del Niño de Breña y San Borja para vacunar contra el dengue sin restricción de distrito",
-    "url": "https://rpp.pe/peru/actualidad/vacuna-contra-el-dengue-minsa-habilitara-dos-hospitales-en-lima-para-inmunizacion-sin-restriccion-de-distrito-noticia-1723267",
-    "source": "RPP",
-    "published": "2026-12-17T15:30:27-05:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Dengue en Perú: Minsa anuncia adelanto de un millón 150 mil vacunas para fines de diciembre",
-    "url": "https://rpp.pe/peru/actualidad/dengue-en-peru-minsa-anuncia-adelanto-de-un-millon-150-mil-vacunas-para-fines-de-diciembre-noticia-1723269",
-    "source": "RPP",
-    "published": "2026-12-17T15:00:26-05:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Ministro de Salud advierte que Madre de Dios registra 14 fallecidos y 30 casos de dengue",
-    "url": "https://rpp.pe/peru/actualidad/ministro-de-salud-advierte-que-madre-de-dios-registra-14-fallecidos-y-30-casos-de-dengue-noticia-1723254",
-    "source": "RPP",
-    "published": "2026-12-17T14:51:41-05:00",
-    "matched_in": "title"
    }
   ],
   "alfonso-carlos-espa-y-garces-alvear": [
+   {
+    "title": "Canciller Espá viajará a EEUU para ver la fabricación de aviones F-16 que adquirió el Perú",
+    "url": "https://gestion.pe/peru/politica/canciller-espa-viajara-a-eeuu-para-ver-la-fabricacion-de-aviones-f-16-que-adquirio-el-peru-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-18T01:55:49+00:00",
+    "matched_in": "title"
+   },
    {
     "title": "Keiko Fujimori se reune con el presidente de Corea del Sur, Lee Jae-myung",
     "url": "https://larepublica.pe/politica/2026/12/17/keiko-fujimori-se-reune-con-el-presidente-de-corea-del-sur-lee-jaemyung-hnews-430338",
     "source": "La República",
     "published": "2026-12-17T17:02:28+00:00",
     "matched_in": "summary"
-   },
-   {
-    "title": "Carlos Espá tras rechazo de censura en su contra: “Me ha fortalecido espiritualmente más que políticamente”",
-    "url": "https://larepublica.pe/politica/2026/12/15/carlos-espa-tras-rechazo-de-censura-en-su-contra-me-ha-fortalecido-espiritualmente-mas-que-politicamente-hnews-1239540",
-    "source": "La República",
-    "published": "2026-12-16T10:18:52+00:00",
-    "matched_in": "title"
    }
   ],
   "rafael-jorge-belaunde-llosa": [
