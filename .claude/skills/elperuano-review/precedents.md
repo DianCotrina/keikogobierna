@@ -27,6 +27,26 @@ Decided cases, so the same facts get the same verdict. Newest first within each 
 - **D.S. 017-2026-MINEDU** (#475): discard. PRONABEC regulation finishing a reengineering started by the previous government; no increase in scholarships.
 - **R.M. 321-2026-VIVIENDA** (#352): discard. Monitoring plan for an inherited treatment-plant project; builds nothing.
 
+### Reviewed 2026-12-18 (55 candidates, #851–#906)
+
+### #898 — D.U. 024-2026: in progress for `t2-7.C01`, `t2-7.P32` (2026-12-18, editor's call)
+Moves up to S/ 40 million into the FEDETUR trust (COFIDE fiduciary) for guarantees and credit to tourism MYPE. The fund was created by Ley 32392 and its operating rules approved 2026-07-26, two days before this government, which is the one that funds it. Reviewed as in progress (medium). Misses: only El Niño-exposed MYPE, valid to 2027-01-30, transfer conditional on COFIDE's liquidity check, no credit granted yet. The matcher offered `t1-1.P18`, which it is not (not a security D.U.). Lesson: capitalising the promised fund by name is launching it, not routine spending. The same D.U. adds S/ 136 million to Fondo CRECER: second evidence for `t2-1.C03`, `t2-1.P14`, no status change.
+
+### #879 — D. Leg. 1757: context, below `t1-1.P31` and `t1-1.P27` (2026-12-18)
+Changes 13 articles of the Código Procesal Penal for extortion, sicariato and organized crime: transfer of competence, immediate seizures, financial investigations, communications data, joint investigation teams, no terminación-anticipada discount for organization members, mandatory proceso inmediato for illegal gun possession. Tools and tougher benefits, not simplification, no electronic file, no FECOR; flagrancia not extended to extortion or sicariato. Medium. Counts toward the `t1-1.P18` package.
+
+### #899 — D. Leg. 1760: context, below `t3-4.P07` and `t3-4.C03` (2026-12-18)
+Reforms Ley 31071 (state food purchases from family farming): special procurement regime, COMPRAGRO committees, proportional requirements, Agromercado. Corrects #678, which said no commitment covers these purchases: `t3-4.P07` and `t3-4.C03` do. Still context: the 30 % obligation dates from 2020 and the operative part waits on the reglamento. Medium; the reglamento or first direct purchases by a social program would be evidence.
+
+### #900 — D.S. 053-2026-RE: context, below `t3-10.P29` (2026-12-18)
+Ratifies the Digital Economy Partnership Agreement. Peru's accession was approved by the DEPA Joint Committee in January 2026; this government only completes the internal step, and the agreement sets digital-trade rules, not market access. Applies #710: judge the ratifying D.S., and an inherited treaty it merely finishes is context.
+
+### #903 — R.M. 728-2026-MTC/01: context, below `t2-6.P01` (2026-12-18)
+Action plans for five Plan Nacional de Infraestructura projects, two named in `t2-6.P01` (Nueva Carretera Central, Oyón–Ambo). Tracking documents required by D.S. 039-2026-EF; nothing contracted or started.
+
+### Pipeline lessons from this sweep
+From 2026-12-10 to 2026-12-14 the scraper filed nothing while reporting success (UTC-day default, late scheduled runs; fixed in PR #877). An empty queue for more than two days is a symptom: check the `N normas` line and the `normas-archive` counts before recording a clean sweep. Evidence notes of in-progress items must contain "Queda en progreso, no cumplida:", second evidence entries included (`tests/evidence-trail.test.mjs`).
+
 ### Reviewed 2026-12-12 (59 candidates, #776–#834)
 
 ### #831 — R.M. 446-2026-VIVIENDA: in progress for `t3-5.P03` (2026-12-12, editor's call)

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12",
-  "reviewed": "2026-12-12",
+  "updated": "2026-12-18",
+  "reviewed": "2026-12-18",
   "items": {
     "t1-1.M01": {
       "status": "no_progress",
@@ -364,6 +364,12 @@
           "source": "El Peruano — DECRETO DE URGENCIA N° 015-2026",
           "url": "https://busquedas.elperuano.pe/dispositivo/NL/2570388-1",
           "note": "El Decreto de Urgencia autoriza a COFIDE, como fiduciario del Fondo CRECER, a otorgar hasta **S/ 2 000 millones en garantías** para créditos y reprogramaciones a MYPE (artículo 3.1) que desarrollen actividades en departamentos en emergencia por el Fenómeno El Niño (artículo 3.3), y al Banco de la Nación a abrir líneas de crédito a COFIDE para financiar a entidades financieras y cooperativas (Primera Disposición Complementaria Final). Queda en progreso, no cumplida: garantiza y fondea créditos que otorgan esas entidades, con fondos ya existentes y no con un programa nuevo; es temporal, hasta el 30 de abril de 2027; y depende de disposiciones operativas que el MEF debe aprobar en treinta días (artículo 9.1). El decreto no equipara el Fondo CRECER con el «Fondo para el Crecimiento MYPE» del plan: esa lectura es de este registro."
+        },
+        {
+          "date": "2026-12-18",
+          "source": "El Peruano — DECRETO DE URGENCIA N° 024-2026",
+          "url": "https://busquedas.elperuano.pe/dispositivo/NL/2585002-2",
+          "note": "El Decreto de Urgencia autoriza transferir al Fondo CRECER hasta **S/ 136 millones** (S/ 116 millones del FAE-TURISMO y S/ 20 millones del FIDER, artículos 3.1 y 3.2) para financiar las garantías excepcionales a créditos nuevos y reprogramaciones de las MYPE que creó el Decreto de Urgencia 015-2026 (artículo 3.6). Refuerza con recursos la medida ya registrada. Queda en progreso, no cumplida: la medida es temporal, rige hasta el 30 de enero de 2027, y la transferencia depende de que COFIDE acredite los recursos líquidos disponibles de los fondos de origen (artículo 3.5)."
         }
       ]
     },
@@ -375,6 +381,12 @@
           "source": "El Peruano — DECRETO DE URGENCIA N° 015-2026",
           "url": "https://busquedas.elperuano.pe/dispositivo/NL/2570388-1",
           "note": "El Decreto de Urgencia autoriza a COFIDE, como fiduciario del Fondo CRECER, a otorgar hasta **S/ 2 000 millones en garantías** para créditos y reprogramaciones a MYPE (artículo 3.1) que desarrollen actividades en departamentos en emergencia por el Fenómeno El Niño (artículo 3.3), y al Banco de la Nación a abrir líneas de crédito a COFIDE para financiar a entidades financieras y cooperativas (Primera Disposición Complementaria Final). Queda en progreso, no cumplida: garantiza y fondea créditos que otorgan esas entidades, con fondos ya existentes y no con un programa nuevo; es temporal, hasta el 30 de abril de 2027; y depende de disposiciones operativas que el MEF debe aprobar en treinta días (artículo 9.1). El decreto no equipara el Fondo CRECER con el «Fondo para el Crecimiento MYPE» del plan: esa lectura es de este registro."
+        },
+        {
+          "date": "2026-12-18",
+          "source": "El Peruano — DECRETO DE URGENCIA N° 024-2026",
+          "url": "https://busquedas.elperuano.pe/dispositivo/NL/2585002-2",
+          "note": "El Decreto de Urgencia autoriza transferir al Fondo CRECER hasta **S/ 136 millones** (S/ 116 millones del FAE-TURISMO y S/ 20 millones del FIDER, artículos 3.1 y 3.2) para financiar las garantías excepcionales a créditos nuevos y reprogramaciones de las MYPE que creó el Decreto de Urgencia 015-2026 (artículo 3.6). Refuerza con recursos la medida ya registrada. Queda en progreso, no cumplida: la medida es temporal, rige hasta el 30 de enero de 2027, y la transferencia depende de que COFIDE acredite los recursos líquidos disponibles de los fondos de origen (artículo 3.5)."
         }
       ]
     },
@@ -454,9 +466,37 @@
           "note": "La Resolución Ministerial aprueba el uso del Sistema de Información Catastral Urbano Nacional (SICUN) como Plataforma Catastral Urbana de alcance nacional (artículo 1), encarga a COFOPRI implementarlo y administrarlo (artículo 2) y dispone su uso obligatorio por los gobiernos locales con funciones de catastro urbano y por las entidades que generan información para el Catastro Urbano Nacional (artículo 3). El sistema fue desarrollado por COFOPRI con un proyecto financiado por el Banco Mundial desde 2020, y el proyecto de esta resolución se publicó el 18 de julio de 2026, antes del inicio de este gobierno, que es el que lo aprueba y lo hace obligatorio. Queda en progreso, no cumplida: el uso es progresivo, según un cronograma que debe emitirse en 180 días; la interoperabilidad con otras entidades también es progresiva y la norma no menciona a SUNARP; y faltan el Catastro Urbano Unificado completo y el Visor Nacional de Vivienda."
         }
       ]
+    },
+    "t2-7.C01": {
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-18",
+          "source": "El Peruano — DECRETO DE URGENCIA N° 024-2026",
+          "url": "https://busquedas.elperuano.pe/dispositivo/NL/2585002-2",
+          "note": "El Decreto de Urgencia autoriza transferir hasta **S/ 40 millones** del fideicomiso del FAE-TURISMO al patrimonio fideicometido del Fondo de Desarrollo Empresarial del Sector Turismo (FEDETUR), con COFIDE como fiduciario (artículos 3.1 y 3.3). Esos recursos se destinan a facilitar el financiamiento de las MYPE que prestan servicios turísticos, mediante las garantías, coberturas y créditos previstos en el Reglamento Operativo del fondo (artículo 3.7). El FEDETUR fue creado por la Ley 32392, Nueva Ley General de Turismo, y su Reglamento Operativo se aprobó el 26 de julio de 2026 (R.M. 239-2026-MINCETUR), dos días antes del inicio de este gobierno, que es el que le asigna recursos para operar. Queda en progreso, no cumplida: los recursos se limitan a las MYPE expuestas a los efectos del Fenómeno El Niño 2026-2027; la transferencia depende de que COFIDE acredite los recursos líquidos disponibles del fondo de origen (artículo 3.5); el decreto rige hasta el 30 de enero de 2027; y todavía no se ha otorgado ningún financiamiento."
+        }
+      ]
+    },
+    "t2-7.P32": {
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-18",
+          "source": "El Peruano — DECRETO DE URGENCIA N° 024-2026",
+          "url": "https://busquedas.elperuano.pe/dispositivo/NL/2585002-2",
+          "note": "El Decreto de Urgencia autoriza transferir hasta **S/ 40 millones** del fideicomiso del FAE-TURISMO al patrimonio fideicometido del Fondo de Desarrollo Empresarial del Sector Turismo (FEDETUR), con COFIDE como fiduciario (artículos 3.1 y 3.3). Esos recursos se destinan a facilitar el financiamiento de las MYPE que prestan servicios turísticos, mediante las garantías, coberturas y créditos previstos en el Reglamento Operativo del fondo (artículo 3.7). El FEDETUR fue creado por la Ley 32392, Nueva Ley General de Turismo, y su Reglamento Operativo se aprobó el 26 de julio de 2026 (R.M. 239-2026-MINCETUR), dos días antes del inicio de este gobierno, que es el que le asigna recursos para operar. Queda en progreso, no cumplida: los recursos se limitan a las MYPE expuestas a los efectos del Fenómeno El Niño 2026-2027; la transferencia depende de que COFIDE acredite los recursos líquidos disponibles del fondo de origen (artículo 3.5); el decreto rige hasta el 30 de enero de 2027; y todavía no se ha otorgado ningún financiamiento."
+        }
+      ]
     }
   },
   "log": [
+    {
+      "date": "2026-12-18",
+      "item": "t2-7.C01",
+      "status": "in_progress",
+      "text": "El Gobierno asignó hasta S/ 40 millones al FEDETUR, el fondo para financiar a las MYPE turísticas, creado por ley antes de su gestión; por ahora solo para negocios expuestos al Fenómeno El Niño."
+    },
     {
       "date": "2026-12-08",
       "item": "t3-5.P03",
