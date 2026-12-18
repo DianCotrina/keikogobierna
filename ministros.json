@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T10:57:20+00:00",
+ "generated": "2026-12-18T16:40:21+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -11,10 +11,24 @@
  "ministers": {
   "maritza-ivonne-canales-martinez": [
    {
+    "title": "Patricia Juárez dice que “no se ha evaluado una cuota partidaria” en la designación de Martha Moyano como titular del Midis",
+    "url": "https://rpp.pe/politica/congreso/patricia-juarez-dice-que-no-se-ha-evaluado-una-cuota-partidaria-en-la-designacion-de-martha-moyano-como-titular-del-midis-noticia-1723375",
+    "source": "RPP",
+    "published": "2026-12-18T10:00:39-05:00",
+    "matched_in": "title"
+   },
+   {
     "title": "Martha Moyano jura como ministra de Desarrollo e Inclusión Social",
     "url": "https://elcomercio.pe/politica/gobierno/martha-moyano-jura-como-ministra-de-desarrollo-e-inclusion-social-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-18T02:47:09+00:00",
+    "published": "2026-12-18T11:34:31+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Martha Moyano jura como nueva ministra de Desarrollo e Inclusión Social",
+    "url": "https://larepublica.pe/politica/2026/12/17/martha-moyano-jura-como-nueva-ministra-de-desarrollo-e-inclusion-social-hnews-940950",
+    "source": "La República",
+    "published": "2026-12-18T10:55:45+00:00",
     "matched_in": "title"
    },
    {
@@ -22,20 +36,6 @@
     "url": "https://www.infobae.com/peru/2026/12/18/keiko-fujimori-revela-por-que-maritza-canales-renuncio-al-midis-y-expresa-su-respaldo-hoy-lo-mas-importante-es-su-recuperacion/",
     "source": "Infobae",
     "published": "2026-12-18T02:04:30+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Martha Moyano jura como nueva ministra de Desarrollo e Inclusión Social",
-    "url": "https://larepublica.pe/politica/2026/12/17/martha-moyano-jura-como-nueva-ministra-de-desarrollo-e-inclusion-social-hnews-940950",
-    "source": "La República",
-    "published": "2026-12-18T01:44:48+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Martha Moyano juró como nueva ministra de Desarrollo e Inclusión Social",
-    "url": "https://rpp.pe/politica/gobierno/martha-moyano-jura-como-ministra-de-desarrollo-e-inclusion-social-noticia-1723309",
-    "source": "RPP",
-    "published": "2026-12-17T20:30:14-05:00",
     "matched_in": "title"
    },
    {
@@ -93,6 +93,13 @@
    }
   ],
   "alfonso-carlos-espa-y-garces-alvear": [
+   {
+    "title": "Autorizan viaje de Carlos Espá a EE.UU. para conocer el proceso de fabricación de los F-16 que llegarán al Perú",
+    "url": "https://rpp.pe/politica/gobierno/autorizan-viaje-de-carlos-espa-a-eeuu-para-conocer-el-proceso-de-fabricacion-de-los-f-16-que-llegaran-al-peru-noticia-1723361",
+    "source": "RPP",
+    "published": "2026-12-18T08:15:58-05:00",
+    "matched_in": "title"
+   },
    {
     "title": "Canciller Espá viajará a EEUU para ver la fabricación de aviones F-16 que adquirió el Perú",
     "url": "https://gestion.pe/peru/politica/canciller-espa-viajara-a-eeuu-para-ver-la-fabricacion-de-aviones-f-16-que-adquirio-el-peru-noticia/",
