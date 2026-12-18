@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.29.1](https://github.com/DianCotrina/keikogobierna/compare/v2.29.0...v2.29.1) (2026-12-18)
+
+
+### Bug Fixes
+
+* certify the FEDETUR tourism fund as started ([45cda63](https://github.com/DianCotrina/keikogobierna/commit/45cda635c423783bb3367c6d633c1716a6af0053))
+
 ## [2.29.0](https://github.com/DianCotrina/keikogobierna/compare/v2.28.0...v2.29.0) (2026-12-12)
 
 
