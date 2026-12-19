@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T20:56:43+00:00",
+ "generated": "2026-12-19T01:55:23+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -10,6 +10,13 @@
  ],
  "ministers": {
   "maritza-ivonne-canales-martinez": [
+   {
+    "title": "Martha Moyano: cuestionamientos y falta de experiencia en políticas sociales marcan su llegada al Midis",
+    "url": "https://larepublica.pe/politica/2026/12/18/martha-moyano-cuestionamientos-y-falta-de-experiencia-en-politicas-sociales-marcan-su-llegada-al-midis-hnews-990054",
+    "source": "La República",
+    "published": "2026-12-19T01:09:27+00:00",
+    "matched_in": "title"
+   },
    {
     "title": "Martha Moyano jura como ministra de Desarrollo e Inclusión Social",
     "url": "https://elcomercio.pe/politica/gobierno/martha-moyano-jura-como-ministra-de-desarrollo-e-inclusion-social-noticia/",
@@ -37,13 +44,6 @@
     "source": "La República",
     "published": "2026-12-17T21:09:56+00:00",
     "matched_in": "title"
-   },
-   {
-    "title": "Renunció la ministra de Desarrollo e Inclusión Social",
-    "url": "https://gestion.pe/peru/politica/gobierno-de-keiko-fujimori-maritza-canales-ministra-de-desarrollo-e-inclusion-social-presento-su-renuncia-al-cargo-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-17T20:41:57+00:00",
-    "matched_in": "title"
    }
   ],
   "marco-antonio-vinelli-ruiz": [
@@ -53,6 +53,29 @@
     "source": "El Comercio",
     "published": "2026-12-17T21:32:35+00:00",
     "matched_in": "title"
+   }
+  ],
+  "alfonso-carlos-espa-y-garces-alvear": [
+   {
+    "title": "Gobierno de Fujimori autoriza a Espá un viaje de cuatro días a EE.UU. para visitar la fábrica de los aviones de combate F-16",
+    "url": "https://larepublica.pe/politica/2026/12/18/gobierno-de-fujimori-autoriza-a-espa-un-viaje-de-cuatro-dias-a-eeuu-para-visitar-la-fabrica-de-los-aviones-de-combate-f16-hnews-1099890",
+    "source": "La República",
+    "published": "2026-12-19T00:31:42+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Canciller Espá viajará a EEUU para ver la fabricación de aviones F-16 que adquirió el Perú",
+    "url": "https://gestion.pe/peru/politica/canciller-espa-viajara-a-eeuu-para-ver-la-fabricacion-de-aviones-f-16-que-adquirio-el-peru-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-18T01:55:49+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Keiko Fujimori se reune con el presidente de Corea del Sur, Lee Jae-myung",
+    "url": "https://larepublica.pe/politica/2026/12/17/keiko-fujimori-se-reune-con-el-presidente-de-corea-del-sur-lee-jaemyung-hnews-430338",
+    "source": "La República",
+    "published": "2026-12-17T17:02:28+00:00",
+    "matched_in": "summary"
    }
   ],
   "luis-williams-dyer-fernandez": [
@@ -71,22 +94,6 @@
     "matched_in": "title"
    }
   ],
-  "alfonso-carlos-espa-y-garces-alvear": [
-   {
-    "title": "Canciller Espá viajará a EEUU para ver la fabricación de aviones F-16 que adquirió el Perú",
-    "url": "https://gestion.pe/peru/politica/canciller-espa-viajara-a-eeuu-para-ver-la-fabricacion-de-aviones-f-16-que-adquirio-el-peru-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-18T01:55:49+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Keiko Fujimori se reune con el presidente de Corea del Sur, Lee Jae-myung",
-    "url": "https://larepublica.pe/politica/2026/12/17/keiko-fujimori-se-reune-con-el-presidente-de-corea-del-sur-lee-jaemyung-hnews-430338",
-    "source": "La República",
-    "published": "2026-12-17T17:02:28+00:00",
-    "matched_in": "summary"
-   }
-  ],
   "rafael-jorge-belaunde-llosa": [
    {
     "title": "Keiko Fujimori se reune con el presidente de Corea del Sur, Lee Jae-myung",
@@ -98,11 +105,34 @@
   ],
   "jose-antonio-chang-escobedo": [
    {
+    "title": "¿Qué pasará con las clases durante El Niño? Ministro Chang explica las medidas previstas",
+    "url": "https://rpp.pe/campanas/contenido-patrocinado/que-pasara-con-las-clases-durante-el-nino-ministro-chang-explica-las-medidas-previstas-noticia-1723495",
+    "source": "RPP",
+    "published": "2026-12-18T19:30:29-05:00",
+    "matched_in": "title"
+   },
+   {
     "title": "Ministro de Educación plantea reforzar en los colegios la enseñanza sobre el terrorismo",
     "url": "https://gestion.pe/peru/ministro-de-educacion-plantea-reforzar-ensenanza-sobre-terrorismo-en-los-colegios-noticia/",
     "source": "Gestión",
     "published": "2026-12-18T19:39:14+00:00",
     "matched_in": "title"
+   }
+  ],
+  "guillermo-shinno-huamani": [
+   {
+    "title": "Guillermo Shinno tras promulgar Ley MAPE: \"desde el 1 de enero toda minería ilegal va a ser castigada y perseguida”",
+    "url": "https://rpp.pe/economia/economia/guillermo-shinno-tras-promulgar-ley-mape-toda-la-mineria-ilegal-que-sea-detectada-va-a-ser-castigada-y-perseguida-desde-el-1-de-enero-noticia-1723482",
+    "source": "RPP",
+    "published": "2026-12-18T17:46:48-05:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Gobierno de Fujimori promulga Ley MAPE y dice “adiós” al Reinfo",
+    "url": "https://gestion.pe/economia/ley-mape-gobierno-de-keiko-fujimori-promulga-la-ley-y-le-dice-adios-al-reinfo-que-sigue-ahora-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-18T22:08:36+00:00",
+    "matched_in": "summary"
    }
   ],
   "juan-manuel-kosme-sheput-moore": [
