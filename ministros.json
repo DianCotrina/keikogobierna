@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T10:29:37+00:00",
+ "generated": "2026-12-19T15:42:42+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -121,17 +121,10 @@
   ],
   "guillermo-shinno-huamani": [
    {
-    "title": "Guillermo Shinno tras promulgar Ley MAPE: \"desde el 1 de enero toda minería ilegal va a ser castigada y perseguida”",
-    "url": "https://rpp.pe/economia/economia/guillermo-shinno-tras-promulgar-ley-mape-toda-la-mineria-ilegal-que-sea-detectada-va-a-ser-castigada-y-perseguida-desde-el-1-de-enero-noticia-1723482",
-    "source": "RPP",
-    "published": "2026-12-18T17:46:48-05:00",
-    "matched_in": "title"
-   },
-   {
     "title": "Gobierno de Fujimori promulga Ley MAPE y dice “adiós” al Reinfo",
     "url": "https://gestion.pe/economia/ley-mape-gobierno-de-keiko-fujimori-promulga-la-ley-y-le-dice-adios-al-reinfo-que-sigue-ahora-noticia/",
     "source": "Gestión",
-    "published": "2026-12-18T22:08:36+00:00",
+    "published": "2026-12-19T12:22:13+00:00",
     "matched_in": "summary"
    }
   ],
