@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T20:02:35+00:00",
+ "generated": "2026-12-20T01:42:53+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -30,29 +30,6 @@
     "source": "La República",
     "published": "2026-12-18T10:55:45+00:00",
     "matched_in": "title"
-   },
-   {
-    "title": "Ministra de Desarrollo e Inclusión Social renuncia: ¿Quiénes están en el bolo para sucederla?",
-    "url": "https://elcomercio.pe/politica/ministra-de-desarrollo-e-inclusion-social-renuncia-quienes-estan-en-el-bolo-para-sucederla-keiko-fujimori-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-17T23:33:00+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Renuncia ministra de Desarrollo e Inclusión Social: Maritza Canales es la segunda baja del gabinete Galarreta",
-    "url": "https://larepublica.pe/politica/2026/12/17/renuncia-ministra-de-desarrollo-e-inclusion-social-maritza-canales-es-la-segunda-baja-del-gabinete-galarreta-hnews-1505316",
-    "source": "La República",
-    "published": "2026-12-17T21:09:56+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "marco-antonio-vinelli-ruiz": [
-   {
-    "title": "Ministro Marco Vinelli: “Siempre va a existir riesgo [de racionar agua], depende de la magnitud del evento”",
-    "url": "https://elcomercio.pe/politica/entrevista-marco-vinelli-ministro-de-desarrollo-agrario-y-riego-siempre-va-a-existir-riesgo-de-racionar-agua-depende-de-la-magnitud-del-evento-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-17T21:32:35+00:00",
-    "matched_in": "title"
    }
   ],
   "alfonso-carlos-espa-y-garces-alvear": [
@@ -60,7 +37,34 @@
     "title": "Gobierno de Fujimori autoriza a Espá un viaje de cuatro días a EE.UU. para visitar la fábrica de los aviones de combate F-16",
     "url": "https://larepublica.pe/politica/2026/12/18/gobierno-de-fujimori-autoriza-a-espa-un-viaje-de-cuatro-dias-a-eeuu-para-visitar-la-fabrica-de-los-aviones-de-combate-f16-hnews-1099890",
     "source": "La República",
-    "published": "2026-12-19T00:31:42+00:00",
+    "published": "2026-12-20T00:01:09+00:00",
+    "matched_in": "title"
+   }
+  ],
+  "mauricio-fernando-arnillas-gonzalez": [
+   {
+    "title": "Huancavelica: Gobierno entregará bono mensual de S/500 a familias afectadas por fatal deslizamiento de rocas y lodo",
+    "url": "https://rpp.pe/peru/actualidad/huancavelica-gobierno-entregara-bono-mensual-de-s-500-a-familias-afectadas-por-fatal-deslizamiento-de-rocas-y-lodo-noticia-1723588",
+    "source": "RPP",
+    "published": "2026-12-19T18:00:31-05:00",
+    "matched_in": "summary"
+   }
+  ],
+  "guillermo-shinno-huamani": [
+   {
+    "title": "Gobierno de Fujimori promulga Ley MAPE y dice “adiós” al Reinfo",
+    "url": "https://gestion.pe/economia/ley-mape-gobierno-de-keiko-fujimori-promulga-la-ley-y-le-dice-adios-al-reinfo-que-sigue-ahora-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-19T12:22:13+00:00",
+    "matched_in": "summary"
+   }
+  ],
+  "jose-antonio-chang-escobedo": [
+   {
+    "title": "Ministro de Educación plantea reforzar en los colegios la enseñanza sobre el terrorismo",
+    "url": "https://gestion.pe/peru/ministro-de-educacion-plantea-reforzar-ensenanza-sobre-terrorismo-en-los-colegios-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-18T19:39:14+00:00",
     "matched_in": "title"
    }
   ],
@@ -70,38 +74,6 @@
     "url": "https://gestion.pe/peru/politica/ninos-de-cualquier-distrito-de-lima-podran-vacunarse-contra-el-dengue-noticia/",
     "source": "Gestión",
     "published": "2026-12-18T19:30:07+00:00",
-    "matched_in": "summary"
-   },
-   {
-    "title": "Luis Dyer enfrenta reclamos en Madre de Dios por crisis del dengue y falta de atención hospitalaria",
-    "url": "https://larepublica.pe/politica/2026/12/17/luis-dyer-enfrenta-reclamos-en-madre-de-dios-por-crisis-del-dengue-y-falta-de-atencion-hospitalaria-hnews-499630",
-    "source": "La República",
-    "published": "2026-12-18T00:02:15+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "jose-antonio-chang-escobedo": [
-   {
-    "title": "¿Qué pasará con las clases durante El Niño? Ministro Chang explica las medidas previstas",
-    "url": "https://rpp.pe/campanas/contenido-patrocinado/que-pasara-con-las-clases-durante-el-nino-ministro-chang-explica-las-medidas-previstas-noticia-1723495",
-    "source": "RPP",
-    "published": "2026-12-18T19:30:29-05:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Ministro de Educación plantea reforzar en los colegios la enseñanza sobre el terrorismo",
-    "url": "https://gestion.pe/peru/ministro-de-educacion-plantea-reforzar-ensenanza-sobre-terrorismo-en-los-colegios-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-18T19:39:14+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "guillermo-shinno-huamani": [
-   {
-    "title": "Gobierno de Fujimori promulga Ley MAPE y dice “adiós” al Reinfo",
-    "url": "https://gestion.pe/economia/ley-mape-gobierno-de-keiko-fujimori-promulga-la-ley-y-le-dice-adios-al-reinfo-que-sigue-ahora-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-19T12:22:13+00:00",
     "matched_in": "summary"
    }
   ]
