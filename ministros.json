@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T15:57:49+00:00",
+ "generated": "2026-12-20T20:28:56+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -27,39 +27,12 @@
     "matched_in": "title"
    }
   ],
-  "mauricio-fernando-arnillas-gonzalez": [
-   {
-    "title": "Huancavelica: Gobierno entregará bono mensual de S/500 a familias afectadas por fatal deslizamiento de rocas y lodo",
-    "url": "https://rpp.pe/peru/actualidad/huancavelica-gobierno-entregara-bono-mensual-de-s-500-a-familias-afectadas-por-fatal-deslizamiento-de-rocas-y-lodo-noticia-1723588",
-    "source": "RPP",
-    "published": "2026-12-19T18:00:31-05:00",
-    "matched_in": "summary"
-   }
-  ],
   "guillermo-shinno-huamani": [
    {
     "title": "Gobierno de Fujimori promulga Ley MAPE y dice “adiós” al Reinfo",
     "url": "https://gestion.pe/economia/ley-mape-gobierno-de-keiko-fujimori-promulga-la-ley-y-le-dice-adios-al-reinfo-que-sigue-ahora-noticia/",
     "source": "Gestión",
     "published": "2026-12-19T12:22:13+00:00",
-    "matched_in": "summary"
-   }
-  ],
-  "jose-antonio-chang-escobedo": [
-   {
-    "title": "Ministro de Educación plantea reforzar en los colegios la enseñanza sobre el terrorismo",
-    "url": "https://gestion.pe/peru/ministro-de-educacion-plantea-reforzar-ensenanza-sobre-terrorismo-en-los-colegios-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-18T19:39:14+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "luis-williams-dyer-fernandez": [
-   {
-    "title": "Niños de cualquier distrito de Lima podrán vacunarse contra el dengue",
-    "url": "https://gestion.pe/peru/politica/ninos-de-cualquier-distrito-de-lima-podran-vacunarse-contra-el-dengue-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-18T19:30:07+00:00",
     "matched_in": "summary"
    }
   ]
