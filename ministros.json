@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T01:52:06+00:00",
+ "generated": "2026-12-21T12:41:00+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -18,13 +18,20 @@
     "matched_in": "title"
    }
   ],
-  "guillermo-shinno-huamani": [
+  "marco-antonio-vinelli-ruiz": [
    {
-    "title": "Gobierno de Fujimori promulga Ley MAPE y dice “adiós” al Reinfo",
-    "url": "https://gestion.pe/economia/ley-mape-gobierno-de-keiko-fujimori-promulga-la-ley-y-le-dice-adios-al-reinfo-que-sigue-ahora-noticia/",
+    "title": "El Niño deja 30,000 hectáreas perdidas: Gobierno evalúa S/ 30 millones en indemnizaciones",
+    "url": "https://gestion.pe/peru/el-nino-deja-30000-hectareas-perdidas-gobierno-evalua-s-30-millones-en-indemnizaciones-noticia/",
     "source": "Gestión",
-    "published": "2026-12-19T12:22:13+00:00",
+    "published": "2026-12-21T11:04:00+00:00",
     "matched_in": "summary"
+   },
+   {
+    "title": "Ministro de Desarrollo Agrario estimó en 5 500 las familias damnificadas y 30 000 las hectáreas perdidas por El Niño",
+    "url": "https://rpp.pe/politica/gobierno/fenomeno-el-nino-5-500-familias-damnificadas-y-30-000-ha-perdidas-noticia-1723720",
+    "source": "RPP",
+    "published": "2026-12-20T22:33:31-05:00",
+    "matched_in": "title"
    }
   ]
  }
