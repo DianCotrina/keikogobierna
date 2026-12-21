@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T12:41:00+00:00",
+ "generated": "2026-12-21T23:28:20+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -11,10 +11,79 @@
  "ministers": {
   "alfonso-carlos-espa-y-garces-alvear": [
    {
+    "title": "Canciller tras rechazo a censura en el Congreso: “Ya pasamos la página política (…) quiero invocar a mantener ese espíritu de unidad”",
+    "url": "https://elcomercio.pe/politica/gobierno/canciller-carlos-espa-tras-rechazo-a-censura-ya-pasamos-la-pagina-politica-quiero-invocar-a-mantener-ese-espiritu-de-alegria-y-de-unidad-papa-leon-xiv-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-21T23:16:26+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Visita del papa León XIV a Perú generó impacto económico de US$ 196 millones",
+    "url": "https://gestion.pe/peru/visita-del-papa-leon-xiv-a-peru-genero-impacto-economico-de-us-196-millones-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-21T20:52:00+00:00",
+    "matched_in": "summary"
+   },
+   {
+    "title": "Carlos Espá asegura que la visita de León XIV en el Perú \"fue la mejor\", pese a fallas técnicas en la misa",
+    "url": "https://larepublica.pe/politica/2026/12/21/carlos-espa-asegura-que-la-visita-de-leon-xiv-en-el-peru-fue-la-mejor-pese-a-fallas-tecnicas-en-la-misa-hnews-1834560",
+    "source": "La República",
+    "published": "2026-12-21T18:10:31+00:00",
+    "matched_in": "title"
+   },
+   {
     "title": "Gobierno de Fujimori autoriza a Espá un viaje de cuatro días a EE.UU. para visitar la fábrica de los aviones de combate F-16",
     "url": "https://larepublica.pe/politica/2026/12/18/gobierno-de-fujimori-autoriza-a-espa-un-viaje-de-cuatro-dias-a-eeuu-para-visitar-la-fabrica-de-los-aviones-de-combate-f16-hnews-1099890",
     "source": "La República",
     "published": "2026-12-20T00:01:09+00:00",
+    "matched_in": "title"
+   }
+  ],
+  "mauricio-fernando-arnillas-gonzalez": [
+   {
+    "title": "Ministro de Vivienda pierde los papeles tras ser abucheado en Piura: “No diga cosas que no son”",
+    "url": "https://larepublica.pe/politica/2026/12/21/ministro-de-vivienda-pierde-los-papeles-tras-ser-abucheado-en-piura-no-diga-cosas-que-no-son-hnews-496188",
+    "source": "La República",
+    "published": "2026-12-21T17:42:25+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Vecinos de Ignacio Merino enfrentan al ministro de Vivienda y lo tildan de \"mentiroso\" al negar que llegó tarde a Piura",
+    "url": "https://larepublica.pe/politica/2026/12/21/vecinos-de-ignacio-merino-enfrentan-al-ministro-de-vivienda-y-lo-tildan-de-mentiroso-al-negar-que-llego-tarde-a-piura-hnews-1304814",
+    "source": "La República",
+    "published": "2026-12-21T17:01:44+00:00",
+    "matched_in": "title"
+   }
+  ],
+  "luis-williams-dyer-fernandez": [
+   {
+    "title": "Este 24 de diciembre inicia vacunación contra el dengue en todos los distritos de Lima Metropolitana, anuncia Minsa",
+    "url": "https://rpp.pe/lima/actualidad/este-24-de-diciembre-inicia-vacunacion-contra-el-dengue-en-todos-los-distritos-de-lima-metropolitana-anuncia-luis-dyer-noticia-1723819",
+    "source": "RPP",
+    "published": "2026-12-21T16:28:01-05:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Minsa anuncia llegada de lote de 350 mil dosis de vacunas contra el dengue para mañana y ampliación de camas UCI",
+    "url": "https://rpp.pe/politica/gobierno/minsa-anuncia-llegada-de-lote-de-350-mil-dosis-de-vacunas-contra-el-dengue-para-manana-y-ampliacion-de-camas-uci-noticia-1723813",
+    "source": "RPP",
+    "published": "2026-12-21T15:53:10-05:00",
+    "matched_in": "title"
+   }
+  ],
+  "alberto-ismael-beingolea-delgado": [
+   {
+    "title": "Beingolea no descarta cierre del LUM por riesgo de derrumbe en acantilado de la Costa Verde",
+    "url": "https://gestion.pe/peru/politica/ministro-alberto-beingolea-no-descarta-cierre-del-lum-por-riesgo-de-derrumbe-en-acantilado-de-la-costa-verde-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-21T20:36:01+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Alberto Beingolea no descarta cierre de local del LUM tras informe de peligro de derrumbe de Ingemmet",
+    "url": "https://rpp.pe/politica/gobierno/alberto-beingolea-no-descarta-cierre-de-local-del-lum-tras-informe-de-peligro-de-derrumbe-de-ingemmet-noticia-1723764",
+    "source": "RPP",
+    "published": "2026-12-21T12:14:14-05:00",
     "matched_in": "title"
    }
   ],
@@ -25,13 +94,6 @@
     "source": "Gestión",
     "published": "2026-12-21T11:04:00+00:00",
     "matched_in": "summary"
-   },
-   {
-    "title": "Ministro de Desarrollo Agrario estimó en 5 500 las familias damnificadas y 30 000 las hectáreas perdidas por El Niño",
-    "url": "https://rpp.pe/politica/gobierno/fenomeno-el-nino-5-500-familias-damnificadas-y-30-000-ha-perdidas-noticia-1723720",
-    "source": "RPP",
-    "published": "2026-12-20T22:33:31-05:00",
-    "matched_in": "title"
    }
   ]
  }
