@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T12:26:40+00:00",
+ "generated": "2026-12-22T21:49:29+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -14,28 +14,21 @@
     "title": "Ernesto Álvarez, ministro de Justicia y DD.HH.: “Se ha pensado en hacer dos cárceles nuevas, desde cero”",
     "url": "https://elcomercio.pe/politica/entrevista-ernesto-alvarez-ministro-de-justicia-y-ddhh-se-ha-pensado-en-hacer-dos-carceles-nuevas-desde-cero-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-22T12:12:43+00:00",
+    "published": "2026-12-22T19:20:00+00:00",
     "matched_in": "title"
    },
    {
-    "title": "Ministro Álvarez dijo que Estados Unidos ofreció apoyo para construir megacárceles modulares",
-    "url": "https://gestion.pe/peru/politica/ministro-dd-justicia-ernesto-alvarez-dijo-que-estados-unidos-ofrecio-apoyo-para-construir-megacarceles-modulares-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-22T05:56:00+00:00",
+    "title": "Ministro de Justicia descarta indulto para Alejandro Toledo y señala que prisión domiciliaria depende del PJ",
+    "url": "https://larepublica.pe/politica/2026/12/22/ministro-de-justicia-descarta-indulto-para-alejandro-toledo-y-senala-que-prision-domiciliaria-depende-del-pj-hnews-249986",
+    "source": "La República",
+    "published": "2026-12-22T17:52:14+00:00",
     "matched_in": "title"
    },
    {
-    "title": "Ministro Álvarez considera inadmisible indulto a Alejandro Toledo: “Es impunidad”",
-    "url": "https://gestion.pe/peru/politica/ministro-ernesto-alvarez-considera-inadmisible-indulto-a-alejandro-toledo-es-impunidad-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-22T05:48:00+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Ministro de Justicia dice que \"no cabe el indulto\" a Alejandro Toledo y aclara que una prisión domiciliaria es decisión del Poder Judicial",
-    "url": "https://rpp.pe/politica/gobierno/ministro-de-justicia-dice-que-no-cabe-el-indulto-a-alejandro-toledo-y-aclara-que-una-prision-domiciliaria-es-decision-del-poder-judicial-noticia-1723848",
-    "source": "RPP",
-    "published": "2026-12-21T22:22:14-05:00",
+    "title": "Embajada de EE.UU. ofreció construir “megacárceles prefabricadas”, afirmó el ministro de Justicia",
+    "url": "https://www.infobae.com/peru/2026/12/22/embajada-de-eeuu-ofrecio-construir-megacarceles-prefabricadas-afirmo-el-ministro-de-justicia/",
+    "source": "Infobae",
+    "published": "2026-12-22T16:25:18+00:00",
     "matched_in": "title"
    },
    {
@@ -44,23 +37,34 @@
     "source": "El Comercio",
     "published": "2026-12-22T02:26:29+00:00",
     "matched_in": "title"
+   }
+  ],
+  "juan-manuel-kosme-sheput-moore": [
+   {
+    "title": "Ministro de Trabajo saluda decisión del Congreso de suspender por 120 días a Heber López por manejar en estado de ebriedad",
+    "url": "https://rpp.pe/politica/gobierno/ministro-de-trabajo-saluda-decision-del-congreso-de-suspender-por-120-dias-a-heber-lopez-por-manejar-en-estado-de-ebriedad-noticia-1723936",
+    "source": "RPP",
+    "published": "2026-12-22T13:54:23-05:00",
+    "matched_in": "title"
    },
    {
-    "title": "Ministro Álvarez dice que la Embajada de EE. UU. ha ofrecido apoyo a Perú para la construcción de megacárceles prefabricadas",
-    "url": "https://rpp.pe/peru/actualidad/ministro-alvarez-dice-que-la-embajada-de-ee-uu-ha-ofrecido-apoyo-a-peru-para-la-construccion-de-megacarceles-prefabricadas-noticia-1723844",
-    "source": "RPP",
-    "published": "2026-12-21T21:00:57-05:00",
+    "title": "Juan Sheput respalda suspensión de 120 días al diputado Heber López: “Me parece la correcta”",
+    "url": "https://elcomercio.pe/politica/gobierno/juan-sheput-respalda-suspension-de-120-dias-al-diputado-heber-lopez-me-parece-la-correcta-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-22T18:18:51+00:00",
+    "matched_in": "title"
+   }
+  ],
+  "guillermo-shinno-huamani": [
+   {
+    "title": "Guillermo Shinno: Gobierno otorga licencia sin goce de haber a ministro de Energía y Minas hasta el 3 de enero",
+    "url": "https://elcomercio.pe/politica/gobierno/ministro-de-energia-y-minas-guillermo-shinno-pide-licencia-sin-goce-de-haber-hasta-el-3-de-enero-y-dos-ministros-asumiran-el-minem-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-22T13:42:30+00:00",
     "matched_in": "title"
    }
   ],
   "alfonso-carlos-espa-y-garces-alvear": [
-   {
-    "title": "Visita del papa León XIV a Perú generó impacto económico de US$ 196 millones",
-    "url": "https://gestion.pe/peru/visita-del-papa-leon-xiv-a-peru-genero-impacto-economico-de-us-196-millones-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-22T05:10:00+00:00",
-    "matched_in": "summary"
-   },
    {
     "title": "Canciller tras rechazo a censura en el Congreso: “Ya pasamos la página política (…) quiero invocar a mantener ese espíritu de unidad”",
     "url": "https://elcomercio.pe/politica/gobierno/canciller-carlos-espa-tras-rechazo-a-censura-ya-pasamos-la-pagina-politica-quiero-invocar-a-mantener-ese-espiritu-de-alegria-y-de-unidad-papa-leon-xiv-ultimas-noticia/",
@@ -73,6 +77,64 @@
     "url": "https://larepublica.pe/politica/2026/12/21/carlos-espa-asegura-que-la-visita-de-leon-xiv-en-el-peru-fue-la-mejor-pese-a-fallas-tecnicas-en-la-misa-hnews-1834560",
     "source": "La República",
     "published": "2026-12-21T18:10:31+00:00",
+    "matched_in": "title"
+   }
+  ],
+  "elmer-rafael-cuba-bustinza": [
+   {
+    "title": "Elmer Cuba: “Lo que va a ocurrir en los próximos días [con el fenómeno de El Niño] es una prueba para los peruanos”",
+    "url": "https://elcomercio.pe/economia/elmer-cuba-lo-que-va-a-ocurrir-en-los-proximos-dias-es-una-prueba-a-los-peruanos-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-22T21:10:42+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "MEF llevará al TC la ley CAFAE que beneficia a trabajadores de gobiernos regionales",
+    "url": "https://gestion.pe/economia/mef-llevara-ante-el-tribunal-constitucional-la-ley-cafae-que-beneficia-a-trabajadores-de-gobiernos-regionales-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-22T20:14:46+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "El Niño: MEF dice que este es el peor fenómeno y restaría 2.7 puntos al PBI entre 2026 y 2027",
+    "url": "https://gestion.pe/economia/el-nino-mef-dice-que-este-es-el-peor-fenomeno-y-restaria-27-puntos-al-pbi-entre-2026-y-2027-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-22T17:45:36+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "MEF actualiza impacto de El Niño: restará 2,7 puntos a la economía peruana hasta el 2027, más que lo previsto por el BCR",
+    "url": "https://rpp.pe/economia/economia/mef-actualiza-impacto-de-el-nino-restara-27-puntos-a-la-economia-peruana-hasta-el-2027-mas-que-lo-previsto-por-el-bcr-noticia-1723927",
+    "source": "RPP",
+    "published": "2026-12-22T12:45:17-05:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "MEF vs. El Niño: bonos y otras tres medidas para enfrentar el golpe del fenómeno",
+    "url": "https://gestion.pe/economia/mef-contra-el-nino-las-cuatro-medidas-para-enfrentar-el-golpe-del-fenomeno-climatico-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-22T17:43:20+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Bono FEN de S/200 y S/500: ¿Cuándo se pagarán los apoyos económicos, según el MEF?",
+    "url": "https://www.infobae.com/peru/2026/12/22/bono-fen-de-s200-y-s500-cuando-se-pagaran-los-apoyos-economicos-segun-el-mef/",
+    "source": "Infobae",
+    "published": "2026-12-22T17:42:17+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "MEF ya no llevará al Tribunal Constitucional la ley de gratificaciones para trabajadores CAS, pero sí cuestionará norma del CAFAE",
+    "url": "https://rpp.pe/economia/economia/mef-ya-no-llevara-al-tc-la-ley-de-gratificaciones-para-trabajadores-cas-pero-si-cuestionara-norma-del-cafae-noticia-1723917",
+    "source": "RPP",
+    "published": "2026-12-22T11:47:28-05:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "CAFAE: MEF llevará al Tribunal Constitucional la ley de homologación para trabajadores administrativos del Estado",
+    "url": "https://www.infobae.com/peru/2026/12/22/cafae-mef-llevara-al-tribunal-constitucional-la-ley-de-homologacion-para-trabajadores-administrativos-del-estado/",
+    "source": "Infobae",
+    "published": "2026-12-22T16:20:23+00:00",
     "matched_in": "title"
    }
   ],
@@ -92,40 +154,29 @@
     "matched_in": "title"
    }
   ],
-  "luis-fernando-galarreta-velarde": [
-   {
-    "title": "Luis Galarreta defiende el rol de Héctor Flores en el entorno presidencial: \"No hay nada turbio\"",
-    "url": "https://rpp.pe/politica/gobierno/luis-galarreta-defiende-a-hector-flores-explica-su-relacion-con-keiko-fujimori-y-niega-presiones-en-el-inei-noticia-1723851",
-    "source": "RPP",
-    "published": "2026-12-21T23:18:24-05:00",
-    "matched_in": "title"
-   }
-  ],
   "luis-williams-dyer-fernandez": [
    {
-    "title": "Este 24 de diciembre inicia vacunación contra el dengue en todos los distritos de Lima Metropolitana, anuncia Minsa",
-    "url": "https://rpp.pe/lima/actualidad/este-24-de-diciembre-inicia-vacunacion-contra-el-dengue-en-todos-los-distritos-de-lima-metropolitana-anuncia-luis-dyer-noticia-1723819",
+    "title": "Callao pide vacunas contra el dengue y prohíbe armar piscinas en las calles como medida de prevención",
+    "url": "https://rpp.pe/peru/actualidad/callao-pide-vacunas-contra-el-dengue-y-prohibe-armar-piscinas-en-las-calles-como-medida-de-prevencion-noticia-1723924",
     "source": "RPP",
-    "published": "2026-12-21T16:28:01-05:00",
-    "matched_in": "title"
+    "published": "2026-12-22T12:37:52-05:00",
+    "matched_in": "summary"
    }
   ],
-  "alberto-ismael-beingolea-delgado": [
+  "marco-antonio-vinelli-ruiz": [
    {
-    "title": "Beingolea no descarta cierre del LUM por riesgo de derrumbe en acantilado de la Costa Verde",
-    "url": "https://gestion.pe/peru/politica/ministro-alberto-beingolea-no-descarta-cierre-del-lum-por-riesgo-de-derrumbe-en-acantilado-de-la-costa-verde-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-22T01:36:00+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "elmer-rafael-cuba-bustinza": [
+    "title": "Tragedia en Puno: la lista de heridos que dejó el huaico en San Gabán, entre ellos menores de edad",
+    "url": "https://www.infobae.com/peru/2026/12/22/tragedia-en-puno-la-lista-de-heridos-que-dejo-el-huaico-en-san-gaban-entre-ellos-menores-de-edad/",
+    "source": "Infobae",
+    "published": "2026-12-22T17:28:30+00:00",
+    "matched_in": "summary"
+   },
    {
-    "title": "MEF: recursos para enfrentar el dengue estarán disponibles desde el miércoles",
-    "url": "https://gestion.pe/peru/mef-recursos-para-enfrentar-el-dengue-estaran-disponibles-desde-este-miercoles-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-22T01:24:00+00:00",
-    "matched_in": "title"
+    "title": "Comando FEN informó sobre puntos críticos y acciones de prevención frente al Fenómeno El Niño en Lima",
+    "url": "https://rpp.pe/peru/actualidad/comando-fen-informa-sobre-puntos-criticos-y-acciones-de-prevencion-frente-al-fenomeno-el-nino-en-lima-en-vivo-live-3770",
+    "source": "RPP",
+    "published": "2026-12-22T08:53:49-05:00",
+    "matched_in": "summary"
    }
   ]
  }
