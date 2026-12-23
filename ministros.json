@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T03:08:10+00:00",
+ "generated": "2026-12-23T12:00:51+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -41,13 +41,6 @@
     "matched_in": "summary"
    },
    {
-    "title": "Ministro de Trabajo saluda decisión del Congreso de suspender por 120 días a Heber López por manejar en estado de ebriedad",
-    "url": "https://rpp.pe/politica/gobierno/ministro-de-trabajo-saluda-decision-del-congreso-de-suspender-por-120-dias-a-heber-lopez-por-manejar-en-estado-de-ebriedad-noticia-1723936",
-    "source": "RPP",
-    "published": "2026-12-22T13:54:23-05:00",
-    "matched_in": "title"
-   },
-   {
     "title": "Juan Sheput respalda suspensión de 120 días al diputado Heber López: “Me parece la correcta”",
     "url": "https://elcomercio.pe/politica/gobierno/juan-sheput-respalda-suspension-de-120-dias-al-diputado-heber-lopez-me-parece-la-correcta-ultimas-noticia/",
     "source": "El Comercio",
@@ -60,7 +53,7 @@
     "title": "Fenómeno de El Niño: Ministro Shinno pide a la ciudadanía moderar su consumo de electricidad entre el mediodía y 5:00 p.m.",
     "url": "https://elcomercio.pe/economia/peru/fenomeno-de-el-nino-ministro-shinno-pide-a-la-ciudadania-moderar-el-consumo-de-electricidad-entre-el-mediodia-y-500-pm-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-23T02:03:30+00:00",
+    "published": "2026-12-23T04:26:00+00:00",
     "matched_in": "title"
    },
    {
@@ -75,13 +68,6 @@
     "url": "https://www.infobae.com/peru/2026/12/22/gobierno-declara-en-emergencia-el-sistema-electrico-por-alta-demanda-de-energia-ante-el-fenomeno-el-nino-y-anuncia-medidas/",
     "source": "Infobae",
     "published": "2026-12-22T23:33:59+00:00",
-    "matched_in": "summary"
-   },
-   {
-    "title": "Keiko Fujimori anuncia decreto supremo para declarar en emergencia el sistema eléctrico por El Niño",
-    "url": "https://elcomercio.pe/economia/peru/fenomeno-el-nino-keiko-fujimori-anuncia-decreto-supremo-para-declarar-en-emergencia-el-sistema-electrico-en-el-peru-guillermo-shinno-minem-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-22T23:26:44+00:00",
     "matched_in": "summary"
    },
    {
@@ -110,10 +96,17 @@
   ],
   "elmer-rafael-cuba-bustinza": [
    {
+    "title": "Bono FEN de S/200 y S/500: ¿Cuándo se pagarán los apoyos económicos, según el MEF?",
+    "url": "https://www.infobae.com/peru/2026/12/22/bono-fen-de-s200-y-s500-cuando-se-pagaran-los-apoyos-economicos-segun-el-mef/",
+    "source": "Infobae",
+    "published": "2026-12-23T11:34:37+00:00",
+    "matched_in": "title"
+   },
+   {
     "title": "Elmer Cuba: “Lo que va a ocurrir en los próximos días [con el fenómeno de El Niño] es una prueba para los peruanos”",
     "url": "https://elcomercio.pe/economia/elmer-cuba-lo-que-va-a-ocurrir-en-los-proximos-dias-es-una-prueba-a-los-peruanos-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-23T01:15:30+00:00",
+    "published": "2026-12-23T03:15:00+00:00",
     "matched_in": "title"
    },
    {
@@ -128,20 +121,6 @@
     "url": "https://gestion.pe/economia/mef-llevara-ante-el-tribunal-constitucional-la-ley-cafae-que-beneficia-a-trabajadores-de-gobiernos-regionales-noticia/",
     "source": "Gestión",
     "published": "2026-12-22T20:14:46+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "El Niño: MEF dice que este es el peor fenómeno y restaría 2.7 puntos al PBI entre 2026 y 2027",
-    "url": "https://gestion.pe/economia/el-nino-mef-dice-que-este-es-el-peor-fenomeno-y-restaria-27-puntos-al-pbi-entre-2026-y-2027-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-22T17:45:36+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "MEF vs. El Niño: bonos y otras tres medidas para enfrentar el golpe del fenómeno",
-    "url": "https://gestion.pe/economia/mef-contra-el-nino-las-cuatro-medidas-para-enfrentar-el-golpe-del-fenomeno-climatico-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-22T17:43:20+00:00",
     "matched_in": "title"
    }
   ],
@@ -158,6 +137,31 @@
     "url": "https://larepublica.pe/politica/2026/12/21/ministro-de-vivienda-pierde-los-papeles-tras-ser-abucheado-en-piura-no-diga-cosas-que-no-son-hnews-496188",
     "source": "La República",
     "published": "2026-12-22T01:26:42+00:00",
+    "matched_in": "title"
+   }
+  ],
+  "alberto-ismael-beingolea-delgado": [
+   {
+    "title": "Alberto Beingolea confirmó que Ruth Shady debe dejar dirección en Caral por límite de edad",
+    "url": "https://rpp.pe/politica/gobierno/ruth-shady-dejara-direccion-de-caral-por-limite-de-edad-version-de-beingolea-noticia-1724018",
+    "source": "RPP",
+    "published": "2026-12-22T23:57:04-05:00",
+    "matched_in": "title"
+   }
+  ],
+  "luis-williams-dyer-fernandez": [
+   {
+    "title": "Minsa habilitará hospitales del Niño de Breña y San Borja para vacunar contra el dengue sin restricción de distrito",
+    "url": "https://rpp.pe/peru/actualidad/vacuna-contra-el-dengue-minsa-habilitara-dos-hospitales-en-lima-para-inmunizacion-sin-restriccion-de-distrito-noticia-1723267",
+    "source": "RPP",
+    "published": "2026-12-17T15:30:27-05:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Dengue en Perú: Minsa anuncia adelanto de un millón 150 mil vacunas para fines de diciembre",
+    "url": "https://rpp.pe/peru/actualidad/dengue-en-peru-minsa-anuncia-adelanto-de-un-millon-150-mil-vacunas-para-fines-de-diciembre-noticia-1723269",
+    "source": "RPP",
+    "published": "2026-12-17T15:00:26-05:00",
     "matched_in": "title"
    }
   ]
