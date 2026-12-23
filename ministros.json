@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T12:00:51+00:00",
+ "generated": "2026-12-23T21:50:40+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -14,7 +14,7 @@
     "title": "Ernesto Álvarez, ministro de Justicia y DD.HH.: “Se ha pensado en hacer dos cárceles nuevas, desde cero”",
     "url": "https://elcomercio.pe/politica/entrevista-ernesto-alvarez-ministro-de-justicia-y-ddhh-se-ha-pensado-en-hacer-dos-carceles-nuevas-desde-cero-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-22T19:20:00+00:00",
+    "published": "2026-12-23T16:19:39+00:00",
     "matched_in": "title"
    },
    {
@@ -34,11 +34,11 @@
   ],
   "juan-manuel-kosme-sheput-moore": [
    {
-    "title": "Gobierno reduce horario de trabajadores del sector público de 7 a.m. a 3 p.m. desde el 1 de enero para disminuir el consumo eléctrico",
-    "url": "https://rpp.pe/economia/economia/gobierno-reduce-horario-de-trabajadores-del-sector-publico-laboraran-de-7am-a-3pm-desde-el-1-de-enero-noticia-1723991",
-    "source": "RPP",
-    "published": "2026-12-22T17:36:36-05:00",
-    "matched_in": "summary"
+    "title": "Teletrabajo: nuevo reglamento reforzará controles sin quitar derechos a trabajadores, dice MTPE",
+    "url": "https://gestion.pe/economia/management-empleo/teletrabajo-nuevo-reglamento-reforzara-controles-sin-quitar-derechos-a-los-trabajadores-dice-mtpe-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-23T18:43:34+00:00",
+    "matched_in": "title"
    },
    {
     "title": "Juan Sheput respalda suspensión de 120 días al diputado Heber López: “Me parece la correcta”",
@@ -53,21 +53,14 @@
     "title": "Fenómeno de El Niño: Ministro Shinno pide a la ciudadanía moderar su consumo de electricidad entre el mediodía y 5:00 p.m.",
     "url": "https://elcomercio.pe/economia/peru/fenomeno-de-el-nino-ministro-shinno-pide-a-la-ciudadania-moderar-el-consumo-de-electricidad-entre-el-mediodia-y-500-pm-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-23T04:26:00+00:00",
+    "published": "2026-12-23T13:16:35+00:00",
     "matched_in": "title"
    },
    {
-    "title": "Gobierno declarará en emergencia el sistema eléctrico: cambio de horarios y otras medidas",
-    "url": "https://gestion.pe/economia/gobierno-de-keiko-fujimori-declarara-en-emergencia-el-sistema-electrico-que-significa-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-23T02:02:52+00:00",
-    "matched_in": "summary"
-   },
-   {
-    "title": "Gobierno declara en emergencia el sistema eléctrico por alta demanda de energía ante el Fenómeno El Niño y anuncia medidas",
-    "url": "https://www.infobae.com/peru/2026/12/22/gobierno-declara-en-emergencia-el-sistema-electrico-por-alta-demanda-de-energia-ante-el-fenomeno-el-nino-y-anuncia-medidas/",
-    "source": "Infobae",
-    "published": "2026-12-22T23:33:59+00:00",
+    "title": "Keiko Fujimori anuncia decreto supremo para declarar en emergencia el sistema eléctrico por El Niño",
+    "url": "https://elcomercio.pe/economia/peru/fenomeno-el-nino-keiko-fujimori-anuncia-decreto-supremo-para-declarar-en-emergencia-el-sistema-electrico-en-el-peru-guillermo-shinno-minem-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-22T23:26:44+00:00",
     "matched_in": "summary"
    },
    {
@@ -85,42 +78,46 @@
     "source": "El Comercio",
     "published": "2026-12-21T23:16:26+00:00",
     "matched_in": "title"
-   },
-   {
-    "title": "Carlos Espá asegura que la visita de León XIV en el Perú \"fue la mejor\", pese a fallas técnicas en la misa",
-    "url": "https://larepublica.pe/politica/2026/12/21/carlos-espa-asegura-que-la-visita-de-leon-xiv-en-el-peru-fue-la-mejor-pese-a-fallas-tecnicas-en-la-misa-hnews-1834560",
-    "source": "La República",
-    "published": "2026-12-21T18:10:31+00:00",
-    "matched_in": "title"
    }
   ],
   "elmer-rafael-cuba-bustinza": [
-   {
-    "title": "Bono FEN de S/200 y S/500: ¿Cuándo se pagarán los apoyos económicos, según el MEF?",
-    "url": "https://www.infobae.com/peru/2026/12/22/bono-fen-de-s200-y-s500-cuando-se-pagaran-los-apoyos-economicos-segun-el-mef/",
-    "source": "Infobae",
-    "published": "2026-12-23T11:34:37+00:00",
-    "matched_in": "title"
-   },
    {
     "title": "Elmer Cuba: “Lo que va a ocurrir en los próximos días [con el fenómeno de El Niño] es una prueba para los peruanos”",
     "url": "https://elcomercio.pe/economia/elmer-cuba-lo-que-va-a-ocurrir-en-los-proximos-dias-es-una-prueba-a-los-peruanos-noticia/",
     "source": "El Comercio",
     "published": "2026-12-23T03:15:00+00:00",
     "matched_in": "title"
-   },
+   }
+  ],
+  "alberto-ismael-beingolea-delgado": [
    {
-    "title": "MEF ve “muy poco probable” recesión por El Niño en 2027, pero alerta de otros riesgos",
-    "url": "https://gestion.pe/economia/mef-ve-muy-poco-probable-recesion-por-el-nino-en-2027-pero-alerta-de-otros-riesgos-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-22T21:44:53+00:00",
+    "title": "Ruth Shady señala que ministro Alberto Beingolea le pidió dejar la dirección de la Zona Arqueológica Caral",
+    "url": "https://larepublica.pe/politica/2026/12/23/ruth-shady-senala-que-ministro-alberto-beingolea-le-pidio-dejar-la-direccion-de-la-zona-arqueologica-caral-hnews-1953919",
+    "source": "La República",
+    "published": "2026-12-23T21:39:24+00:00",
     "matched_in": "title"
    },
    {
-    "title": "MEF llevará al TC la ley CAFAE que beneficia a trabajadores de gobiernos regionales",
-    "url": "https://gestion.pe/economia/mef-llevara-ante-el-tribunal-constitucional-la-ley-cafae-que-beneficia-a-trabajadores-de-gobiernos-regionales-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-22T20:14:46+00:00",
+    "title": "Ministro de Cultura plantea revisar el relato histórico del LUM: “La historia está mal contada en algunos aspectos”",
+    "url": "https://larepublica.pe/politica/2026/12/23/ministro-de-cultura-plantea-revisar-el-relato-historico-del-lum-la-historia-esta-mal-contada-en-algunos-aspectos-hnews-262269",
+    "source": "La República",
+    "published": "2026-12-23T13:26:51+00:00",
+    "matched_in": "title"
+   }
+  ],
+  "luis-fernando-galarreta-velarde": [
+   {
+    "title": "Keiko Fujimori se queda en Perú para liderar acciones contra El Niño y no asistirá a cena de Donald Trump",
+    "url": "https://www.infobae.com/peru/2026/12/23/keiko-fujimori-se-queda-en-peru-para-liderar-acciones-contra-el-nino-y-no-asistira-a-cena-de-donald-trump/",
+    "source": "Infobae",
+    "published": "2026-12-23T18:58:58+00:00",
+    "matched_in": "summary"
+   },
+   {
+    "title": "Keiko Fujimori no viajará a EE. UU. para encuentro con Trump: presidenta delega representación a premier Galarreta",
+    "url": "https://larepublica.pe/politica/2026/12/23/keiko-fujimori-no-viajara-a-ee-uu-para-encuentro-con-donald-trump-presidenta-delega-representacion-a-premier-luis-galarreta-hnews-724845",
+    "source": "La República",
+    "published": "2026-12-23T18:41:07+00:00",
     "matched_in": "title"
    }
   ],
@@ -140,29 +137,27 @@
     "matched_in": "title"
    }
   ],
-  "alberto-ismael-beingolea-delgado": [
+  "marco-antonio-vinelli-ruiz": [
    {
-    "title": "Alberto Beingolea confirmó que Ruth Shady debe dejar dirección en Caral por límite de edad",
-    "url": "https://rpp.pe/politica/gobierno/ruth-shady-dejara-direccion-de-caral-por-limite-de-edad-version-de-beingolea-noticia-1724018",
-    "source": "RPP",
-    "published": "2026-12-22T23:57:04-05:00",
-    "matched_in": "title"
-   }
-  ],
-  "luis-williams-dyer-fernandez": [
-   {
-    "title": "Minsa habilitará hospitales del Niño de Breña y San Borja para vacunar contra el dengue sin restricción de distrito",
-    "url": "https://rpp.pe/peru/actualidad/vacuna-contra-el-dengue-minsa-habilitara-dos-hospitales-en-lima-para-inmunizacion-sin-restriccion-de-distrito-noticia-1723267",
-    "source": "RPP",
-    "published": "2026-12-17T15:30:27-05:00",
+    "title": "El Niño: “No se puede declarar emergencia nivel 5 de manera preventiva”, afirma ministro Vinelli",
+    "url": "https://gestion.pe/peru/el-nino-no-se-puede-declarar-emergencia-nivel-5-de-manera-preventiva-afirma-ministro-vinelli-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-23T20:42:00+00:00",
     "matched_in": "title"
    },
    {
-    "title": "Dengue en Perú: Minsa anuncia adelanto de un millón 150 mil vacunas para fines de diciembre",
-    "url": "https://rpp.pe/peru/actualidad/dengue-en-peru-minsa-anuncia-adelanto-de-un-millon-150-mil-vacunas-para-fines-de-diciembre-noticia-1723269",
-    "source": "RPP",
-    "published": "2026-12-17T15:00:26-05:00",
+    "title": "Perú no puede declarar emergencia nivel 5 de forma preventiva, según ministro Vinelli",
+    "url": "https://www.infobae.com/peru/2026/12/23/peru-no-puede-declarar-emergencia-nivel-5-de-forma-preventiva-segun-ministro-vinelli/",
+    "source": "Infobae",
+    "published": "2026-12-23T18:08:49+00:00",
     "matched_in": "title"
+   },
+   {
+    "title": "Tragedia en Puno: lista de heridos y fallecidos que dejó el huaico en San Gabán",
+    "url": "https://www.infobae.com/peru/2026/12/22/tragedia-en-puno-la-lista-de-heridos-que-dejo-el-huaico-en-san-gaban-entre-ellos-menores-de-edad/",
+    "source": "Infobae",
+    "published": "2026-12-23T17:37:03+00:00",
+    "matched_in": "summary"
    }
   ]
  }
