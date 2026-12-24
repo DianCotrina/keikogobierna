@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T03:01:13+00:00",
+ "generated": "2026-12-24T12:09:46+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -27,6 +27,13 @@
   ],
   "juan-manuel-kosme-sheput-moore": [
    {
+    "title": "Ministro de Trabajo, Juan Sheput defendió nuevo horario estatal y negó que sea un privilegio",
+    "url": "https://www.infobae.com/peru/2026/12/24/ministro-de-trabajo-juan-sheput-defendio-nuevo-horario-estatal-y-nego-que-sea-un-privilegio/",
+    "source": "Infobae",
+    "published": "2026-12-24T11:42:49+00:00",
+    "matched_in": "title"
+   },
+   {
     "title": "Teletrabajo: nuevo reglamento reforzará controles sin quitar derechos a trabajadores, dice MTPE",
     "url": "https://gestion.pe/economia/management-empleo/teletrabajo-nuevo-reglamento-reforzara-controles-sin-quitar-derechos-a-los-trabajadores-dice-mtpe-noticia/",
     "source": "Gestión",
@@ -43,33 +50,10 @@
   ],
   "guillermo-shinno-huamani": [
    {
-    "title": "Fenómeno de El Niño: Ministro Shinno pide a la ciudadanía moderar su consumo de electricidad entre el mediodía y 5:00 p.m.",
-    "url": "https://elcomercio.pe/economia/peru/fenomeno-de-el-nino-ministro-shinno-pide-a-la-ciudadania-moderar-el-consumo-de-electricidad-entre-el-mediodia-y-500-pm-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-23T13:16:35+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Keiko Fujimori anuncia decreto supremo para declarar en emergencia el sistema eléctrico por El Niño",
-    "url": "https://elcomercio.pe/economia/peru/fenomeno-el-nino-keiko-fujimori-anuncia-decreto-supremo-para-declarar-en-emergencia-el-sistema-electrico-en-el-peru-guillermo-shinno-minem-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-22T23:26:44+00:00",
-    "matched_in": "summary"
-   },
-   {
     "title": "Guillermo Shinno: Gobierno otorga licencia sin goce de haber a ministro de Energía y Minas hasta el 3 de enero",
     "url": "https://elcomercio.pe/politica/gobierno/ministro-de-energia-y-minas-guillermo-shinno-pide-licencia-sin-goce-de-haber-hasta-el-3-de-enero-y-dos-ministros-asumiran-el-minem-ultimas-noticia/",
     "source": "El Comercio",
     "published": "2026-12-22T13:42:30+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "elmer-rafael-cuba-bustinza": [
-   {
-    "title": "Elmer Cuba: “Lo que va a ocurrir en los próximos días [con el fenómeno de El Niño] es una prueba para los peruanos”",
-    "url": "https://elcomercio.pe/economia/elmer-cuba-lo-que-va-a-ocurrir-en-los-proximos-dias-es-una-prueba-a-los-peruanos-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-23T03:15:00+00:00",
     "matched_in": "title"
    }
   ],
@@ -91,13 +75,6 @@
   ],
   "luis-fernando-galarreta-velarde": [
    {
-    "title": "Keiko Fujimori se queda en Perú para liderar acciones contra El Niño y no asistirá a cena de Donald Trump",
-    "url": "https://www.infobae.com/peru/2026/12/23/keiko-fujimori-se-queda-en-peru-para-liderar-acciones-contra-el-nino-y-no-asistira-a-cena-de-donald-trump/",
-    "source": "Infobae",
-    "published": "2026-12-23T18:58:58+00:00",
-    "matched_in": "summary"
-   },
-   {
     "title": "Keiko Fujimori no viajará a EE. UU. para encuentro con Trump: presidenta delega representación a premier Galarreta",
     "url": "https://larepublica.pe/politica/2026/12/23/keiko-fujimori-no-viajara-a-ee-uu-para-encuentro-con-donald-trump-presidenta-delega-representacion-a-premier-luis-galarreta-hnews-724845",
     "source": "La República",
@@ -105,28 +82,28 @@
     "matched_in": "title"
    }
   ],
-  "mauricio-fernando-arnillas-gonzalez": [
+  "maritza-ivonne-canales-martinez": [
    {
-    "title": "Vecinos de Ignacio Merino enfrentan al ministro de Vivienda y lo tildan de \"mentiroso\" al negar que llegó tarde a Piura",
-    "url": "https://larepublica.pe/politica/2026/12/21/vecinos-de-ignacio-merino-enfrentan-al-ministro-de-vivienda-y-lo-tildan-de-mentiroso-al-negar-que-llego-tarde-a-piura-hnews-1304814",
-    "source": "La República",
-    "published": "2026-12-22T10:04:48+00:00",
+    "title": "Editorial de Gestión:  El Midis y la pobreza",
+    "url": "https://gestion.pe/opinion/editorial/editorial-de-gestion-el-midis-y-la-pobreza-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-24T10:00:00+00:00",
     "matched_in": "title"
    }
   ],
   "marco-antonio-vinelli-ruiz": [
    {
+    "title": "Ministro Marco Vinelli alertó que cerca de 2 millones de personas están expuestas a huaicos en Lima",
+    "url": "https://www.infobae.com/peru/2026/12/24/ministro-marco-vinelli-alerto-que-cerca-de-2-millones-de-personas-estan-expuestas-a-huaicos-en-lima/",
+    "source": "Infobae",
+    "published": "2026-12-24T11:33:46+00:00",
+    "matched_in": "title"
+   },
+   {
     "title": "El Niño: “No se puede declarar emergencia nivel 5 de manera preventiva”, afirma ministro Vinelli",
     "url": "https://gestion.pe/peru/el-nino-no-se-puede-declarar-emergencia-nivel-5-de-manera-preventiva-afirma-ministro-vinelli-noticia/",
     "source": "Gestión",
     "published": "2026-12-23T20:42:00+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Perú no puede declarar emergencia nivel 5 de forma preventiva, según ministro Vinelli",
-    "url": "https://www.infobae.com/peru/2026/12/23/peru-no-puede-declarar-emergencia-nivel-5-de-forma-preventiva-segun-ministro-vinelli/",
-    "source": "Infobae",
-    "published": "2026-12-23T18:08:49+00:00",
     "matched_in": "title"
    }
   ]
