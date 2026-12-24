@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T12:09:46+00:00",
+ "generated": "2026-12-24T21:51:12+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -16,44 +16,23 @@
     "source": "El Comercio",
     "published": "2026-12-23T16:19:39+00:00",
     "matched_in": "title"
-   },
+   }
+  ],
+  "guillermo-shinno-huamani": [
    {
-    "title": "Ministro de Justicia descarta indulto para Alejandro Toledo y señala que prisión domiciliaria depende del PJ",
-    "url": "https://larepublica.pe/politica/2026/12/22/ministro-de-justicia-descarta-indulto-para-alejandro-toledo-y-senala-que-prision-domiciliaria-depende-del-pj-hnews-249986",
-    "source": "La República",
-    "published": "2026-12-22T17:52:14+00:00",
+    "title": "Minem destaca el potencial gasfítero de Candamo para fortalecer la seguridad energética del país",
+    "url": "https://elcomercio.pe/economia/peru/minem-destaca-el-potencial-gasfitero-de-candamo-para-fortalecer-la-seguridad-energetica-del-pais-l-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-24T17:55:13+00:00",
     "matched_in": "title"
    }
   ],
   "juan-manuel-kosme-sheput-moore": [
    {
-    "title": "Ministro de Trabajo, Juan Sheput defendió nuevo horario estatal y negó que sea un privilegio",
-    "url": "https://www.infobae.com/peru/2026/12/24/ministro-de-trabajo-juan-sheput-defendio-nuevo-horario-estatal-y-nego-que-sea-un-privilegio/",
-    "source": "Infobae",
-    "published": "2026-12-24T11:42:49+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Teletrabajo: nuevo reglamento reforzará controles sin quitar derechos a trabajadores, dice MTPE",
-    "url": "https://gestion.pe/economia/management-empleo/teletrabajo-nuevo-reglamento-reforzara-controles-sin-quitar-derechos-a-los-trabajadores-dice-mtpe-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-23T22:45:00+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Juan Sheput respalda suspensión de 120 días al diputado Heber López: “Me parece la correcta”",
-    "url": "https://elcomercio.pe/politica/gobierno/juan-sheput-respalda-suspension-de-120-dias-al-diputado-heber-lopez-me-parece-la-correcta-ultimas-noticia/",
+    "title": "MTPE convocará al Consejo Nacional de Trabajo para evaluar medidas en el sector privado ante intenso calor",
+    "url": "https://elcomercio.pe/economia/peru/mtpe-convocara-al-consejo-nacional-de-trabajo-para-evaluar-medidas-en-el-sector-privado-ante-intenso-calor-l-ultimas-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-22T18:18:51+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "guillermo-shinno-huamani": [
-   {
-    "title": "Guillermo Shinno: Gobierno otorga licencia sin goce de haber a ministro de Energía y Minas hasta el 3 de enero",
-    "url": "https://elcomercio.pe/politica/gobierno/ministro-de-energia-y-minas-guillermo-shinno-pide-licencia-sin-goce-de-haber-hasta-el-3-de-enero-y-dos-ministros-asumiran-el-minem-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-22T13:42:30+00:00",
+    "published": "2026-12-24T15:51:04+00:00",
     "matched_in": "title"
    }
   ],
@@ -82,28 +61,19 @@
     "matched_in": "title"
    }
   ],
-  "maritza-ivonne-canales-martinez": [
+  "luis-williams-dyer-fernandez": [
    {
-    "title": "Editorial de Gestión:  El Midis y la pobreza",
-    "url": "https://gestion.pe/opinion/editorial/editorial-de-gestion-el-midis-y-la-pobreza-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-24T10:00:00+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "marco-antonio-vinelli-ruiz": [
-   {
-    "title": "Ministro Marco Vinelli alertó que cerca de 2 millones de personas están expuestas a huaicos en Lima",
-    "url": "https://www.infobae.com/peru/2026/12/24/ministro-marco-vinelli-alerto-que-cerca-de-2-millones-de-personas-estan-expuestas-a-huaicos-en-lima/",
+    "title": "¿Por qué la vacunación contra el dengue está dirigida a personas de 6 a 20 años? Ministro de Salud explica el rango de edad",
+    "url": "https://www.infobae.com/peru/2026/12/24/por-que-la-vacunacion-contra-el-dengue-esta-dirigida-a-personas-de-6-a-20-anos-ministro-de-salud-explica-el-rango-de-edad/",
     "source": "Infobae",
-    "published": "2026-12-24T11:33:46+00:00",
+    "published": "2026-12-24T19:20:58+00:00",
     "matched_in": "title"
    },
    {
-    "title": "El Niño: “No se puede declarar emergencia nivel 5 de manera preventiva”, afirma ministro Vinelli",
-    "url": "https://gestion.pe/peru/el-nino-no-se-puede-declarar-emergencia-nivel-5-de-manera-preventiva-afirma-ministro-vinelli-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-23T20:42:00+00:00",
+    "title": "Cerca de 10 mil niños y adolescentes ya recibieron la primera dosis de la vacuna contra el dengue, dice ministro de Salud",
+    "url": "https://rpp.pe/politica/gobierno/cerca-de-10-mil-ninos-y-adolescentes-ya-recibieron-la-primera-dosis-de-la-vacuna-contra-el-dengue-dice-ministro-de-salud-noticia-1724262",
+    "source": "RPP",
+    "published": "2026-12-24T13:15:58-05:00",
     "matched_in": "title"
    }
   ]
