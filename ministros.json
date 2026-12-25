@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T21:51:12+00:00",
+ "generated": "2026-12-25T02:54:34+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -29,6 +29,13 @@
   ],
   "juan-manuel-kosme-sheput-moore": [
    {
+    "title": "Horario de 7 a. m. a 3 p. m. del sector público no regirá en todo el país: Sheput aclara que será focalizado y temporal",
+    "url": "https://rpp.pe/politica/gobierno/nuevo-horario-sector-publico-de-7-a-3-ministro-juan-sheput-indica-que-sera-focalizado-y-temporal-noticia-1724307",
+    "source": "RPP",
+    "published": "2026-12-24T16:57:00-05:00",
+    "matched_in": "title"
+   },
+   {
     "title": "MTPE convocará al Consejo Nacional de Trabajo para evaluar medidas en el sector privado ante intenso calor",
     "url": "https://elcomercio.pe/economia/peru/mtpe-convocara-al-consejo-nacional-de-trabajo-para-evaluar-medidas-en-el-sector-privado-ante-intenso-calor-l-ultimas-noticia/",
     "source": "El Comercio",
@@ -37,6 +44,13 @@
    }
   ],
   "alberto-ismael-beingolea-delgado": [
+   {
+    "title": "Machu Picchu: nueva plataforma de entradas enfrentó cerca de 15 millones de ataques y reclamos por pagos sin boletos",
+    "url": "https://www.infobae.com/peru/2026/12/24/machu-picchu-nueva-plataforma-de-entradas-enfrento-cerca-de-15-millones-de-ataques-y-reclamos-por-pagos-sin-boletos/",
+    "source": "Infobae",
+    "published": "2026-12-24T23:20:08+00:00",
+    "matched_in": "summary"
+   },
    {
     "title": "Ruth Shady señala que ministro Alberto Beingolea le pidió dejar la dirección de la Zona Arqueológica Caral",
     "url": "https://larepublica.pe/politica/2026/12/23/ruth-shady-senala-que-ministro-alberto-beingolea-le-pidio-dejar-la-direccion-de-la-zona-arqueologica-caral-hnews-1953919",
@@ -62,6 +76,20 @@
    }
   ],
   "luis-williams-dyer-fernandez": [
+   {
+    "title": "Minsa vacunó primero a militares y ahora prioriza al personal de salud contra el dengue",
+    "url": "https://www.infobae.com/peru/2026/12/25/minsa-vacuno-primero-a-militares-y-ahora-prioriza-al-personal-de-salud-contra-el-dengue/",
+    "source": "Infobae",
+    "published": "2026-12-25T00:07:40+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Vacuna contra el dengue llegará a La Libertad y Lambayeque este sábado: Minsa anuncia el inicio de la campaña en el norte",
+    "url": "https://www.infobae.com/peru/2026/12/24/vacuna-contra-el-dengue-llegara-a-la-libertad-y-lambayeque-este-sabado-minsa-anuncia-el-inicio-de-la-campana-en-el-norte/",
+    "source": "Infobae",
+    "published": "2026-12-24T23:39:04+00:00",
+    "matched_in": "title"
+   },
    {
     "title": "¿Por qué la vacunación contra el dengue está dirigida a personas de 6 a 20 años? Ministro de Salud explica el rango de edad",
     "url": "https://www.infobae.com/peru/2026/12/24/por-que-la-vacunacion-contra-el-dengue-esta-dirigida-a-personas-de-6-a-20-anos-ministro-de-salud-explica-el-rango-de-edad/",
