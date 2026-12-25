@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T11:57:59+00:00",
+ "generated": "2026-12-25T21:50:52+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -9,84 +9,49 @@
   "Infobae"
  ],
  "ministers": {
-  "ernesto-julio-alvarez-miranda": [
+  "guillermo-shinno-huamani": [
    {
-    "title": "Ernesto Álvarez, ministro de Justicia y DD.HH.: “Se ha pensado en hacer dos cárceles nuevas, desde cero”",
-    "url": "https://elcomercio.pe/politica/entrevista-ernesto-alvarez-ministro-de-justicia-y-ddhh-se-ha-pensado-en-hacer-dos-carceles-nuevas-desde-cero-noticia/",
+    "title": "Minem inicia masificación del gas natural en Ayacucho con proyecto que beneficiará inicialmente a más de 62 mil habitantes",
+    "url": "https://elcomercio.pe/economia/peru/minem-inicia-masificacion-del-gas-natural-en-ayacucho-con-proyecto-que-beneficiara-inicialmente-a-mas-de-62-mil-habitantes-l-ultimas-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-23T16:19:39+00:00",
+    "published": "2026-12-25T21:33:56+00:00",
     "matched_in": "title"
    }
   ],
-  "alberto-ismael-beingolea-delgado": [
+  "alfonso-carlos-espa-y-garces-alvear": [
    {
-    "title": "Machu Picchu: nueva plataforma de entradas enfrentó cerca de 15 millones de ataques y reclamos por pagos sin boletos",
-    "url": "https://www.infobae.com/peru/2026/12/24/machu-picchu-nueva-plataforma-de-entradas-enfrento-cerca-de-15-millones-de-ataques-y-reclamos-por-pagos-sin-boletos/",
-    "source": "Infobae",
-    "published": "2026-12-24T23:20:08+00:00",
-    "matched_in": "summary"
-   },
-   {
-    "title": "Ruth Shady señala que ministro Alberto Beingolea le pidió dejar la dirección de la Zona Arqueológica Caral",
-    "url": "https://larepublica.pe/politica/2026/12/23/ruth-shady-senala-que-ministro-alberto-beingolea-le-pidio-dejar-la-direccion-de-la-zona-arqueologica-caral-hnews-1953919",
+    "title": "Las votaciones más polémicas del Congreso bicameral 2026: desde la elección del presidente del Senado hasta salvar a Espá",
+    "url": "https://larepublica.pe/politica/2026/12/25/las-votaciones-mas-polemicas-del-congreso-bicameral-2026-desde-la-eleccion-del-presidente-del-senado-hasta-salvar-a-espa-hnews-987390",
     "source": "La República",
-    "published": "2026-12-23T21:39:24+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Ministro de Cultura plantea revisar el relato histórico del LUM: “La historia está mal contada en algunos aspectos”",
-    "url": "https://larepublica.pe/politica/2026/12/23/ministro-de-cultura-plantea-revisar-el-relato-historico-del-lum-la-historia-esta-mal-contada-en-algunos-aspectos-hnews-262269",
-    "source": "La República",
-    "published": "2026-12-23T13:26:51+00:00",
+    "published": "2026-12-25T14:40:37+00:00",
     "matched_in": "title"
    }
   ],
   "luis-fernando-galarreta-velarde": [
    {
-    "title": "Keiko Fujimori no viajará a EE. UU. para encuentro con Trump: presidenta delega representación a premier Galarreta",
-    "url": "https://larepublica.pe/politica/2026/12/23/keiko-fujimori-no-viajara-a-ee-uu-para-encuentro-con-donald-trump-presidenta-delega-representacion-a-premier-luis-galarreta-hnews-724845",
-    "source": "La República",
-    "published": "2026-12-23T18:41:07+00:00",
+    "title": "Ejecutivo aprobó el viaje de Luis Galarreta a EE.UU. para participar en cena de líderes del Escudo de las Américas",
+    "url": "https://rpp.pe/politica/gobierno/ejecutivo-aprobo-el-viaje-de-luis-galarreta-a-eeuu-para-participar-en-cena-de-lideres-del-escudo-de-las-americas-noticia-1724369",
+    "source": "RPP",
+    "published": "2026-12-25T12:25:36-05:00",
     "matched_in": "title"
    }
   ],
-  "juan-manuel-kosme-sheput-moore": [
+  "rafael-jorge-belaunde-llosa": [
    {
-    "title": "Horario de 7 a. m. a 3 p. m. del sector público no regirá en todo el país: Sheput aclara que será focalizado y temporal",
-    "url": "https://rpp.pe/politica/gobierno/nuevo-horario-sector-publico-de-7-a-3-ministro-juan-sheput-indica-que-sera-focalizado-y-temporal-noticia-1724307",
+    "title": "Ejecutivo aprobó el viaje de Luis Galarreta a EE.UU. para participar en cena de líderes del Escudo de las Américas",
+    "url": "https://rpp.pe/politica/gobierno/ejecutivo-aprobo-el-viaje-de-luis-galarreta-a-eeuu-para-participar-en-cena-de-lideres-del-escudo-de-las-americas-noticia-1724369",
     "source": "RPP",
-    "published": "2026-12-24T16:57:00-05:00",
-    "matched_in": "title"
+    "published": "2026-12-25T12:25:36-05:00",
+    "matched_in": "summary"
    }
   ],
   "luis-williams-dyer-fernandez": [
    {
-    "title": "Minsa vacunó primero a militares y ahora prioriza al personal de salud contra el dengue",
-    "url": "https://www.infobae.com/peru/2026/12/25/minsa-vacuno-primero-a-militares-y-ahora-prioriza-al-personal-de-salud-contra-el-dengue/",
+    "title": "Vacunación contra el dengue en Lima: conoce los 59 centros habilitados para inmunizar a niños y adolescentes del 26 al 28 de diciembre",
+    "url": "https://www.infobae.com/peru/2026/12/25/vacunacion-contra-el-dengue-en-lima-conoce-los-59-centros-habilitados-para-inmunizar-a-ninos-y-adolescentes-del-26-al-28-de-diciembre/",
     "source": "Infobae",
-    "published": "2026-12-25T00:07:40+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Vacuna contra el dengue llegará a La Libertad y Lambayeque este sábado: Minsa anuncia el inicio de la campaña en el norte",
-    "url": "https://www.infobae.com/peru/2026/12/24/vacuna-contra-el-dengue-llegara-a-la-libertad-y-lambayeque-este-sabado-minsa-anuncia-el-inicio-de-la-campana-en-el-norte/",
-    "source": "Infobae",
-    "published": "2026-12-24T23:39:04+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "¿Por qué la vacunación contra el dengue está dirigida a personas de 6 a 20 años? Ministro de Salud explica el rango de edad",
-    "url": "https://www.infobae.com/peru/2026/12/24/por-que-la-vacunacion-contra-el-dengue-esta-dirigida-a-personas-de-6-a-20-anos-ministro-de-salud-explica-el-rango-de-edad/",
-    "source": "Infobae",
-    "published": "2026-12-24T19:20:58+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Cerca de 10 mil niños y adolescentes ya recibieron la primera dosis de la vacuna contra el dengue, dice ministro de Salud",
-    "url": "https://rpp.pe/politica/gobierno/cerca-de-10-mil-ninos-y-adolescentes-ya-recibieron-la-primera-dosis-de-la-vacuna-contra-el-dengue-dice-ministro-de-salud-noticia-1724262",
-    "source": "RPP",
-    "published": "2026-12-24T13:15:58-05:00",
-    "matched_in": "title"
+    "published": "2026-12-25T13:22:17+00:00",
+    "matched_in": "summary"
    }
   ]
  }
