@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T02:54:34+00:00",
+ "generated": "2026-12-25T11:57:59+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -15,31 +15,6 @@
     "url": "https://elcomercio.pe/politica/entrevista-ernesto-alvarez-ministro-de-justicia-y-ddhh-se-ha-pensado-en-hacer-dos-carceles-nuevas-desde-cero-noticia/",
     "source": "El Comercio",
     "published": "2026-12-23T16:19:39+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "guillermo-shinno-huamani": [
-   {
-    "title": "Minem destaca el potencial gasfítero de Candamo para fortalecer la seguridad energética del país",
-    "url": "https://elcomercio.pe/economia/peru/minem-destaca-el-potencial-gasfitero-de-candamo-para-fortalecer-la-seguridad-energetica-del-pais-l-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-24T17:55:13+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "juan-manuel-kosme-sheput-moore": [
-   {
-    "title": "Horario de 7 a. m. a 3 p. m. del sector público no regirá en todo el país: Sheput aclara que será focalizado y temporal",
-    "url": "https://rpp.pe/politica/gobierno/nuevo-horario-sector-publico-de-7-a-3-ministro-juan-sheput-indica-que-sera-focalizado-y-temporal-noticia-1724307",
-    "source": "RPP",
-    "published": "2026-12-24T16:57:00-05:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "MTPE convocará al Consejo Nacional de Trabajo para evaluar medidas en el sector privado ante intenso calor",
-    "url": "https://elcomercio.pe/economia/peru/mtpe-convocara-al-consejo-nacional-de-trabajo-para-evaluar-medidas-en-el-sector-privado-ante-intenso-calor-l-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-24T15:51:04+00:00",
     "matched_in": "title"
    }
   ],
@@ -72,6 +47,15 @@
     "url": "https://larepublica.pe/politica/2026/12/23/keiko-fujimori-no-viajara-a-ee-uu-para-encuentro-con-donald-trump-presidenta-delega-representacion-a-premier-luis-galarreta-hnews-724845",
     "source": "La República",
     "published": "2026-12-23T18:41:07+00:00",
+    "matched_in": "title"
+   }
+  ],
+  "juan-manuel-kosme-sheput-moore": [
+   {
+    "title": "Horario de 7 a. m. a 3 p. m. del sector público no regirá en todo el país: Sheput aclara que será focalizado y temporal",
+    "url": "https://rpp.pe/politica/gobierno/nuevo-horario-sector-publico-de-7-a-3-ministro-juan-sheput-indica-que-sera-focalizado-y-temporal-noticia-1724307",
+    "source": "RPP",
+    "published": "2026-12-24T16:57:00-05:00",
     "matched_in": "title"
    }
   ],
