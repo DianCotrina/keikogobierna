@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T11:29:06+00:00",
+ "generated": "2026-12-26T20:39:42+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -9,21 +9,12 @@
   "Infobae"
  ],
  "ministers": {
-  "juan-manuel-kosme-sheput-moore": [
+  "luis-fernando-galarreta-velarde": [
    {
-    "title": "Ministro del Trabajo aclara que horario de 7 a.m. a 3 p.m. del sector público no será en todo el país sino que será focalizado, ¿qué significa?",
-    "url": "https://elcomercio.pe/economia/peru/ministro-del-trabajo-aclara-que-horario-de-7-am-a-3-pm-del-sector-publico-no-regira-en-todo-el-pais-medida-sera-focalizada-y-temporal-l-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-25T22:41:30+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "guillermo-shinno-huamani": [
-   {
-    "title": "Minem inicia masificación del gas natural en Ayacucho con proyecto que beneficiará inicialmente a más de 62 mil habitantes",
-    "url": "https://elcomercio.pe/economia/peru/minem-inicia-masificacion-del-gas-natural-en-ayacucho-con-proyecto-que-beneficiara-inicialmente-a-mas-de-62-mil-habitantes-l-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-25T21:33:56+00:00",
+    "title": "Gobierno autoriza viaje de Luis Galarreta a EE.UU. en plena emergencia por El Niño",
+    "url": "https://larepublica.pe/politica/2026/12/26/gobierno-autoriza-viaje-de-luis-galarreta-a-eeuu-en-plena-emergencia-por-el-nino-hnews-1725750",
+    "source": "La República",
+    "published": "2026-12-26T14:42:47+00:00",
     "matched_in": "title"
    }
   ],
@@ -36,22 +27,22 @@
     "matched_in": "title"
    }
   ],
-  "luis-fernando-galarreta-velarde": [
-   {
-    "title": "Ejecutivo aprobó el viaje de Luis Galarreta a EE.UU. para participar en cena de líderes del Escudo de las Américas",
-    "url": "https://rpp.pe/politica/gobierno/ejecutivo-aprobo-el-viaje-de-luis-galarreta-a-eeuu-para-participar-en-cena-de-lideres-del-escudo-de-las-americas-noticia-1724369",
-    "source": "RPP",
-    "published": "2026-12-25T12:25:36-05:00",
-    "matched_in": "title"
-   }
-  ],
   "rafael-jorge-belaunde-llosa": [
    {
-    "title": "Ejecutivo aprobó el viaje de Luis Galarreta a EE.UU. para participar en cena de líderes del Escudo de las Américas",
-    "url": "https://rpp.pe/politica/gobierno/ejecutivo-aprobo-el-viaje-de-luis-galarreta-a-eeuu-para-participar-en-cena-de-lideres-del-escudo-de-las-americas-noticia-1724369",
+    "title": "Arequipa: Gobierno pone en marcha puente marítimo en tramo Atico-Ocoña para evacuar a pasajeros varados",
+    "url": "https://rpp.pe/politica/gobierno/arequipa-gobierno-pone-en-marcha-puente-maritimo-en-tramo-atico-ocona-para-evacuar-a-pasajeros-varados-noticia-1724451",
     "source": "RPP",
-    "published": "2026-12-25T12:25:36-05:00",
+    "published": "2026-12-26T10:10:32-05:00",
     "matched_in": "summary"
+   }
+  ],
+  "elmer-rafael-cuba-bustinza": [
+   {
+    "title": "MEF vs. El Niño: estos son los cinco bonos y otras tres medidas para enfrentar el golpe",
+    "url": "https://gestion.pe/economia/mef-contra-el-nino-las-cuatro-medidas-para-enfrentar-el-golpe-del-fenomeno-climatico-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-26T16:50:43+00:00",
+    "matched_in": "title"
    }
   ]
  }
