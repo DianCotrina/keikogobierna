@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.29.3](https://github.com/DianCotrina/keikogobierna/compare/v2.29.2...v2.29.3) (2026-12-27)
+
+
+### Bug Fixes
+
+* certify MINSA EN ACCIÓN and the MINSA reorganization as started ([d3720c1](https://github.com/DianCotrina/keikogobierna/commit/d3720c1b1eb43e96c676c7b07d6cf4b26a7f7809))
+
 ## [2.29.2](https://github.com/DianCotrina/keikogobierna/compare/v2.29.1...v2.29.2) (2026-12-18)
 
 
