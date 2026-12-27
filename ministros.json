@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T11:37:23+00:00",
+ "generated": "2026-12-27T21:16:01+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -11,10 +11,72 @@
  "ministers": {
   "juan-manuel-kosme-sheput-moore": [
    {
-    "title": "Ministro de Trabajo, Juan Sheput: “Si hay un colapso puede pasar hasta10 días sin energía eléctrica, sin agua y eso sería peor”",
+    "title": "Ministro de Trabajo, Juan Sheput: “Si hay un colapso puede pasar hasta 10 días sin energía eléctrica, sin agua y eso sería peor”",
     "url": "https://elcomercio.pe/politica/entrevista-ministro-de-trabajo-juan-sheput-si-hay-un-colapso-puede-pasar-hasta10-dias-sin-energia-electrica-sin-agua-y-eso-seria-peor-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-27T11:26:39+00:00",
+    "published": "2026-12-27T20:25:00+00:00",
+    "matched_in": "title"
+   }
+  ],
+  "maritza-ivonne-canales-martinez": [
+   {
+    "title": "Gobierno designa a exministra Maritza Canales como agregada en consulado de Florencia",
+    "url": "https://gestion.pe/peru/gobierno-designa-a-exministra-maritza-canales-como-agregada-en-consulado-de-florencia-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-27T20:00:00+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Gobierno de Keiko Fujimori designa a exministra Maritza Canales como agregada de consulado en Italia",
+    "url": "https://larepublica.pe/politica/2026/12/27/gobierno-de-keiko-fujimori-designa-a-exministra-maritza-canales-como-agregada-de-consulado-en-italia-hnews-805518",
+    "source": "La República",
+    "published": "2026-12-27T16:00:59+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Exministra Maritza Canales es designada agregada del Perú en Italia",
+    "url": "https://elcomercio.pe/politica/gobierno/exministra-maritza-canales-es-designada-agregada-del-peru-en-italia-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-27T15:46:34+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Designan a exministra como agregada de consulado peruano en Italia",
+    "url": "https://www.infobae.com/peru/2026/12/27/designan-a-exministra-como-agregada-de-consulado-peruano-en-italia/",
+    "source": "Infobae",
+    "published": "2026-12-27T14:33:48+00:00",
+    "matched_in": "summary"
+   },
+   {
+    "title": "Gobierno designa a Maritza Canales, exministra de Desarrollo e Inclusión Social, como agregada al Consulado General del Perú en Florencia",
+    "url": "https://rpp.pe/politica/gobierno/exministra-maritza-canales-es-designada-agregada-al-consulado-general-del-peru-en-florencia-italia-noticia-1724553",
+    "source": "RPP",
+    "published": "2026-12-27T09:09:57-05:00",
+    "matched_in": "title"
+   }
+  ],
+  "luis-williams-dyer-fernandez": [
+   {
+    "title": "Vacunación contra el dengue: Minsa asegura disponibilidad de dosis y anuncia horario extendido",
+    "url": "https://elcomercio.pe/lima/vacunacion-contra-el-dengue-minsa-asegura-disponibilidad-de-dosis-y-anuncia-horario-extendido-luis-dyer-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-27T17:05:10+00:00",
+    "matched_in": "title"
+   }
+  ],
+  "mauricio-fernando-arnillas-gonzalez": [
+   {
+    "title": "Arequipa: Limpieza de Quebrada Honda demorará al menos cuatro días más",
+    "url": "https://gestion.pe/peru/arequipa-ministros-arnillas-advierte-que-limpieza-de-la-panamericana-sur-demoraria-al-menos-cuatro-dias-mas-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-27T20:18:38+00:00",
+    "matched_in": "summary"
+   },
+   {
+    "title": "Ciudadano de Arequipa increpa al ministro Mauricio Arnillas por su gestión: “Viene a faltarnos el respeto”",
+    "url": "https://larepublica.pe/politica/2026/12/27/ciudadano-de-arequipa-increpa-al-ministro-mauricio-arnillas-por-su-gestion-viene-a-faltarnos-el-respeto-hnews-504522",
+    "source": "La República",
+    "published": "2026-12-27T18:55:02+00:00",
     "matched_in": "title"
    }
   ],
@@ -25,13 +87,6 @@
     "source": "La República",
     "published": "2026-12-27T03:39:18+00:00",
     "matched_in": "summary"
-   },
-   {
-    "title": "Las votaciones más polémicas del Congreso bicameral 2026: desde la elección del presidente del Senado hasta salvar a Espá",
-    "url": "https://larepublica.pe/politica/2026/12/25/las-votaciones-mas-polemicas-del-congreso-bicameral-2026-desde-la-eleccion-del-presidente-del-senado-hasta-salvar-a-espa-hnews-987390",
-    "source": "La República",
-    "published": "2026-12-25T14:40:37+00:00",
-    "matched_in": "title"
    }
   ],
   "luis-fernando-galarreta-velarde": [
@@ -40,6 +95,15 @@
     "url": "https://larepublica.pe/politica/2026/12/26/gobierno-autoriza-viaje-de-luis-galarreta-a-eeuu-en-plena-emergencia-por-el-nino-hnews-1725750",
     "source": "La República",
     "published": "2026-12-26T14:42:47+00:00",
+    "matched_in": "title"
+   }
+  ],
+  "ernesto-julio-alvarez-miranda": [
+   {
+    "title": "Minjus: El FBI ya aporta inteligencia contra grupos nacionales",
+    "url": "https://gestion.pe/peru/politica/minjus-el-fbi-ya-aporta-inteligencia-contra-grupos-nacionales-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-27T17:21:12+00:00",
     "matched_in": "title"
    }
   ],
