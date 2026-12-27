@@ -27,6 +27,32 @@ Decided cases, so the same facts get the same verdict. Newest first within each 
 - **D.S. 017-2026-MINEDU** (#475): discard. PRONABEC regulation finishing a reengineering started by the previous government; no increase in scholarships.
 - **R.M. 321-2026-VIVIENDA** (#352): discard. Monitoring plan for an inherited treatment-plant project; builds nothing.
 
+### Reviewed 2026-12-27 (52 candidates, #910–#961)
+
+### D.S. 024-2026-SA (no issue): in progress for `t3-3.P18` (2026-12-27, editor's call)
+Creates the national programme MINSA EN ACCIÓN: mobile campaigns, waiting-list surgery, home care, digital hospital and telemonitoring. Medium. It regroups eight existing services without new money; transfer and operating manual due in 90 days. Context for `t3-3.P16`, `t3-3.C01` (telemedicine already ran on the Red Nacional de Telesalud) and `t3-3.P19` (home care only for severe limitation, severe disability or terminal illness; no poverty priority). Found in the archive: the matcher missed it.
+
+### D.S. 023-2026-SA and R.M. 1110-2026/MINSA (no issue): in progress for `t3-3.P26` (2026-12-27, editor's call)
+New MINSA organization rules, first and second sections, for the stated purpose of strengthening its governing role; the outcome of the reorganization in D.S. 014-2026-SA (2026-09-09). Applies the settled policy on reform of a named body. Medium: it orders functions within the powers the law already gives MINSA, and only the first 8 of the annex's 37 scanned pages were read. The PRONIS change to MINSA CONSTRUYE (D.S. 022-2026-SA) builds nothing and is not evidence.
+
+### #925 — D.S. 167-2026-PCM: counter-evidence for `t1-3.P03` (2026-12-27, editor's call)
+Postpones mandatory ex-ante regulatory impact analysis for lower-rank rules from January 2027 to January 2029. Runs against "Previsibilidad regulatoria". Low confidence: the promise is two words, and obligations already in force do not change.
+
+### #910 — D. Leg. 1761: context, below `t1-1.P33` and `t1-1.P38` (2026-12-27)
+Prison code reform: separation by risk and violent offences, stricter benefits, closed special regime. Builds no pavilions and creates no work regime with incentives; classification changes wait on the reglamento (30 working days). Counts toward the `t1-1.P18` package.
+
+### #940 — R.D. 0209-2026-MINEM/DGE: context, below `t2-3.P02` (2026-12-27)
+Rural concession for a 1.65 MW solar plant in Mazán, Loreto, requested by the company in February 2026. One firm's project, not an expansion programme.
+
+### #953 — R.M. 404-2026-TR and #954 — R.M. D000400-2026-MINAM: context, below `t2-1.P39` and `t2-9.P10` (2026-12-27)
+A group drafting a bill on platform workers, and a guide for contributory biodiversity credits whose draft dates from 2025. Neither creates the protection the promises name.
+
+### D.S. 032-2026-EM (no issue): context, below `t2-3.P17` (2026-12-27)
+Licence for Lote 207, which is part of the existing Lote XIII re-tendered, not a new lot. Check a lot's history before counting it as new.
+
+### Pipeline lessons from this sweep
+Scan the archive's decretos supremos and ministerial resolutions, not only the queue: both certifications came from there. El Peruano drops connections when days are re-read in parallel; re-read one day at a time.
+
 ### Reviewed 2026-12-18 (55 candidates, #851–#906)
 
 ### #898 — D.U. 024-2026: in progress for `t2-7.C01`, `t2-7.P32` (2026-12-18, editor's call)
