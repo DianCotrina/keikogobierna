@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18",
-  "reviewed": "2026-12-18",
+  "updated": "2026-12-27",
+  "reviewed": "2026-12-27",
   "items": {
     "t1-1.M01": {
       "status": "no_progress",
@@ -488,9 +488,49 @@
           "note": "El Decreto de Urgencia autoriza transferir hasta **S/ 40 millones** del fideicomiso del FAE-TURISMO al patrimonio fideicometido del Fondo de Desarrollo Empresarial del Sector Turismo (FEDETUR), con COFIDE como fiduciario (artículos 3.1 y 3.3). Esos recursos se destinan a facilitar el financiamiento de las MYPE que prestan servicios turísticos, mediante las garantías, coberturas y créditos previstos en el Reglamento Operativo del fondo (artículo 3.7). El FEDETUR fue creado por la Ley 32392, Nueva Ley General de Turismo, y su Reglamento Operativo se aprobó el 26 de julio de 2026 (R.M. 239-2026-MINCETUR), dos días antes del inicio de este gobierno, que es el que le asigna recursos para operar. Queda en progreso, no cumplida: los recursos se limitan a las MYPE expuestas a los efectos del Fenómeno El Niño 2026-2027; la transferencia depende de que COFIDE acredite los recursos líquidos disponibles del fondo de origen (artículo 3.5); el decreto rige hasta el 30 de enero de 2027; y todavía no se ha otorgado ningún financiamiento."
         }
       ]
+    },
+    "t3-3.P18": {
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-19",
+          "source": "El Peruano — DECRETO SUPREMO N° 024-2026-SA",
+          "url": "https://busquedas.elperuano.pe/dispositivo/NL/2585391-4",
+          "note": "El Decreto Supremo crea el Programa Nacional **MINSA EN ACCIÓN**, a cargo de organizar y ejecutar atenciones móviles, domiciliarias y digitales en todo el país, con prioridad para la población con dificultades de acceso (artículos 3 y 4). Sus servicios incluyen campañas de atención especializada y oferta móvil, cirugías para pacientes en listas de espera, atención en el domicilio y telemonitoreo de pacientes (artículo 5). Queda en progreso, no cumplida: el programa reúne ocho servicios que el ministerio ya prestaba por separado y no recibe recursos adicionales (artículo 11); la transferencia de servicios, personal y presupuesto y la aprobación de su Manual de Operaciones tienen un plazo de noventa días; la atención domiciliaria se limita a personas con limitación funcional o discapacidad severas o con enfermedad terminal (artículo 6); y la norma no prevé equipos para el seguimiento de pacientes dados de alta."
+        }
+      ]
+    },
+    "t3-3.P26": {
+      "status": "in_progress",
+      "evidence": [
+        {
+          "date": "2026-12-19",
+          "source": "El Peruano — DECRETO SUPREMO N° 023-2026-SA",
+          "url": "https://busquedas.elperuano.pe/dispositivo/NL/2585391-3",
+          "note": "El Decreto Supremo aprueba la Sección Primera del nuevo Reglamento de Organización y Funciones del Ministerio de Salud, con la finalidad de fortalecer su capacidad para ejercer de manera efectiva su función rectora y mejorar la articulación del Sistema Nacional de Salud (artículos 2 y 3). Es resultado de la reorganización del ministerio que este gobierno declaró en septiembre de 2026 (D.S. 014-2026-SA). Queda en progreso, no cumplida: el reglamento ordena funciones dentro de las competencias que la ley ya asigna al ministerio, y este tiene noventa días hábiles para adecuar sus instrumentos de gestión y emitir las normas que hagan falta para aplicarlo."
+        },
+        {
+          "date": "2026-12-25",
+          "source": "El Peruano — RESOLUCIÓN MINISTERIAL N° 1110-2026/MINSA",
+          "url": "https://busquedas.elperuano.pe/dispositivo/NL/2586953-1",
+          "note": "La Resolución Ministerial aprueba la Sección Segunda del Reglamento de Organización y Funciones del Ministerio de Salud, con su estructura orgánica y su organigrama (artículo 1). Con su publicación entra en vigencia la nueva organización del ministerio. Queda en progreso, no cumplida: el cambio es organizativo y falta aplicarlo; la resolución no incluye medidas nuevas de regulación, financiamiento o coordinación con los demás prestadores de salud."
+        }
+      ]
     }
   },
   "log": [
+    {
+      "date": "2026-12-25",
+      "item": "t3-3.P26",
+      "status": "in_progress",
+      "text": "El Ministerio de Salud completó su nuevo Reglamento de Organización y Funciones, aprobado para fortalecer su función rectora; falta adecuar sus instrumentos de gestión y aplicarlo."
+    },
+    {
+      "date": "2026-12-19",
+      "item": "t3-3.P18",
+      "status": "in_progress",
+      "text": "El Gobierno creó el Programa Nacional MINSA EN ACCIÓN, que reúne la atención móvil, domiciliaria y digital del Ministerio de Salud; no tiene recursos adicionales y falta aprobar su Manual de Operaciones."
+    },
     {
       "date": "2026-12-18",
       "item": "t2-7.C01",
