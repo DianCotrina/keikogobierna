@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T02:41:51+00:00",
+ "generated": "2026-12-28T13:57:08+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -14,14 +14,14 @@
     "title": "Ministro de Trabajo, Juan Sheput: “Si hay un colapso puede pasar hasta 10 días sin energía eléctrica, sin agua y eso sería peor”",
     "url": "https://elcomercio.pe/politica/entrevista-ministro-de-trabajo-juan-sheput-si-hay-un-colapso-puede-pasar-hasta10-dias-sin-energia-electrica-sin-agua-y-eso-seria-peor-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-28T01:11:00+00:00",
+    "published": "2026-12-28T12:21:44+00:00",
     "matched_in": "title"
    },
    {
     "title": "Ministro del Trabajo aclara que horario de 7 a.m. a 3 p.m. del sector público no será en todo el país sino que será focalizado, ¿qué significa?",
     "url": "https://elcomercio.pe/economia/peru/ministro-del-trabajo-aclara-que-horario-de-7-am-a-3-pm-del-sector-publico-no-regira-en-todo-el-pais-medida-sera-focalizada-y-temporal-l-ultimas-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-27T22:29:36+00:00",
+    "published": "2026-12-28T11:39:46+00:00",
     "matched_in": "title"
    }
   ],
@@ -46,12 +46,14 @@
     "source": "El Comercio",
     "published": "2026-12-27T15:46:34+00:00",
     "matched_in": "title"
-   },
+   }
+  ],
+  "marco-antonio-vinelli-ruiz": [
    {
-    "title": "Designan a exministra como agregada de consulado peruano en Italia",
-    "url": "https://www.infobae.com/peru/2026/12/27/designan-a-exministra-como-agregada-de-consulado-peruano-en-italia/",
-    "source": "Infobae",
-    "published": "2026-12-27T14:33:48+00:00",
+    "title": "Gobierno anuncia créditos, combustible y nuevo bono para agricultores ante el Fenómeno El Niño",
+    "url": "https://elcomercio.pe/economia/peru/gobierno-anuncia-creditos-combustible-y-nuevo-bono-para-agricultores-ante-el-fenomeno-el-nino-l-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-28T13:51:29+00:00",
     "matched_in": "summary"
    }
   ],
@@ -73,10 +75,17 @@
   ],
   "alfonso-carlos-espa-y-garces-alvear": [
    {
+    "title": "Keiko Fujimori: Luis Galarreta ya no viajará a la cena de líderes del Escudo de las Américas con Donald Trump",
+    "url": "https://rpp.pe/politica/gobierno/keiko-fujimori-luis-galarreta-ya-no-viajara-a-miami-para-asistir-a-la-invitacion-de-la-cena-del-presidente-de-estados-unidos-donald-trump-noticia-1724627",
+    "source": "RPP",
+    "published": "2026-12-27T22:00:05-05:00",
+    "matched_in": "summary"
+   },
+   {
     "title": "Keiko Fujimori anuncia que Luis Galarreta tampoco viajará a la cita de Donald Trump por Escudo de las Américas",
     "url": "https://www.infobae.com/peru/2026/12/28/keiko-fujimori-anuncia-que-luis-galarreta-tampoco-viajara-a-la-cita-de-donald-trump-por-escudo-de-las-americas/",
     "source": "Infobae",
-    "published": "2026-12-28T02:29:44+00:00",
+    "published": "2026-12-28T02:51:33+00:00",
     "matched_in": "summary"
    },
    {
@@ -89,6 +98,20 @@
   ],
   "luis-fernando-galarreta-velarde": [
    {
+    "title": "Premier Luis Galarreta ya no viajará a la cena del Escudo de las Américas",
+    "url": "https://gestion.pe/peru/premier-luis-galarreta-participara-en-cena-de-lideres-del-escudo-de-las-americas-la-agenda-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-28T03:47:58+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Keiko Fujimori: Luis Galarreta ya no viajará a la cena de líderes del Escudo de las Américas con Donald Trump",
+    "url": "https://rpp.pe/politica/gobierno/keiko-fujimori-luis-galarreta-ya-no-viajara-a-miami-para-asistir-a-la-invitacion-de-la-cena-del-presidente-de-estados-unidos-donald-trump-noticia-1724627",
+    "source": "RPP",
+    "published": "2026-12-27T22:00:05-05:00",
+    "matched_in": "title"
+   },
+   {
     "title": "Gobierno autoriza viaje de Luis Galarreta a EE.UU. en plena emergencia por El Niño",
     "url": "https://larepublica.pe/politica/2026/12/26/gobierno-autoriza-viaje-de-luis-galarreta-a-eeuu-en-plena-emergencia-por-el-nino-hnews-1725750",
     "source": "La República",
@@ -96,12 +119,30 @@
     "matched_in": "title"
    }
   ],
+  "juan-carlos-requejo-aleman": [
+   {
+    "title": "Editorial de Gestión: Electricidad estresada",
+    "url": "https://gestion.pe/opinion/editorial/editorial-de-gestion-electricidad-estresada-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-28T09:56:47+00:00",
+    "matched_in": "summary"
+   }
+  ],
+  "guillermo-shinno-huamani": [
+   {
+    "title": "Editorial de Gestión: Electricidad estresada",
+    "url": "https://gestion.pe/opinion/editorial/editorial-de-gestion-electricidad-estresada-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-28T09:56:47+00:00",
+    "matched_in": "summary"
+   }
+  ],
   "ernesto-julio-alvarez-miranda": [
    {
     "title": "Minjus: El FBI ya aporta inteligencia contra grupos nacionales",
     "url": "https://gestion.pe/peru/politica/minjus-el-fbi-ya-aporta-inteligencia-contra-grupos-nacionales-noticia/",
     "source": "Gestión",
-    "published": "2026-12-27T21:21:00+00:00",
+    "published": "2026-12-28T03:33:12+00:00",
     "matched_in": "title"
    }
   ],
