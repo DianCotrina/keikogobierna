@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T21:16:01+00:00",
+ "generated": "2026-12-28T02:41:51+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -14,7 +14,14 @@
     "title": "Ministro de Trabajo, Juan Sheput: “Si hay un colapso puede pasar hasta 10 días sin energía eléctrica, sin agua y eso sería peor”",
     "url": "https://elcomercio.pe/politica/entrevista-ministro-de-trabajo-juan-sheput-si-hay-un-colapso-puede-pasar-hasta10-dias-sin-energia-electrica-sin-agua-y-eso-seria-peor-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-27T20:25:00+00:00",
+    "published": "2026-12-28T01:11:00+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Ministro del Trabajo aclara que horario de 7 a.m. a 3 p.m. del sector público no será en todo el país sino que será focalizado, ¿qué significa?",
+    "url": "https://elcomercio.pe/economia/peru/ministro-del-trabajo-aclara-que-horario-de-7-am-a-3-pm-del-sector-publico-no-regira-en-todo-el-pais-medida-sera-focalizada-y-temporal-l-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-27T22:29:36+00:00",
     "matched_in": "title"
    }
   ],
@@ -46,22 +53,6 @@
     "source": "Infobae",
     "published": "2026-12-27T14:33:48+00:00",
     "matched_in": "summary"
-   },
-   {
-    "title": "Gobierno designa a Maritza Canales, exministra de Desarrollo e Inclusión Social, como agregada al Consulado General del Perú en Florencia",
-    "url": "https://rpp.pe/politica/gobierno/exministra-maritza-canales-es-designada-agregada-al-consulado-general-del-peru-en-florencia-italia-noticia-1724553",
-    "source": "RPP",
-    "published": "2026-12-27T09:09:57-05:00",
-    "matched_in": "title"
-   }
-  ],
-  "luis-williams-dyer-fernandez": [
-   {
-    "title": "Vacunación contra el dengue: Minsa asegura disponibilidad de dosis y anuncia horario extendido",
-    "url": "https://elcomercio.pe/lima/vacunacion-contra-el-dengue-minsa-asegura-disponibilidad-de-dosis-y-anuncia-horario-extendido-luis-dyer-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-27T17:05:10+00:00",
-    "matched_in": "title"
    }
   ],
   "mauricio-fernando-arnillas-gonzalez": [
@@ -69,7 +60,7 @@
     "title": "Arequipa: Limpieza de Quebrada Honda demorará al menos cuatro días más",
     "url": "https://gestion.pe/peru/arequipa-ministros-arnillas-advierte-que-limpieza-de-la-panamericana-sur-demoraria-al-menos-cuatro-dias-mas-noticia/",
     "source": "Gestión",
-    "published": "2026-12-27T20:18:38+00:00",
+    "published": "2026-12-27T23:18:00+00:00",
     "matched_in": "summary"
    },
    {
@@ -81,6 +72,13 @@
    }
   ],
   "alfonso-carlos-espa-y-garces-alvear": [
+   {
+    "title": "Keiko Fujimori anuncia que Luis Galarreta tampoco viajará a la cita de Donald Trump por Escudo de las Américas",
+    "url": "https://www.infobae.com/peru/2026/12/28/keiko-fujimori-anuncia-que-luis-galarreta-tampoco-viajara-a-la-cita-de-donald-trump-por-escudo-de-las-americas/",
+    "source": "Infobae",
+    "published": "2026-12-28T02:29:44+00:00",
+    "matched_in": "summary"
+   },
    {
     "title": "Ernesto Zunini: “Los ministros no dan la talla. A algunos  no los conocen ni en  la bancada oficialista”",
     "url": "https://larepublica.pe/politica/2026/12/26/ernesto-zunini-los-ministros-no-dan-la-talla-a-algunos-no-los-conocen-ni-en-la-bancada-oficialista-hnews-1993992",
@@ -103,7 +101,7 @@
     "title": "Minjus: El FBI ya aporta inteligencia contra grupos nacionales",
     "url": "https://gestion.pe/peru/politica/minjus-el-fbi-ya-aporta-inteligencia-contra-grupos-nacionales-noticia/",
     "source": "Gestión",
-    "published": "2026-12-27T17:21:12+00:00",
+    "published": "2026-12-27T21:21:00+00:00",
     "matched_in": "title"
    }
   ],
