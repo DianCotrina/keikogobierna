@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T13:57:08+00:00",
+ "generated": "2026-12-29T00:51:59+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -9,12 +9,35 @@
   "Infobae"
  ],
  "ministers": {
+  "luis-williams-dyer-fernandez": [
+   {
+    "title": "Senadores exigen a Miguel Torres ampliar la legislatura para que ministro de Salud responda por crisis del dengue",
+    "url": "https://larepublica.pe/politica/2026/12/28/senadores-exigen-a-miguel-torres-ampliar-la-legislatura-para-que-ministro-de-salud-responda-por-crisis-del-dengue-hnews-1161300",
+    "source": "La República",
+    "published": "2026-12-28T21:43:30+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "El Niño: Senado impulsa moción para citar a Luis Dyer por crisis sanitaria",
+    "url": "https://gestion.pe/peru/politica/el-nino-senado-impulsa-mocion-para-citar-a-luis-dyer-por-crisis-sanitaria-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-28T21:34:00+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Senadores de cuatro bancadas piden convocar al ministro de Salud, Luis Dyer, ante el Pleno",
+    "url": "https://elcomercio.pe/politica/congreso/senadores-de-juntos-por-el-peru-buen-gobierno-ahora-nacion-y-renovacion-popular-piden-convocar-al-ministro-de-salud-luis-dyer-ante-el-pleno-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-28T14:30:00+00:00",
+    "matched_in": "title"
+   }
+  ],
   "juan-manuel-kosme-sheput-moore": [
    {
     "title": "Ministro de Trabajo, Juan Sheput: “Si hay un colapso puede pasar hasta 10 días sin energía eléctrica, sin agua y eso sería peor”",
     "url": "https://elcomercio.pe/politica/entrevista-ministro-de-trabajo-juan-sheput-si-hay-un-colapso-puede-pasar-hasta10-dias-sin-energia-electrica-sin-agua-y-eso-seria-peor-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-28T12:21:44+00:00",
+    "published": "2026-12-28T15:21:00+00:00",
     "matched_in": "title"
    },
    {
@@ -26,13 +49,6 @@
    }
   ],
   "maritza-ivonne-canales-martinez": [
-   {
-    "title": "Gobierno designa a exministra Maritza Canales como agregada en consulado de Florencia",
-    "url": "https://gestion.pe/peru/gobierno-designa-a-exministra-maritza-canales-como-agregada-en-consulado-de-florencia-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-27T20:00:00+00:00",
-    "matched_in": "title"
-   },
    {
     "title": "Gobierno de Keiko Fujimori designa a exministra Maritza Canales como agregada de consulado en Italia",
     "url": "https://larepublica.pe/politica/2026/12/27/gobierno-de-keiko-fujimori-designa-a-exministra-maritza-canales-como-agregada-de-consulado-en-italia-hnews-805518",
@@ -50,21 +66,21 @@
   ],
   "marco-antonio-vinelli-ruiz": [
    {
+    "title": "El Niño: anuncian bono, créditos y maquinaria para proteger la agricultura de Piura",
+    "url": "https://gestion.pe/peru/el-nino-midagri-anuncia-bono-creditos-y-maquinaria-para-proteger-la-agricultura-de-piura-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-28T19:00:00+00:00",
+    "matched_in": "summary"
+   },
+   {
     "title": "Gobierno anuncia créditos, combustible y nuevo bono para agricultores ante el Fenómeno El Niño",
     "url": "https://elcomercio.pe/economia/peru/gobierno-anuncia-creditos-combustible-y-nuevo-bono-para-agricultores-ante-el-fenomeno-el-nino-l-ultimas-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-28T13:51:29+00:00",
+    "published": "2026-12-28T15:55:42+00:00",
     "matched_in": "summary"
    }
   ],
   "mauricio-fernando-arnillas-gonzalez": [
-   {
-    "title": "Arequipa: Limpieza de Quebrada Honda demorará al menos cuatro días más",
-    "url": "https://gestion.pe/peru/arequipa-ministros-arnillas-advierte-que-limpieza-de-la-panamericana-sur-demoraria-al-menos-cuatro-dias-mas-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-27T23:18:00+00:00",
-    "matched_in": "summary"
-   },
    {
     "title": "Ciudadano de Arequipa increpa al ministro Mauricio Arnillas por su gestión: “Viene a faltarnos el respeto”",
     "url": "https://larepublica.pe/politica/2026/12/27/ciudadano-de-arequipa-increpa-al-ministro-mauricio-arnillas-por-su-gestion-viene-a-faltarnos-el-respeto-hnews-504522",
@@ -75,18 +91,11 @@
   ],
   "alfonso-carlos-espa-y-garces-alvear": [
    {
-    "title": "Keiko Fujimori: Luis Galarreta ya no viajará a la cena de líderes del Escudo de las Américas con Donald Trump",
-    "url": "https://rpp.pe/politica/gobierno/keiko-fujimori-luis-galarreta-ya-no-viajara-a-miami-para-asistir-a-la-invitacion-de-la-cena-del-presidente-de-estados-unidos-donald-trump-noticia-1724627",
-    "source": "RPP",
-    "published": "2026-12-27T22:00:05-05:00",
-    "matched_in": "summary"
-   },
-   {
-    "title": "Keiko Fujimori anuncia que Luis Galarreta tampoco viajará a la cita de Donald Trump por Escudo de las Américas",
-    "url": "https://www.infobae.com/peru/2026/12/28/keiko-fujimori-anuncia-que-luis-galarreta-tampoco-viajara-a-la-cita-de-donald-trump-por-escudo-de-las-americas/",
+    "title": "Cancillería informa que monitorea la situación de los peruanos en Cuba tras la operación de EE.UU. contra objetivos militares en La Habana",
+    "url": "https://www.infobae.com/peru/2026/12/28/cancilleria-informa-que-monitorea-la-situacion-de-los-peruanos-en-cuba-tras-la-operacion-de-eeuu-contra-objetivos-militares-en-la-habana/",
     "source": "Infobae",
-    "published": "2026-12-28T02:51:33+00:00",
-    "matched_in": "summary"
+    "published": "2026-12-28T16:26:32+00:00",
+    "matched_in": "title"
    },
    {
     "title": "Ernesto Zunini: “Los ministros no dan la talla. A algunos  no los conocen ni en  la bancada oficialista”",
@@ -96,62 +105,35 @@
     "matched_in": "summary"
    }
   ],
-  "luis-fernando-galarreta-velarde": [
-   {
-    "title": "Premier Luis Galarreta ya no viajará a la cena del Escudo de las Américas",
-    "url": "https://gestion.pe/peru/premier-luis-galarreta-participara-en-cena-de-lideres-del-escudo-de-las-americas-la-agenda-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-28T03:47:58+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Keiko Fujimori: Luis Galarreta ya no viajará a la cena de líderes del Escudo de las Américas con Donald Trump",
-    "url": "https://rpp.pe/politica/gobierno/keiko-fujimori-luis-galarreta-ya-no-viajara-a-miami-para-asistir-a-la-invitacion-de-la-cena-del-presidente-de-estados-unidos-donald-trump-noticia-1724627",
-    "source": "RPP",
-    "published": "2026-12-27T22:00:05-05:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Gobierno autoriza viaje de Luis Galarreta a EE.UU. en plena emergencia por El Niño",
-    "url": "https://larepublica.pe/politica/2026/12/26/gobierno-autoriza-viaje-de-luis-galarreta-a-eeuu-en-plena-emergencia-por-el-nino-hnews-1725750",
-    "source": "La República",
-    "published": "2026-12-26T14:42:47+00:00",
-    "matched_in": "title"
-   }
-  ],
   "juan-carlos-requejo-aleman": [
    {
-    "title": "Editorial de Gestión: Electricidad estresada",
-    "url": "https://gestion.pe/opinion/editorial/editorial-de-gestion-electricidad-estresada-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-28T09:56:47+00:00",
-    "matched_in": "summary"
-   }
-  ],
-  "guillermo-shinno-huamani": [
+    "title": "Hasta 20 mil pescadores no recibieron el bono de S/1.500 por fallas en los registros, reconoce ministro de la Producción",
+    "url": "https://rpp.pe/economia/economia/bono-de-s-1500-para-pescadores-hasta-20-mil-personas-no-recibieron-el-subsidio-por-fallas-en-los-registros-reconoce-produce-noticia-1724745",
+    "source": "RPP",
+    "published": "2026-12-28T17:54:49-05:00",
+    "matched_in": "title"
+   },
    {
-    "title": "Editorial de Gestión: Electricidad estresada",
-    "url": "https://gestion.pe/opinion/editorial/editorial-de-gestion-electricidad-estresada-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-28T09:56:47+00:00",
-    "matched_in": "summary"
-   }
-  ],
-  "ernesto-julio-alvarez-miranda": [
+    "title": "Produce estima que próxima temporada de pesca de anchoveta comenzaría en mayo de 2027, aunque dependerá de El Niño",
+    "url": "https://rpp.pe/economia/economia/produce-estima-que-proxima-temporada-de-pesca-de-anchoveta-comenzaria-en-mayo-de-2027-noticia-1724711",
+    "source": "RPP",
+    "published": "2026-12-28T13:39:15-05:00",
+    "matched_in": "title"
+   },
    {
-    "title": "Minjus: El FBI ya aporta inteligencia contra grupos nacionales",
-    "url": "https://gestion.pe/peru/politica/minjus-el-fbi-ya-aporta-inteligencia-contra-grupos-nacionales-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-28T03:33:12+00:00",
+    "title": "Ministro de Producción advierte \"riesgo a la salud pública\" para bañistas por peces muertos en playas",
+    "url": "https://rpp.pe/politica/gobierno/ministro-de-produccion-advierte-riesgo-a-la-salud-publica-para-banistas-por-peces-muertos-en-playas-noticia-1724690",
+    "source": "RPP",
+    "published": "2026-12-28T12:15:54-05:00",
     "matched_in": "title"
    }
   ],
   "elmer-rafael-cuba-bustinza": [
    {
-    "title": "MEF vs. El Niño: estos son los cinco bonos y otras tres medidas para enfrentar el golpe",
-    "url": "https://gestion.pe/economia/mef-contra-el-nino-las-cuatro-medidas-para-enfrentar-el-golpe-del-fenomeno-climatico-noticia/",
+    "title": "MEF afina nueva ley para la inversión pública, pero el Congreso podría “adelantarse”",
+    "url": "https://gestion.pe/economia/mef-quiere-una-nueva-ley-para-la-inversion-publica-pero-el-congreso-de-peru-ya-avanza-con-5-ajustes-a-la-norma-noticia/",
     "source": "Gestión",
-    "published": "2026-12-26T20:50:00+00:00",
+    "published": "2026-12-28T15:25:00+00:00",
     "matched_in": "title"
    }
   ]
