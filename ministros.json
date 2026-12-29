@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T00:51:59+00:00",
+ "generated": "2026-12-29T13:20:15+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -9,7 +9,30 @@
   "Infobae"
  ],
  "ministers": {
+  "alfonso-carlos-espa-y-garces-alvear": [
+   {
+    "title": "Oficializan viaje del canciller Carlos Espá a EE.UU. a la cena del Escudo de las Américas",
+    "url": "https://gestion.pe/peru/politica/gobierno-oficializa-viaje-del-canciller-carlos-espa-a-eeuu-a-la-cena-del-escudo-de-las-americas-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-29T13:16:56+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Canciller Carlos Espá participa este martes en la Cena de Líderes del Escudo de las Américas en EE.UU.",
+    "url": "https://elcomercio.pe/politica/gobierno/canciller-carlos-espa-participa-este-martes-en-la-cena-de-lideres-del-escudo-de-las-americas-en-eeuu-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-29T12:45:37+00:00",
+    "matched_in": "title"
+   }
+  ],
   "luis-williams-dyer-fernandez": [
+   {
+    "title": "Ministro de Salud anuncia que desde la quincena de enero se vacunará contra el dengue a médicos, enfermeras y militares",
+    "url": "https://rpp.pe/politica/gobierno/vacunacion-contra-el-dengue-en-peru-minsa-iniciara-dosis-para-medicos-y-militares-el-15-de-enero-noticia-1724764",
+    "source": "RPP",
+    "published": "2026-12-28T22:33:23-05:00",
+    "matched_in": "title"
+   },
    {
     "title": "Senadores exigen a Miguel Torres ampliar la legislatura para que ministro de Salud responda por crisis del dengue",
     "url": "https://larepublica.pe/politica/2026/12/28/senadores-exigen-a-miguel-torres-ampliar-la-legislatura-para-que-ministro-de-salud-responda-por-crisis-del-dengue-hnews-1161300",
@@ -34,17 +57,17 @@
   ],
   "juan-manuel-kosme-sheput-moore": [
    {
+    "title": "Perú podría enfrentar cortes de luz de hasta 10 días: ministro Sheput habla de posible “catástrofe energética”",
+    "url": "https://www.infobae.com/peru/2026/12/29/peru-podria-enfrentar-cortes-de-luz-de-hasta-10-dias-juan-sheput-advierte-sobre-el-riesgo-de-una-catastrofe-energetica/",
+    "source": "Infobae",
+    "published": "2026-12-29T02:46:10+00:00",
+    "matched_in": "title"
+   },
+   {
     "title": "Ministro de Trabajo, Juan Sheput: “Si hay un colapso puede pasar hasta 10 días sin energía eléctrica, sin agua y eso sería peor”",
     "url": "https://elcomercio.pe/politica/entrevista-ministro-de-trabajo-juan-sheput-si-hay-un-colapso-puede-pasar-hasta10-dias-sin-energia-electrica-sin-agua-y-eso-seria-peor-noticia/",
     "source": "El Comercio",
     "published": "2026-12-28T15:21:00+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Ministro del Trabajo aclara que horario de 7 a.m. a 3 p.m. del sector público no será en todo el país sino que será focalizado, ¿qué significa?",
-    "url": "https://elcomercio.pe/economia/peru/ministro-del-trabajo-aclara-que-horario-de-7-am-a-3-pm-del-sector-publico-no-regira-en-todo-el-pais-medida-sera-focalizada-y-temporal-l-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-28T11:39:46+00:00",
     "matched_in": "title"
    }
   ],
@@ -64,22 +87,6 @@
     "matched_in": "title"
    }
   ],
-  "marco-antonio-vinelli-ruiz": [
-   {
-    "title": "El Niño: anuncian bono, créditos y maquinaria para proteger la agricultura de Piura",
-    "url": "https://gestion.pe/peru/el-nino-midagri-anuncia-bono-creditos-y-maquinaria-para-proteger-la-agricultura-de-piura-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-28T19:00:00+00:00",
-    "matched_in": "summary"
-   },
-   {
-    "title": "Gobierno anuncia créditos, combustible y nuevo bono para agricultores ante el Fenómeno El Niño",
-    "url": "https://elcomercio.pe/economia/peru/gobierno-anuncia-creditos-combustible-y-nuevo-bono-para-agricultores-ante-el-fenomeno-el-nino-l-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-28T15:55:42+00:00",
-    "matched_in": "summary"
-   }
-  ],
   "mauricio-fernando-arnillas-gonzalez": [
    {
     "title": "Ciudadano de Arequipa increpa al ministro Mauricio Arnillas por su gestión: “Viene a faltarnos el respeto”",
@@ -89,51 +96,12 @@
     "matched_in": "title"
    }
   ],
-  "alfonso-carlos-espa-y-garces-alvear": [
-   {
-    "title": "Cancillería informa que monitorea la situación de los peruanos en Cuba tras la operación de EE.UU. contra objetivos militares en La Habana",
-    "url": "https://www.infobae.com/peru/2026/12/28/cancilleria-informa-que-monitorea-la-situacion-de-los-peruanos-en-cuba-tras-la-operacion-de-eeuu-contra-objetivos-militares-en-la-habana/",
-    "source": "Infobae",
-    "published": "2026-12-28T16:26:32+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Ernesto Zunini: “Los ministros no dan la talla. A algunos  no los conocen ni en  la bancada oficialista”",
-    "url": "https://larepublica.pe/politica/2026/12/26/ernesto-zunini-los-ministros-no-dan-la-talla-a-algunos-no-los-conocen-ni-en-la-bancada-oficialista-hnews-1993992",
-    "source": "La República",
-    "published": "2026-12-27T03:39:18+00:00",
-    "matched_in": "summary"
-   }
-  ],
   "juan-carlos-requejo-aleman": [
    {
     "title": "Hasta 20 mil pescadores no recibieron el bono de S/1.500 por fallas en los registros, reconoce ministro de la Producción",
     "url": "https://rpp.pe/economia/economia/bono-de-s-1500-para-pescadores-hasta-20-mil-personas-no-recibieron-el-subsidio-por-fallas-en-los-registros-reconoce-produce-noticia-1724745",
     "source": "RPP",
     "published": "2026-12-28T17:54:49-05:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Produce estima que próxima temporada de pesca de anchoveta comenzaría en mayo de 2027, aunque dependerá de El Niño",
-    "url": "https://rpp.pe/economia/economia/produce-estima-que-proxima-temporada-de-pesca-de-anchoveta-comenzaria-en-mayo-de-2027-noticia-1724711",
-    "source": "RPP",
-    "published": "2026-12-28T13:39:15-05:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Ministro de Producción advierte \"riesgo a la salud pública\" para bañistas por peces muertos en playas",
-    "url": "https://rpp.pe/politica/gobierno/ministro-de-produccion-advierte-riesgo-a-la-salud-publica-para-banistas-por-peces-muertos-en-playas-noticia-1724690",
-    "source": "RPP",
-    "published": "2026-12-28T12:15:54-05:00",
-    "matched_in": "title"
-   }
-  ],
-  "elmer-rafael-cuba-bustinza": [
-   {
-    "title": "MEF afina nueva ley para la inversión pública, pero el Congreso podría “adelantarse”",
-    "url": "https://gestion.pe/economia/mef-quiere-una-nueva-ley-para-la-inversion-publica-pero-el-congreso-de-peru-ya-avanza-con-5-ajustes-a-la-norma-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-28T15:25:00+00:00",
     "matched_in": "title"
    }
   ]
