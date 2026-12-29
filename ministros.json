@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T13:20:15+00:00",
+ "generated": "2026-12-29T22:35:08+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -9,6 +9,15 @@
   "Infobae"
  ],
  "ministers": {
+  "guillermo-shinno-huamani": [
+   {
+    "title": "Keiko Fujimori sobre licencia de ministro Shinno: “Está en constante comunicación y de ser necesario estaría volviendo”",
+    "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-sobre-licencia-de-ministro-guillermo-shinno-esta-en-constante-comunicacion-y-de-ser-necesario-estaria-volviendo-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-29T19:25:38+00:00",
+    "matched_in": "title"
+   }
+  ],
   "alfonso-carlos-espa-y-garces-alvear": [
    {
     "title": "Oficializan viaje del canciller Carlos Espá a EE.UU. a la cena del Escudo de las Américas",
@@ -27,24 +36,10 @@
   ],
   "luis-williams-dyer-fernandez": [
    {
-    "title": "Ministro de Salud anuncia que desde la quincena de enero se vacunará contra el dengue a médicos, enfermeras y militares",
-    "url": "https://rpp.pe/politica/gobierno/vacunacion-contra-el-dengue-en-peru-minsa-iniciara-dosis-para-medicos-y-militares-el-15-de-enero-noticia-1724764",
-    "source": "RPP",
-    "published": "2026-12-28T22:33:23-05:00",
-    "matched_in": "title"
-   },
-   {
     "title": "Senadores exigen a Miguel Torres ampliar la legislatura para que ministro de Salud responda por crisis del dengue",
     "url": "https://larepublica.pe/politica/2026/12/28/senadores-exigen-a-miguel-torres-ampliar-la-legislatura-para-que-ministro-de-salud-responda-por-crisis-del-dengue-hnews-1161300",
     "source": "La República",
     "published": "2026-12-28T21:43:30+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "El Niño: Senado impulsa moción para citar a Luis Dyer por crisis sanitaria",
-    "url": "https://gestion.pe/peru/politica/el-nino-senado-impulsa-mocion-para-citar-a-luis-dyer-por-crisis-sanitaria-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-28T21:34:00+00:00",
     "matched_in": "title"
    },
    {
@@ -57,13 +52,6 @@
   ],
   "juan-manuel-kosme-sheput-moore": [
    {
-    "title": "Perú podría enfrentar cortes de luz de hasta 10 días: ministro Sheput habla de posible “catástrofe energética”",
-    "url": "https://www.infobae.com/peru/2026/12/29/peru-podria-enfrentar-cortes-de-luz-de-hasta-10-dias-juan-sheput-advierte-sobre-el-riesgo-de-una-catastrofe-energetica/",
-    "source": "Infobae",
-    "published": "2026-12-29T02:46:10+00:00",
-    "matched_in": "title"
-   },
-   {
     "title": "Ministro de Trabajo, Juan Sheput: “Si hay un colapso puede pasar hasta 10 días sin energía eléctrica, sin agua y eso sería peor”",
     "url": "https://elcomercio.pe/politica/entrevista-ministro-de-trabajo-juan-sheput-si-hay-un-colapso-puede-pasar-hasta10-dias-sin-energia-electrica-sin-agua-y-eso-seria-peor-noticia/",
     "source": "El Comercio",
@@ -71,38 +59,22 @@
     "matched_in": "title"
    }
   ],
-  "maritza-ivonne-canales-martinez": [
+  "marco-antonio-vinelli-ruiz": [
    {
-    "title": "Gobierno de Keiko Fujimori designa a exministra Maritza Canales como agregada de consulado en Italia",
-    "url": "https://larepublica.pe/politica/2026/12/27/gobierno-de-keiko-fujimori-designa-a-exministra-maritza-canales-como-agregada-de-consulado-en-italia-hnews-805518",
-    "source": "La República",
-    "published": "2026-12-27T16:00:59+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Exministra Maritza Canales es designada agregada del Perú en Italia",
-    "url": "https://elcomercio.pe/politica/gobierno/exministra-maritza-canales-es-designada-agregada-del-peru-en-italia-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-27T15:46:34+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "mauricio-fernando-arnillas-gonzalez": [
-   {
-    "title": "Ciudadano de Arequipa increpa al ministro Mauricio Arnillas por su gestión: “Viene a faltarnos el respeto”",
-    "url": "https://larepublica.pe/politica/2026/12/27/ciudadano-de-arequipa-increpa-al-ministro-mauricio-arnillas-por-su-gestion-viene-a-faltarnos-el-respeto-hnews-504522",
-    "source": "La República",
-    "published": "2026-12-27T18:55:02+00:00",
-    "matched_in": "title"
+    "title": "Keiko Fujimori ofreció una conferencia de prensa desde el COEN sobre acciones frente al Fenómeno El Niño",
+    "url": "https://rpp.pe/politica/gobierno/keiko-fujimori-ofrece-conferencia-de-prensa-desde-el-coen-sobre-acciones-frente-al-fenomeno-el-nino-live-3780",
+    "source": "RPP",
+    "published": "2026-12-29T11:59:31-05:00",
+    "matched_in": "summary"
    }
   ],
   "juan-carlos-requejo-aleman": [
    {
-    "title": "Hasta 20 mil pescadores no recibieron el bono de S/1.500 por fallas en los registros, reconoce ministro de la Producción",
-    "url": "https://rpp.pe/economia/economia/bono-de-s-1500-para-pescadores-hasta-20-mil-personas-no-recibieron-el-subsidio-por-fallas-en-los-registros-reconoce-produce-noticia-1724745",
-    "source": "RPP",
-    "published": "2026-12-28T17:54:49-05:00",
-    "matched_in": "title"
+    "title": "Perú quiere abrir camino a 3 nuevas industrias e incluso apostar por planta de ensamblaje",
+    "url": "https://gestion.pe/economia/peru-quiere-abrir-camino-a-3-nuevas-industrias-y-apostar-por-planta-de-ensamblaje-este-es-el-plan-de-produce-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-29T19:08:00+00:00",
+    "matched_in": "summary"
    }
   ]
  }
