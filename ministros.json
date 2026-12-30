@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T22:35:08+00:00",
+ "generated": "2026-12-30T03:16:26+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -19,13 +19,6 @@
    }
   ],
   "alfonso-carlos-espa-y-garces-alvear": [
-   {
-    "title": "Oficializan viaje del canciller Carlos Espá a EE.UU. a la cena del Escudo de las Américas",
-    "url": "https://gestion.pe/peru/politica/gobierno-oficializa-viaje-del-canciller-carlos-espa-a-eeuu-a-la-cena-del-escudo-de-las-americas-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-29T13:16:56+00:00",
-    "matched_in": "title"
-   },
    {
     "title": "Canciller Carlos Espá participa este martes en la Cena de Líderes del Escudo de las Américas en EE.UU.",
     "url": "https://elcomercio.pe/politica/gobierno/canciller-carlos-espa-participa-este-martes-en-la-cena-de-lideres-del-escudo-de-las-americas-en-eeuu-ultimas-noticia/",
