@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T12:35:21+00:00",
+ "generated": "2026-12-30T22:40:57+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -9,12 +9,42 @@
   "Infobae"
  ],
  "ministers": {
+  "jose-antonio-chang-escobedo": [
+   {
+    "title": "Ministerio de Educación le retira las palmas magisteriales a condenado expresidente Martín Vizcarra",
+    "url": "https://elcomercio.pe/politica/martin-vizcarra-1-ministerio-de-educacion-le-retira-las-palmas-magisteriales-a-condenado-expresidente-las-razones-y-detalles-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-30T22:32:19+00:00",
+    "matched_in": "title"
+   }
+  ],
   "alfonso-carlos-espa-y-garces-alvear": [
    {
-    "title": "Canciller Carlos Espá reafirma compromiso del Perú con el Escudo de las Américas",
+    "title": "Carlos Espá viaja a Brasil: canciller asistirá a toma de mando de Lula da Silva",
+    "url": "https://larepublica.pe/politica/2026/12/30/carlos-espa-viaja-a-brasil-canciller-asistira-a-toma-de-mando-de-lula-da-silva-hnews-699930",
+    "source": "La República",
+    "published": "2026-12-30T20:19:14+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Canciller Carlos Espá viajará a Brasil para ceremonia de toma de posesión de Lula da Silva",
+    "url": "https://elcomercio.pe/politica/internacional/canciller-carlos-espa-viajara-a-brasil-para-ceremonia-de-toma-de-posesion-de-lula-da-silva-ultimas-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-30T17:15:22+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Canciller reafirma compromiso del Perú con cooperación regional frente a criminalidad y expresa respaldo a “una Cuba libre y democrática”",
     "url": "https://elcomercio.pe/politica/gobierno/canciller-carlos-espa-reafirma-compromiso-del-peru-con-el-escudo-de-las-americas-donald-trump-estados-unidos-ultimas-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-30T04:28:59+00:00",
+    "published": "2026-12-30T17:03:07+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Canciller Carlos Espá viajará a Brasil para toma de posesión de Lula da Silva",
+    "url": "https://gestion.pe/peru/politica/canciller-carlos-espa-viajara-a-brasil-para-toma-de-posesion-de-lula-da-silva-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-30T13:52:13+00:00",
     "matched_in": "title"
    },
    {
@@ -34,38 +64,13 @@
     "matched_in": "title"
    }
   ],
-  "luis-williams-dyer-fernandez": [
+  "vladimiro-huaroc-portocarrero": [
    {
-    "title": "Senadores exigen a Miguel Torres ampliar la legislatura para que ministro de Salud responda por crisis del dengue",
-    "url": "https://larepublica.pe/politica/2026/12/28/senadores-exigen-a-miguel-torres-ampliar-la-legislatura-para-que-ministro-de-salud-responda-por-crisis-del-dengue-hnews-1161300",
-    "source": "La República",
-    "published": "2026-12-28T21:43:30+00:00",
+    "title": "Minam y su nueva apuesta: creará ranking de consultoras ambientales para advertir a empresas",
+    "url": "https://gestion.pe/economia/ranking-de-consultoras-ambientales-para-advertir-a-empresas-que-las-contratan-sobre-riesgos-y-eficiencias-esta-es-la-nueva-apuesta-del-minam-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-30T22:19:00+00:00",
     "matched_in": "title"
-   },
-   {
-    "title": "Senadores de cuatro bancadas piden convocar al ministro de Salud, Luis Dyer, ante el Pleno",
-    "url": "https://elcomercio.pe/politica/congreso/senadores-de-juntos-por-el-peru-buen-gobierno-ahora-nacion-y-renovacion-popular-piden-convocar-al-ministro-de-salud-luis-dyer-ante-el-pleno-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-28T14:30:00+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "juan-manuel-kosme-sheput-moore": [
-   {
-    "title": "Ministro de Trabajo, Juan Sheput: “Si hay un colapso puede pasar hasta 10 días sin energía eléctrica, sin agua y eso sería peor”",
-    "url": "https://elcomercio.pe/politica/entrevista-ministro-de-trabajo-juan-sheput-si-hay-un-colapso-puede-pasar-hasta10-dias-sin-energia-electrica-sin-agua-y-eso-seria-peor-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-28T15:21:00+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "elmer-rafael-cuba-bustinza": [
-   {
-    "title": "Gobierno fija en S/ 5 700 el valor de la UIT para el año 2027",
-    "url": "https://rpp.pe/politica/gobierno/gobierno-fija-en-s-5-700-el-valor-de-la-uit-para-el-ano-2027-noticia-1724949",
-    "source": "RPP",
-    "published": "2026-12-30T07:07:05-05:00",
-    "matched_in": "summary"
    }
   ],
   "juan-carlos-requejo-aleman": [
@@ -77,12 +82,12 @@
     "matched_in": "summary"
    }
   ],
-  "vladimiro-huaroc-portocarrero": [
+  "rafael-jorge-belaunde-llosa": [
    {
-    "title": "Minam y su nueva apuesta: creará ranking de consultoras ambientales para advertir a empresas",
-    "url": "https://gestion.pe/economia/ranking-de-consultoras-ambientales-para-advertir-a-empresas-que-las-contratan-sobre-riesgos-y-eficiencias-esta-es-la-nueva-apuesta-del-minam-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-30T11:00:01+00:00",
+    "title": "Ministro de Defensa descarta declarar emergencia de nivel 5 por El Niño: \"Hoy no hemos llegado a ese punto\"",
+    "url": "https://www.infobae.com/peru/2026/12/30/ministro-de-defensa-descarta-declarar-emergencia-de-nivel-5-por-el-nino-hoy-no-hemos-llegado-a-ese-punto/",
+    "source": "Infobae",
+    "published": "2026-12-30T20:08:28+00:00",
     "matched_in": "title"
    }
   ]
