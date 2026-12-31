@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T22:40:57+00:00",
+ "generated": "2026-12-31T03:27:40+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -14,7 +14,7 @@
     "title": "Ministerio de Educación le retira las palmas magisteriales a condenado expresidente Martín Vizcarra",
     "url": "https://elcomercio.pe/politica/martin-vizcarra-1-ministerio-de-educacion-le-retira-las-palmas-magisteriales-a-condenado-expresidente-las-razones-y-detalles-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-30T22:32:19+00:00",
+    "published": "2026-12-31T00:32:13+00:00",
     "matched_in": "title"
    }
   ],
@@ -41,13 +41,6 @@
     "matched_in": "title"
    },
    {
-    "title": "Canciller Carlos Espá viajará a Brasil para toma de posesión de Lula da Silva",
-    "url": "https://gestion.pe/peru/politica/canciller-carlos-espa-viajara-a-brasil-para-toma-de-posesion-de-lula-da-silva-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-30T13:52:13+00:00",
-    "matched_in": "title"
-   },
-   {
     "title": "Canciller Carlos Espá participa este martes en la Cena de Líderes del Escudo de las Américas en EE.UU.",
     "url": "https://elcomercio.pe/politica/gobierno/canciller-carlos-espa-participa-este-martes-en-la-cena-de-lideres-del-escudo-de-las-americas-en-eeuu-ultimas-noticia/",
     "source": "El Comercio",
@@ -69,25 +62,7 @@
     "title": "Minam y su nueva apuesta: creará ranking de consultoras ambientales para advertir a empresas",
     "url": "https://gestion.pe/economia/ranking-de-consultoras-ambientales-para-advertir-a-empresas-que-las-contratan-sobre-riesgos-y-eficiencias-esta-es-la-nueva-apuesta-del-minam-noticia/",
     "source": "Gestión",
-    "published": "2026-12-30T22:19:00+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "juan-carlos-requejo-aleman": [
-   {
-    "title": "Perú quiere abrir camino a 3 nuevas industrias e incluso apostar por planta de ensamblaje",
-    "url": "https://gestion.pe/economia/peru-quiere-abrir-camino-a-3-nuevas-industrias-y-apostar-por-planta-de-ensamblaje-este-es-el-plan-de-produce-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-30T12:00:00+00:00",
-    "matched_in": "summary"
-   }
-  ],
-  "rafael-jorge-belaunde-llosa": [
-   {
-    "title": "Ministro de Defensa descarta declarar emergencia de nivel 5 por El Niño: \"Hoy no hemos llegado a ese punto\"",
-    "url": "https://www.infobae.com/peru/2026/12/30/ministro-de-defensa-descarta-declarar-emergencia-de-nivel-5-por-el-nino-hoy-no-hemos-llegado-a-ese-punto/",
-    "source": "Infobae",
-    "published": "2026-12-30T20:08:28+00:00",
+    "published": "2026-12-31T02:15:00+00:00",
     "matched_in": "title"
    }
   ]
