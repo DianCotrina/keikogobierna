@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T03:27:40+00:00",
+ "generated": "2026-12-31T12:53:46+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -11,10 +11,10 @@
  "ministers": {
   "jose-antonio-chang-escobedo": [
    {
-    "title": "Ministerio de Educación le retira las palmas magisteriales a condenado expresidente Martín Vizcarra",
+    "title": "Martín Vizcara: Ministerio de Educación retira las palmas magisteriales a condenado expresidente",
     "url": "https://elcomercio.pe/politica/martin-vizcarra-1-ministerio-de-educacion-le-retira-las-palmas-magisteriales-a-condenado-expresidente-las-razones-y-detalles-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-31T00:32:13+00:00",
+    "published": "2026-12-31T12:44:43+00:00",
     "matched_in": "title"
    }
   ],
@@ -41,6 +41,13 @@
     "matched_in": "title"
    },
    {
+    "title": "Oficializan viaje del canciller Carlos Espá a EE.UU. a la cena del Escudo de las Américas",
+    "url": "https://gestion.pe/peru/politica/gobierno-oficializa-viaje-del-canciller-carlos-espa-a-eeuu-a-la-cena-del-escudo-de-las-americas-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-29T13:16:56+00:00",
+    "matched_in": "title"
+   },
+   {
     "title": "Canciller Carlos Espá participa este martes en la Cena de Líderes del Escudo de las Américas en EE.UU.",
     "url": "https://elcomercio.pe/politica/gobierno/canciller-carlos-espa-participa-este-martes-en-la-cena-de-lideres-del-escudo-de-las-americas-en-eeuu-ultimas-noticia/",
     "source": "El Comercio",
@@ -57,13 +64,13 @@
     "matched_in": "title"
    }
   ],
-  "vladimiro-huaroc-portocarrero": [
+  "juan-carlos-requejo-aleman": [
    {
-    "title": "Minam y su nueva apuesta: creará ranking de consultoras ambientales para advertir a empresas",
-    "url": "https://gestion.pe/economia/ranking-de-consultoras-ambientales-para-advertir-a-empresas-que-las-contratan-sobre-riesgos-y-eficiencias-esta-es-la-nueva-apuesta-del-minam-noticia/",
+    "title": "Perú quiere abrir camino a 3 nuevas industrias e incluso apostar por planta de ensamblaje",
+    "url": "https://gestion.pe/economia/peru-quiere-abrir-camino-a-3-nuevas-industrias-y-apostar-por-planta-de-ensamblaje-este-es-el-plan-de-produce-noticia/",
     "source": "Gestión",
-    "published": "2026-12-31T02:15:00+00:00",
-    "matched_in": "title"
+    "published": "2026-12-29T19:08:00+00:00",
+    "matched_in": "summary"
    }
   ]
  }
