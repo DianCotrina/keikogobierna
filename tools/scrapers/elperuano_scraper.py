@@ -30,6 +30,7 @@ import json
 import os
 import re
 import sys
+import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -45,7 +46,11 @@ from tools.scrapers.common.watcher_common import (
     issue_exists,
 )
 
-MAX_NEW_ISSUES = 10
+# A fuse against a broken matcher, not a daily quota: the next run reads a new
+# date, so whatever a day leaves unfiled is lost unless someone re-runs that
+# date. The busiest day on record (2026-12-24) matched 23.
+MAX_NEW_ISSUES = 50
+SEARCH_PAUSE_S = 2  # GitHub's search API allows 30 requests a minute
 EXCERPT_CHARS = 1200  # norma-text excerpt embedded in each issue for review
 
 # Tunable noise gate: norma types to skip outright (municipal/local acts rarely
@@ -477,6 +482,7 @@ def run(target: date, dry_run: bool, archive_dir: str | None) -> int:
         ensure_label(repo, gh_token)
 
     created = 0
+    unfiled: list[str] = []
     ensured: set[str] = set()  # temas recur across a day's matches; one API check each
     for record, related in matched:
         token_str = dedup_token("np", f"{record['tipo']}|{record['numero']}|{iso_date}")
@@ -485,10 +491,11 @@ def run(target: date, dry_run: bool, archive_dir: str | None) -> int:
             print(f"[{token_str}] {record['tipo']} {record['numero']} — {record['sumilla'][:70]}")
             continue
 
-        if created >= MAX_NEW_ISSUES:
-            print(f"Reached cap of {MAX_NEW_ISSUES} new issues; stopping.")
-            break
+        time.sleep(SEARCH_PAUSE_S)
         if issue_exists(token_str, repo, gh_token):
+            continue
+        if created >= MAX_NEW_ISSUES:
+            unfiled.append(f"{record['tipo']} {record['numero']}")
             continue
         tema_labels = sorted({f"tema:{s}" for cid in related if (s := matcher.tema_slug(cid))})
         for tl in tema_labels:
@@ -505,6 +512,10 @@ def run(target: date, dry_run: bool, archive_dir: str | None) -> int:
         print(f"Created issue #{issue['number']}: {record['tipo']} {record['numero']}")
 
     print("Dry run complete." if dry_run else f"Done: {created} issue(s) created.")
+    if unfiled:
+        print(f"ERROR: {len(unfiled)} matches left unfiled past the cap of {MAX_NEW_ISSUES}. "
+              f"If they are real, re-run with --date {iso_date}: {'; '.join(unfiled)}", file=sys.stderr)
+        return 1
     return 0
 
 
