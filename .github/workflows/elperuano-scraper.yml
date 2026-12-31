@@ -26,6 +26,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
       - name: Push the day's records to the normas-archive branch
+        if: ${{ !cancelled() }} # a day over the issue cap fails above but is still archived
         run: |
           shopt -s nullglob
           files=("$RUNNER_TEMP"/normas/*.jsonl)

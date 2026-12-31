@@ -1,11 +1,13 @@
 """Unit tests for the El Peruano scraper's deterministic stages (no network)."""
 
+import contextlib
 import io
 from datetime import date, datetime, timezone
 import sys
 import unittest
 import urllib.error
 from pathlib import Path
+from unittest import mock
 
 
 from tools.scrapers import elperuano_scraper as er  # noqa: E402
@@ -869,6 +871,52 @@ class InlineTagWordSplitTest(unittest.TestCase):
         self.assertEqual(act["action"], "renuncia")
         self.assertEqual(act["person"], "Felipe César Meza Millán")
         self.assertEqual(act["portfolio"], "m-agrario")
+
+
+class IssueCapTest(unittest.TestCase):
+    """The next daily run reads a new date, so a match skipped here is never filed.
+
+    Only the network edges are replaced: the real search page is parsed and the
+    real filing loop runs over copies of one of its cards.
+    """
+
+    def file_day(self, matches: int, already_filed: int = 0):
+        page = (FIXTURES / "elperuano_search_nl.html").read_text(encoding="utf-8")
+        card = ec.parse_search_cards(page, "NL", "2026-07-25")[0]
+        records = [{**card, "tipo": "DECRETO SUPREMO", "sector": "SALUD", "numero": f"N° {n:03}-2026-SA",
+                    "sumilla": "Decreto Supremo que aprueba la medida"} for n in range(matches)]
+        filed = {er.dedup_token("np", f"{r['tipo']}|{r['numero']}|2026-12-24") for r in records[matches - already_filed:]}
+        titles = []
+
+        def create(_repo, _token, title, _body, labels=None):
+            titles.append(title)
+            return {"number": len(titles)}
+
+        matcher = mock.Mock(**{"match.return_value": ["t1-1.P01"], "tema_slug.return_value": None})
+        out, err = io.StringIO(), io.StringIO()
+        with mock.patch.multiple(er, load_matcher=lambda: matcher, fetch_normas=lambda *_: records,
+                                 norma_text=lambda _r: "", issue_body=lambda *_: "", ensure_label=mock.Mock(),
+                                 issue_exists=lambda t, *_: t in filed, create_issue=create,
+                                 SEARCH_PAUSE_S=0), \
+                mock.patch.dict(er.os.environ, {"GITHUB_TOKEN": "x"}), \
+                contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
+            code = er.run(date(2026, 12, 24), dry_run=False, archive_dir=None)
+        return code, titles, err.getvalue()
+
+    def test_the_busiest_day_on_record_is_filed_whole(self):
+        # 2026-12-24 matched 23 normas; the old cap of 10 lost 13 of them.
+        code, titles, _ = self.file_day(23)
+        self.assertEqual((code, len(titles)), (0, 23))
+
+    def test_a_runaway_day_stops_and_fails_naming_what_it_left(self):
+        code, titles, err = self.file_day(er.MAX_NEW_ISSUES + 2)
+        self.assertEqual((code, len(titles)), (1, er.MAX_NEW_ISSUES))
+        self.assertIn(f"N° {er.MAX_NEW_ISSUES:03}-2026-SA", err)
+        self.assertIn(f"N° {er.MAX_NEW_ISSUES + 1:03}-2026-SA", err)
+
+    def test_already_filed_matches_past_the_cap_are_not_a_failure(self):
+        code, titles, err = self.file_day(er.MAX_NEW_ISSUES + 2, already_filed=2)
+        self.assertEqual((code, len(titles), err), (0, er.MAX_NEW_ISSUES, ""))
 
 
 class EditionDateTest(unittest.TestCase):
