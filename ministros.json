@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T12:53:46+00:00",
+ "generated": "2026-12-31T22:29:31+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -14,7 +14,7 @@
     "title": "Martín Vizcara: Ministerio de Educación retira las palmas magisteriales a condenado expresidente",
     "url": "https://elcomercio.pe/politica/martin-vizcarra-1-ministerio-de-educacion-le-retira-las-palmas-magisteriales-a-condenado-expresidente-las-razones-y-detalles-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-31T12:44:43+00:00",
+    "published": "2026-12-31T20:52:04+00:00",
     "matched_in": "title"
    }
   ],
@@ -39,38 +39,47 @@
     "source": "El Comercio",
     "published": "2026-12-30T17:03:07+00:00",
     "matched_in": "title"
-   },
-   {
-    "title": "Oficializan viaje del canciller Carlos Espá a EE.UU. a la cena del Escudo de las Américas",
-    "url": "https://gestion.pe/peru/politica/gobierno-oficializa-viaje-del-canciller-carlos-espa-a-eeuu-a-la-cena-del-escudo-de-las-americas-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-29T13:16:56+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Canciller Carlos Espá participa este martes en la Cena de Líderes del Escudo de las Américas en EE.UU.",
-    "url": "https://elcomercio.pe/politica/gobierno/canciller-carlos-espa-participa-este-martes-en-la-cena-de-lideres-del-escudo-de-las-americas-en-eeuu-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-29T12:45:37+00:00",
-    "matched_in": "title"
    }
   ],
   "guillermo-shinno-huamani": [
    {
-    "title": "Keiko Fujimori sobre licencia de ministro Shinno: “Está en constante comunicación y de ser necesario estaría volviendo”",
-    "url": "https://elcomercio.pe/politica/gobierno/keiko-fujimori-sobre-licencia-de-ministro-guillermo-shinno-esta-en-constante-comunicacion-y-de-ser-necesario-estaria-volviendo-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-29T19:25:38+00:00",
+    "title": "Minem descarta que apagones en Lima respondan a un exceso de consumo y pide investigación",
+    "url": "https://gestion.pe/economia/minem-descarta-que-apagones-en-lima-respondan-a-un-exceso-de-consumo-electrico-y-pide-investigacion-del-osinergmin-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-31T20:02:18+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Shinno identifica transformadores eléctricos recalentados en tres distritos: \"Si (distribuidoras) plantean un costo adicional, tendrá que pasar por muchas instancias\"",
+    "url": "https://rpp.pe/economia/economia/shinno-identifica-transformadores-electricos-recalentados-en-tres-distritos-si-distribuidoras-plantean-un-costo-adicional-tendra-que-pasar-por-muchas-instancias-noticia-1725145",
+    "source": "RPP",
+    "published": "2026-12-31T11:45:13-05:00",
     "matched_in": "title"
    }
   ],
-  "juan-carlos-requejo-aleman": [
+  "juan-manuel-kosme-sheput-moore": [
    {
-    "title": "Perú quiere abrir camino a 3 nuevas industrias e incluso apostar por planta de ensamblaje",
-    "url": "https://gestion.pe/economia/peru-quiere-abrir-camino-a-3-nuevas-industrias-y-apostar-por-planta-de-ensamblaje-este-es-el-plan-de-produce-noticia/",
+    "title": "Gobierno pone en la mira 58 feriados regionales: ¿qué cambios prepara el MTPE?",
+    "url": "https://gestion.pe/economia/management-empleo/feriados-gobierno-de-keiko-fujimori-pone-en-la-mira-a-los-58-dias-regionales-que-cambios-prepara-el-mtpe-esto-dice-el-ministro-juan-sheput-noticia/",
     "source": "Gestión",
-    "published": "2026-12-29T19:08:00+00:00",
+    "published": "2026-12-31T21:24:00+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "¿Un giro para las mypes? Gobierno alista nuevo régimen laboral para este grupo",
+    "url": "https://gestion.pe/economia/management-empleo/gobierno-de-keiko-fujimori-alista-nuevo-regimen-laboral-para-las-mypes-lo-que-adelanta-juan-sheput-ministro-de-trabajo-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-31T21:15:00+00:00",
     "matched_in": "summary"
+   }
+  ],
+  "elmer-rafael-cuba-bustinza": [
+   {
+    "title": "MEF afina nueva ley para la inversión pública, pero el Congreso podría “adelantarse”",
+    "url": "https://gestion.pe/economia/mef-quiere-una-nueva-ley-para-la-inversion-publica-pero-el-congreso-de-peru-ya-avanza-con-5-ajustes-a-la-norma-noticia/",
+    "source": "Gestión",
+    "published": "2026-12-31T18:01:00+00:00",
+    "matched_in": "title"
    }
   ]
  }
