@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T22:29:31+00:00",
+ "generated": "2027-01-01T03:33:32+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -14,7 +14,7 @@
     "title": "Martín Vizcara: Ministerio de Educación retira las palmas magisteriales a condenado expresidente",
     "url": "https://elcomercio.pe/politica/martin-vizcarra-1-ministerio-de-educacion-le-retira-las-palmas-magisteriales-a-condenado-expresidente-las-razones-y-detalles-noticia/",
     "source": "El Comercio",
-    "published": "2026-12-31T20:52:04+00:00",
+    "published": "2026-12-31T23:52:00+00:00",
     "matched_in": "title"
    }
   ],
@@ -41,45 +41,61 @@
     "matched_in": "title"
    }
   ],
-  "guillermo-shinno-huamani": [
-   {
-    "title": "Minem descarta que apagones en Lima respondan a un exceso de consumo y pide investigación",
-    "url": "https://gestion.pe/economia/minem-descarta-que-apagones-en-lima-respondan-a-un-exceso-de-consumo-electrico-y-pide-investigacion-del-osinergmin-noticia/",
-    "source": "Gestión",
-    "published": "2026-12-31T20:02:18+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Shinno identifica transformadores eléctricos recalentados en tres distritos: \"Si (distribuidoras) plantean un costo adicional, tendrá que pasar por muchas instancias\"",
-    "url": "https://rpp.pe/economia/economia/shinno-identifica-transformadores-electricos-recalentados-en-tres-distritos-si-distribuidoras-plantean-un-costo-adicional-tendra-que-pasar-por-muchas-instancias-noticia-1725145",
-    "source": "RPP",
-    "published": "2026-12-31T11:45:13-05:00",
-    "matched_in": "title"
-   }
-  ],
   "juan-manuel-kosme-sheput-moore": [
    {
     "title": "Gobierno pone en la mira 58 feriados regionales: ¿qué cambios prepara el MTPE?",
     "url": "https://gestion.pe/economia/management-empleo/feriados-gobierno-de-keiko-fujimori-pone-en-la-mira-a-los-58-dias-regionales-que-cambios-prepara-el-mtpe-esto-dice-el-ministro-juan-sheput-noticia/",
     "source": "Gestión",
-    "published": "2026-12-31T21:24:00+00:00",
+    "published": "2027-01-01T01:15:00+00:00",
     "matched_in": "title"
    },
    {
     "title": "¿Un giro para las mypes? Gobierno alista nuevo régimen laboral para este grupo",
     "url": "https://gestion.pe/economia/management-empleo/gobierno-de-keiko-fujimori-alista-nuevo-regimen-laboral-para-las-mypes-lo-que-adelanta-juan-sheput-ministro-de-trabajo-noticia/",
     "source": "Gestión",
-    "published": "2026-12-31T21:15:00+00:00",
+    "published": "2027-01-01T01:10:00+00:00",
+    "matched_in": "summary"
+   },
+   {
+    "title": "CNT se reunirá el 8 de enero para evaluar medidas con el sector privado ante el mayor consumo eléctrico",
+    "url": "https://elcomercio.pe/economia/cnt-se-reunira-el-8-de-enero-para-evaluar-medidas-con-el-sector-privado-ante-el-mayor-consumo-electrico-noticia/",
+    "source": "El Comercio",
+    "published": "2026-12-31T21:07:05+00:00",
     "matched_in": "summary"
    }
   ],
-  "elmer-rafael-cuba-bustinza": [
+  "guillermo-shinno-huamani": [
    {
-    "title": "MEF afina nueva ley para la inversión pública, pero el Congreso podría “adelantarse”",
-    "url": "https://gestion.pe/economia/mef-quiere-una-nueva-ley-para-la-inversion-publica-pero-el-congreso-de-peru-ya-avanza-con-5-ajustes-a-la-norma-noticia/",
+    "title": "Minem descarta que apagones en Lima respondan a un exceso de consumo y pide investigación",
+    "url": "https://gestion.pe/economia/minem-descarta-que-apagones-en-lima-respondan-a-un-exceso-de-consumo-electrico-y-pide-investigacion-del-osinergmin-noticia/",
     "source": "Gestión",
-    "published": "2026-12-31T18:01:00+00:00",
+    "published": "2027-01-01T00:30:00+00:00",
     "matched_in": "title"
+   },
+   {
+    "title": "Minem niega que exceso de consumo eléctrico provoque apagones en Lima: Exige a Osinergmin investigar lo ocurrido",
+    "url": "https://www.infobae.com/peru/2027/01/01/minem-niega-que-exceso-de-consumo-electrico-provoque-apagones-en-lima-exige-a-osinergmin-investigar-lo-ocurrido/",
+    "source": "Infobae",
+    "published": "2027-01-01T00:03:53+00:00",
+    "matched_in": "title"
+   }
+  ],
+  "vladimiro-huaroc-portocarrero": [
+   {
+    "title": "Minam y su nueva apuesta: creará ranking de consultoras ambientales para advertir a empresas",
+    "url": "https://gestion.pe/economia/ranking-de-consultoras-ambientales-para-advertir-a-empresas-que-las-contratan-sobre-riesgos-y-eficiencias-esta-es-la-nueva-apuesta-del-minam-noticia/",
+    "source": "Gestión",
+    "published": "2027-01-01T00:00:01+00:00",
+    "matched_in": "title"
+   }
+  ],
+  "mauricio-fernando-arnillas-gonzalez": [
+   {
+    "title": "Cerca de 150 camiones siguen atrapados en la Panamericana Sur: tramo afectado tardaría al menos diez días más en reabrir",
+    "url": "https://www.infobae.com/peru/2027/01/01/cerca-de-150-camiones-siguen-atrapados-en-la-panamericana-sur-tramo-afectado-tardaria-al-menos-diez-dias-mas-en-reabrir/",
+    "source": "Infobae",
+    "published": "2027-01-01T00:10:54+00:00",
+    "matched_in": "summary"
    }
   ]
  }
