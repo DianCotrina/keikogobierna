@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:26:30+00:00",
+ "generated": "2027-01-01T22:34:13+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -18,26 +18,19 @@
     "matched_in": "title"
    }
   ],
-  "alfonso-carlos-espa-y-garces-alvear": [
+  "vladimiro-huaroc-portocarrero": [
    {
-    "title": "Carlos Espá viaja a Brasil: canciller asistirá a toma de mando de Lula da Silva",
-    "url": "https://larepublica.pe/politica/2026/12/30/carlos-espa-viaja-a-brasil-canciller-asistira-a-toma-de-mando-de-lula-da-silva-hnews-699930",
-    "source": "La República",
-    "published": "2026-12-30T20:19:14+00:00",
+    "title": "¿Basura en la calle? Mal manejo de residuos tendría sanción penal, la estrategia del Minam",
+    "url": "https://gestion.pe/economia/basura-en-la-calle-mal-manejo-de-residuos-de-municipalidades-en-peru-tendria-sancion-penal-la-estrategia-del-minam-noticia/",
+    "source": "Gestión",
+    "published": "2027-01-01T16:29:00+00:00",
     "matched_in": "title"
    },
    {
-    "title": "Canciller Carlos Espá viajará a Brasil para ceremonia de toma de posesión de Lula da Silva",
-    "url": "https://elcomercio.pe/politica/internacional/canciller-carlos-espa-viajara-a-brasil-para-ceremonia-de-toma-de-posesion-de-lula-da-silva-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-30T17:15:22+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Canciller reafirma compromiso del Perú con cooperación regional frente a criminalidad y expresa respaldo a “una Cuba libre y democrática”",
-    "url": "https://elcomercio.pe/politica/gobierno/canciller-carlos-espa-reafirma-compromiso-del-peru-con-el-escudo-de-las-americas-donald-trump-estados-unidos-ultimas-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-30T17:03:07+00:00",
+    "title": "Minam y su nueva apuesta: creará ranking de consultoras ambientales para advertir a empresas",
+    "url": "https://gestion.pe/economia/ranking-de-consultoras-ambientales-para-advertir-a-empresas-que-las-contratan-sobre-riesgos-y-eficiencias-esta-es-la-nueva-apuesta-del-minam-noticia/",
+    "source": "Gestión",
+    "published": "2027-01-01T12:00:00+00:00",
     "matched_in": "title"
    }
   ],
@@ -55,45 +48,6 @@
     "source": "Gestión",
     "published": "2027-01-01T06:00:00+00:00",
     "matched_in": "summary"
-   },
-   {
-    "title": "CNT se reunirá el 8 de enero para evaluar medidas con el sector privado ante el mayor consumo eléctrico",
-    "url": "https://elcomercio.pe/economia/cnt-se-reunira-el-8-de-enero-para-evaluar-medidas-con-el-sector-privado-ante-el-mayor-consumo-electrico-noticia/",
-    "source": "El Comercio",
-    "published": "2026-12-31T21:07:05+00:00",
-    "matched_in": "summary"
-   }
-  ],
-  "vladimiro-huaroc-portocarrero": [
-   {
-    "title": "Minam y su nueva apuesta: creará ranking de consultoras ambientales para advertir a empresas",
-    "url": "https://gestion.pe/economia/ranking-de-consultoras-ambientales-para-advertir-a-empresas-que-las-contratan-sobre-riesgos-y-eficiencias-esta-es-la-nueva-apuesta-del-minam-noticia/",
-    "source": "Gestión",
-    "published": "2027-01-01T12:00:00+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "¿Basura en la calle? Mal manejo de residuos tendría sanción penal, la estrategia del Minam",
-    "url": "https://gestion.pe/economia/basura-en-la-calle-mal-manejo-de-residuos-de-municipalidades-en-peru-tendria-sancion-penal-la-estrategia-del-minam-noticia/",
-    "source": "Gestión",
-    "published": "2027-01-01T10:43:00+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "guillermo-shinno-huamani": [
-   {
-    "title": "Minem descarta que apagones en Lima respondan a un exceso de consumo y pide investigación",
-    "url": "https://gestion.pe/economia/minem-descarta-que-apagones-en-lima-respondan-a-un-exceso-de-consumo-electrico-y-pide-investigacion-del-osinergmin-noticia/",
-    "source": "Gestión",
-    "published": "2027-01-01T00:30:00+00:00",
-    "matched_in": "title"
-   },
-   {
-    "title": "Minem niega que exceso de consumo eléctrico provoque apagones en Lima: Exige a Osinergmin investigar lo ocurrido",
-    "url": "https://www.infobae.com/peru/2027/01/01/minem-niega-que-exceso-de-consumo-electrico-provoque-apagones-en-lima-exige-a-osinergmin-investigar-lo-ocurrido/",
-    "source": "Infobae",
-    "published": "2027-01-01T00:03:53+00:00",
-    "matched_in": "title"
    }
   ],
   "mauricio-fernando-arnillas-gonzalez": [
@@ -101,7 +55,7 @@
     "title": "Cerca de 150 camiones siguen atrapados en la Panamericana Sur: tramo afectado tardaría al menos diez días más en reabrir",
     "url": "https://www.infobae.com/peru/2027/01/01/cerca-de-150-camiones-siguen-atrapados-en-la-panamericana-sur-tramo-afectado-tardaria-al-menos-diez-dias-mas-en-reabrir/",
     "source": "Infobae",
-    "published": "2027-01-01T00:10:54+00:00",
+    "published": "2027-01-01T22:28:43+00:00",
     "matched_in": "summary"
    }
   ]
