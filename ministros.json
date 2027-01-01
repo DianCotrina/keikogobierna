@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T03:33:32+00:00",
+ "generated": "2027-01-01T13:26:30+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -46,14 +46,14 @@
     "title": "Gobierno pone en la mira 58 feriados regionales: ¿qué cambios prepara el MTPE?",
     "url": "https://gestion.pe/economia/management-empleo/feriados-gobierno-de-keiko-fujimori-pone-en-la-mira-a-los-58-dias-regionales-que-cambios-prepara-el-mtpe-esto-dice-el-ministro-juan-sheput-noticia/",
     "source": "Gestión",
-    "published": "2027-01-01T01:15:00+00:00",
+    "published": "2027-01-01T13:01:00+00:00",
     "matched_in": "title"
    },
    {
     "title": "¿Un giro para las mypes? Gobierno alista nuevo régimen laboral para este grupo",
     "url": "https://gestion.pe/economia/management-empleo/gobierno-de-keiko-fujimori-alista-nuevo-regimen-laboral-para-las-mypes-lo-que-adelanta-juan-sheput-ministro-de-trabajo-noticia/",
     "source": "Gestión",
-    "published": "2027-01-01T01:10:00+00:00",
+    "published": "2027-01-01T06:00:00+00:00",
     "matched_in": "summary"
    },
    {
@@ -62,6 +62,22 @@
     "source": "El Comercio",
     "published": "2026-12-31T21:07:05+00:00",
     "matched_in": "summary"
+   }
+  ],
+  "vladimiro-huaroc-portocarrero": [
+   {
+    "title": "Minam y su nueva apuesta: creará ranking de consultoras ambientales para advertir a empresas",
+    "url": "https://gestion.pe/economia/ranking-de-consultoras-ambientales-para-advertir-a-empresas-que-las-contratan-sobre-riesgos-y-eficiencias-esta-es-la-nueva-apuesta-del-minam-noticia/",
+    "source": "Gestión",
+    "published": "2027-01-01T12:00:00+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "¿Basura en la calle? Mal manejo de residuos tendría sanción penal, la estrategia del Minam",
+    "url": "https://gestion.pe/economia/basura-en-la-calle-mal-manejo-de-residuos-de-municipalidades-en-peru-tendria-sancion-penal-la-estrategia-del-minam-noticia/",
+    "source": "Gestión",
+    "published": "2027-01-01T10:43:00+00:00",
+    "matched_in": "title"
    }
   ],
   "guillermo-shinno-huamani": [
@@ -77,15 +93,6 @@
     "url": "https://www.infobae.com/peru/2027/01/01/minem-niega-que-exceso-de-consumo-electrico-provoque-apagones-en-lima-exige-a-osinergmin-investigar-lo-ocurrido/",
     "source": "Infobae",
     "published": "2027-01-01T00:03:53+00:00",
-    "matched_in": "title"
-   }
-  ],
-  "vladimiro-huaroc-portocarrero": [
-   {
-    "title": "Minam y su nueva apuesta: creará ranking de consultoras ambientales para advertir a empresas",
-    "url": "https://gestion.pe/economia/ranking-de-consultoras-ambientales-para-advertir-a-empresas-que-las-contratan-sobre-riesgos-y-eficiencias-esta-es-la-nueva-apuesta-del-minam-noticia/",
-    "source": "Gestión",
-    "published": "2027-01-01T00:00:01+00:00",
     "matched_in": "title"
    }
   ],
