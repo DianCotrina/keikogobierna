@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T22:34:13+00:00",
+ "generated": "2027-01-02T03:07:39+00:00",
  "window_days": 7,
  "sources": [
   "El Comercio",
@@ -16,6 +16,31 @@
     "source": "El Comercio",
     "published": "2026-12-31T23:52:00+00:00",
     "matched_in": "title"
+   }
+  ],
+  "guillermo-shinno-huamani": [
+   {
+    "title": "Ministro Shinno identifica transformadores eléctricos con cierto recalentamiento en algunos distritos",
+    "url": "https://elcomercio.pe/economia/ministro-guillermo-shinno-identifica-transformadores-electricos-con-cierto-recalentamiento-en-algunos-distritos-noticia/",
+    "source": "El Comercio",
+    "published": "2027-01-02T00:30:00+00:00",
+    "matched_in": "title"
+   }
+  ],
+  "alfonso-carlos-espa-y-garces-alvear": [
+   {
+    "title": "Cancillería confirma que sí habrá concurso de admisión 2027 a la Academia Diplomática tras postergarlo por El Niño",
+    "url": "https://www.infobae.com/peru/2027/01/02/cancilleria-confirma-que-si-habra-concurso-de-admision-2027-a-la-academia-diplomatica-tras-postergarlo-por-el-nino/",
+    "source": "Infobae",
+    "published": "2027-01-02T02:45:35+00:00",
+    "matched_in": "title"
+   },
+   {
+    "title": "Por primera vez en 30 años, Academia Diplomática frena su ingreso alegando como excusa El Niño",
+    "url": "https://larepublica.pe/politica/2027/01/01/por-primera-vez-en-30-anos-academia-diplomatica-frena-su-ingreso-alegando-el-nino-40055",
+    "source": "La República",
+    "published": "2027-01-01T23:30:59+00:00",
+    "matched_in": "summary"
    }
   ],
   "vladimiro-huaroc-portocarrero": [
